@@ -12,6 +12,8 @@
       <g:image_link>https://www.eliraliving.com/assets/img/products/fi/sensitive-moisturizing-cream.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>26.50 EUR</g:price>
+      <g:unit_pricing_measure>50 ml</g:unit_pricing_measure>
+      <g:unit_pricing_base_measure>100 ml</g:unit_pricing_base_measure>
       <g:brand>Elira Living</g:brand>
       <g:condition>new</g:condition>
       <g:adult>no</g:adult>
@@ -53,6 +55,8 @@
       <g:image_link>https://www.eliraliving.com/assets/img/products/fi/radiant-glow-cleanser.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>32.50 EUR</g:price>
+      <g:unit_pricing_measure>145 ml</g:unit_pricing_measure>
+      <g:unit_pricing_base_measure>100 ml</g:unit_pricing_base_measure>
       <g:brand>Elira Living</g:brand>
       <g:condition>new</g:condition>
       <g:adult>no</g:adult>
@@ -94,6 +98,8 @@
       <g:image_link>https://www.eliraliving.com/assets/img/products/fi/purifying-toner.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>30.50 EUR</g:price>
+      <g:unit_pricing_measure>200 ml</g:unit_pricing_measure>
+      <g:unit_pricing_base_measure>100 ml</g:unit_pricing_base_measure>
       <g:brand>Elira Living</g:brand>
       <g:condition>new</g:condition>
       <g:adult>no</g:adult>
@@ -135,6 +141,8 @@
       <g:image_link>https://www.eliraliving.com/assets/img/products/fi/sensitive-scalp-shampoo.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>29.50 EUR</g:price>
+      <g:unit_pricing_measure>400 ml</g:unit_pricing_measure>
+      <g:unit_pricing_base_measure>100 ml</g:unit_pricing_base_measure>
       <g:brand>Elira Living</g:brand>
       <g:condition>new</g:condition>
       <g:adult>no</g:adult>
@@ -176,6 +184,8 @@
       <g:image_link>https://www.eliraliving.com/assets/img/products/fi/retinol-alternative-serum.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>29.99 EUR</g:price>
+      <g:unit_pricing_measure>30 ml</g:unit_pricing_measure>
+      <g:unit_pricing_base_measure>100 ml</g:unit_pricing_base_measure>
       <g:brand>Elira Living</g:brand>
       <g:condition>new</g:condition>
       <g:adult>no</g:adult>
@@ -217,6 +227,8 @@
       <g:image_link>https://www.eliraliving.com/assets/img/products/fi/peptide-anti-aging-serum.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>29.99 EUR</g:price>
+      <g:unit_pricing_measure>30 ml</g:unit_pricing_measure>
+      <g:unit_pricing_base_measure>100 ml</g:unit_pricing_base_measure>
       <g:brand>Elira Living</g:brand>
       <g:condition>new</g:condition>
       <g:adult>no</g:adult>
@@ -260,6 +272,8 @@
       <g:additional_image_link>https://www.eliraliving.com/assets/img/products/fi/peptide-anti-aging-serum.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>53.98 EUR</g:price>
+      <g:unit_pricing_measure>60 ml</g:unit_pricing_measure>
+      <g:unit_pricing_base_measure>100 ml</g:unit_pricing_base_measure>
       <g:brand>Elira Living</g:brand>
       <g:condition>new</g:condition>
       <g:adult>no</g:adult>
