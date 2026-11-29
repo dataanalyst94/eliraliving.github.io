@@ -6,8 +6,8 @@
     <description>Veganská přírodní péče o pleť a vlasy s certifikací ECOCERT COSMOS. Cruelty-free, vyrobeno v EU. Klimaticky neutrální doprava zdarma po celé EU.</description>
     <item>
       <g:id>EL-SC-CREAM-50-CS</g:id>
-      <g:title>Sensitive Moisturizing Cream</g:title>
-      <g:description>Hydratační krém bez parfemace s pleti blízkým glycerinem a betainem, který i reaktivní pleti dopřeje dlouhotrvající hydrataci. Zklidňuje začervenání a s každým použitím pomáhá posilovat odolnější kožní bariéru — pleť je hebká, komfortní a nikdy nepnutá. ECOCERT COSMOS Organic, veganské, pro citlivou pleť.</g:description>
+      <g:title>Hydratační krém pro citlivou pleť</g:title>
+      <g:description>Hydratační krém bez parfemace s pokožce blízkým glycerinem a betainem, který reaktivní pleť doslova zaplaví dlouhotrvající hydratací. Zklidňuje začervenání a s každým použitím podporuje silnější, odolnější kožní bariéru — pro pleť jemnou, komfortní a bez pocitu pnutí. ECOCERT COSMOS Organic, vegan, pro citlivou pleť.</g:description>
       <g:link>https://www.eliraliving.com/cs/products/sensitive-moisturizing-cream.html</g:link>
       <g:image_link>https://www.eliraliving.com/assets/img/products/de/sensitive-moisturizing-cream.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -49,8 +49,8 @@
     </item>
     <item>
       <g:id>EL-SC-CLEAN-145-CS</g:id>
-      <g:title>Radiant Glow Facial Cleanser</g:title>
-      <g:description>Jemný čisticí přípravek pro každodenní použití, který rozpouští make-up, nečistoty i přebytečný maz, aniž by pleť vysušoval. Zanechá ji čistou, svěží a viditelně rozzářenou — nikdy nepnutou ani „vrzavou“ — takže se s radostí používá ráno i večer. COSMOS Natural, veganské, pro všechny typy pleti.</g:description>
+      <g:title>Rozjasňující čisticí přípravek na obličej</g:title>
+      <g:description>Jemný čisticí přípravek pro každodenní použití, který rozpouští make-up, nečistoty i přebytečný maz — bez narušení pleti. Zanechá pokožku čistou, svěží a viditelně rozzářenou — nikdy napjatou ani „vrzající“ — takže je radost ho používat ráno i večer. COSMOS Natural, vegan, pro všechny typy pleti.</g:description>
       <g:link>https://www.eliraliving.com/cs/products/radiant-glow-cleanser.html</g:link>
       <g:image_link>https://www.eliraliving.com/assets/img/products/de/radiant-glow-cleanser.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -92,8 +92,8 @@
     </item>
     <item>
       <g:id>EL-SC-TONER-200-CS</g:id>
-      <g:title>Purifying Toner</g:title>
-      <g:description>Čisticí tonikum se zklidňující levandulovou vodou, hydratační okurkou a trochou jemné kyseliny salicylové (BHA), které čistí póry a vyvažuje mastnou a smíšenou pleť. Zjemňuje a osvěžuje pro hladší, sjednocenější vzhled bez lesku — bez štípání. 99% přírodního původu, bez parfemace, COSMOS Natural, veganské.</g:description>
+      <g:title>Čisticí tonikum</g:title>
+      <g:description>Čisticí tonikum se zklidňující levandulovou vodou, hydratační okurkou a špetkou jemné kyseliny salicylové (BHA), které čistí póry a vyrovnává mastnou i smíšenou pleť. Zjemňuje a osvěžuje pro hladší, sjednocenější vzhled bez nežádoucího lesku — bez štípání. 99 % přírodního původu, bez parfemace, COSMOS Natural, vegan.</g:description>
       <g:link>https://www.eliraliving.com/cs/products/purifying-toner.html</g:link>
       <g:image_link>https://www.eliraliving.com/assets/img/products/de/purifying-toner.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -135,8 +135,8 @@
     </item>
     <item>
       <g:id>EL-HC-SHAMP-400-CS</g:id>
-      <g:title>Sensitive Scalp Shampoo</g:title>
-      <g:description>Jemný šampon bez sulfátů s šetrnými čisticími složkami z kokosu, vyživujícím extraktem ze švestky a zklidňujícím lipovým květem pro citlivou, snadno podrážděnou pokožku hlavy. Pomáhá zklidnit svědění a pnutí a zanechá vlasy hebké, čisté a snadno upravitelné — dost jemný i pro každodenní mytí. Dermatologicky testováno, 98% přírodního původu, COSMOS Natural, veganské, pro všechny typy vlasů.</g:description>
+      <g:title>Šampon pro citlivou pokožku hlavy</g:title>
+      <g:description>Jemný šampon bez sulfátů s mírnými čisticími složkami z kokosu, vyživujícím extraktem ze švestky a zklidňujícím květem lípy pro citlivou, snadno podrážděnou pokožku hlavy. Zmírňuje svědění i pnutí a zanechává vlasy hebké, čisté a snadno upravitelné — dostatečně šetrný pro každodenní mytí. Dermatologicky testováno, 98 % přírodního původu, COSMOS Natural, vegan, pro všechny typy vlasů.</g:description>
       <g:link>https://www.eliraliving.com/cs/products/sensitive-scalp-shampoo.html</g:link>
       <g:image_link>https://www.eliraliving.com/assets/img/products/de/sensitive-scalp-shampoo.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -178,8 +178,8 @@
     </item>
     <item>
       <g:id>EL-SC-SERUM-30-CS</g:id>
-      <g:title>Retinol Alternative Serum</g:title>
-      <g:description>Jemné přírodní anti-age sérum s 2% Bidens Pilosa — rostlinná alternativa retinolu pro citlivou pleť — a s kyselinou hyaluronovou. Viditelně zjemňuje texturu pleti a pomáhá vyhladit jemné linky i tmavé skvrny, bez podráždění. COSMOS Natural, veganské, pro všechny typy pleti.</g:description>
+      <g:title>Sérum – alternativa retinolu</g:title>
+      <g:description>Jemné přírodní anti-age sérum s 2% Bidens Pilosa — rostlinnou alternativou retinolu pro citlivou pleť — a kyselinou hyaluronovou. Viditelně zjemňuje texturu pleti a pomáhá redukovat jemné linky i tmavé skvrny, bez podráždění. COSMOS Natural, vegan, pro všechny typy pleti.</g:description>
       <g:link>https://www.eliraliving.com/cs/products/retinol-alternative-serum.html</g:link>
       <g:image_link>https://www.eliraliving.com/assets/img/products/de/retinol-alternative-serum.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -221,8 +221,8 @@
     </item>
     <item>
       <g:id>EL-SC-PEP-30-CS</g:id>
-      <g:title>Peptide Anti-Aging Serum</g:title>
-      <g:description>Luxusní vyhlazující peptidové sérum s 2% Hexapeptide-11 a 1% Ginkgo Biloba, doplněné o kyselinu hyaluronovou a antioxidačně bohaté oleje z borůvkových a jahodových semínek. Viditelně zjemňuje jemné linky i vrásky pro plnější, pevnější a pružnější vzhled pleti — s jemnou květinovou vůní. COSMOS Natural, veganské, pro normální až suchou pleť.</g:description>
+      <g:title>Peptidové anti-age sérum</g:title>
+      <g:description>Luxusní vyhlazující peptidové sérum s 2% Hexapeptide-11 a 1% Ginkgo Biloba, doplněné o kyselinu hyaluronovou a antioxidačně bohaté oleje z borůvkových a jahodových semínek. Viditelně zjemňuje jemné linky i vrásky pro plnější, pevnější a pružnější vzhled pleti — s jemnou květinovou vůní. COSMOS Natural, vegan, pro normální až suchou pleť.</g:description>
       <g:link>https://www.eliraliving.com/cs/products/peptide-anti-aging-serum.html</g:link>
       <g:image_link>https://www.eliraliving.com/assets/img/products/de/peptide-anti-aging-serum.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -264,8 +264,8 @@
     </item>
     <item>
       <g:id>EL-BND-AAD-CS</g:id>
-      <g:title>Anti-Aging Duo</g:title>
-      <g:description>Dvě naše nejoblíbenější anti-age séra společně, s 10% slevou oproti nákupu zvlášť. Retinol Alternative Serum (2% Bidens Pilosa) zjemňuje texturu a pomáhá vyhladit jemné linky; Peptide Anti-Aging Serum (Hexapeptide-11 + Ginkgo Biloba) vyhlazuje pro plnější a pevnější vzhled pleti. Obě obsahují kyselinu hyaluronovou pro hydrataci. COSMOS Natural, veganské, vyrobeno v EU.</g:description>
+      <g:title>Anti-age duo</g:title>
+      <g:description>Dvě naše nejoblíbenější anti-age séra společně se slevou 10 % oproti nákupu zvlášť. Sérum – alternativa retinolu (2% Bidens Pilosa) zjemňuje texturu a jemné linky; peptidové sérum (Hexapeptide-11 + Ginkgo Biloba) vyhlazuje pro plnější a pevněji působící pleť. Obě obsahují kyselinu hyaluronovou pro hydrataci. COSMOS Natural, vegan, vyrobeno v EU.</g:description>
       <g:link>https://www.eliraliving.com/cs/products/anti-aging-duo.html</g:link>
       <g:image_link>https://www.eliraliving.com/assets/img/products/de/anti-aging-duo.jpg</g:image_link>
       <g:additional_image_link>https://www.eliraliving.com/assets/img/products/de/retinol-alternative-serum.jpg</g:additional_image_link>
