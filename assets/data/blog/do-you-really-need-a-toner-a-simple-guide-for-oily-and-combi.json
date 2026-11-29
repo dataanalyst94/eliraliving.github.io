@@ -1,7 +1,7 @@
 {
   "slug": "do-you-really-need-a-toner-a-simple-guide-for-oily-and-combi",
   "category": "skincare",
-  "image": "/assets/img/cream.jpg",
+  "image": "/assets/img/toner.jpg",
   "date": "2026-06-09",
   "related": [
     "purifying-toner"
@@ -485,6 +485,34 @@
           "q": "Vervangt toner vochtinbrenger?",
           "a": "Nee. Toner bereidt en balanseert je huid, maar het is geen vervanger voor vochtinbrenger. Zelfs vette huid heeft lichte hydratatie nodig. Denk aan toner als een voorbereiding die je vochtinbrenger effectiever laat werken."
         }
+      ]
+    },
+    "fi": {
+      "title": "Tarvitsetko oikeasti kasvovettä? Opas rasvoittuvalle ja sekaiholle",
+      "description": "Selvitä, mitä kasvovesi tekee ja sopiiko se rasvoittuvalle tai sekaiholle. Opas auttaa valitsemaan hellävaraisen tuotteen ja käyttämään sitä oikein.",
+      "keywords": "kasvovesi rasvoittuvalle iholle, kasvovesi sekaiholle, tarvitaanko kasvovettä, hellävarainen kasvovesi, vegaaninen ihonhoito",
+      "excerpt": "Kasvovesi ei ole välttämätön kaikille. Rasvoittuvalle ja sekaiholle sopiva koostumus voi kuitenkin täydentää rutiinia ilman turhaa kuivattamista.",
+      "readMins": 6,
+      "body": [
+        { "type": "p", "text": "Kasvovesi voi tuntua ihonhoitorutiinin ylimääräiseltä vaiheelta. Et tarvitse sitä vain siksi, että moni käyttää sitä. Oikein valittu kasvovesi voi silti olla hyödyllinen, jos ihosi rasvoittuu helposti tai tuntuu eri kohdista erilaiselta." },
+        { "type": "h2", "text": "Mitä kasvovesi tekee?" },
+        { "type": "p", "text": "Kasvovesi on kevyt neste, jota käytetään puhdistuksen jälkeen ennen seerumia ja kosteusvoidetta. Tuotteiden koostumukset vaihtelevat: osa kosteuttaa, osa raikastaa ja osa auttaa pitämään ihon pinnan puhtaana. Se ei ole välttämätön vaihe eikä korvaa puhdistusta tai kosteusvoidetta." },
+        { "type": "h2", "text": "Milloin kasvovedestä voi olla hyötyä?" },
+        { "type": "p", "text": "Rasvoittuva tai sekaiho voi hyötyä kevyestä kasvovedestä, jos iho tuntuu päivän mittaan kiiltävältä tai ihohuokoset tukkeutuvat helposti. Sekaiholle tuotetta voi käyttää vain rasvoittuvilla alueilla, kuten T-alueella. Jos ihosi tuntuu puhdistuksen jälkeen kireältä tai ärtyneeltä, yksinkertaisempi rutiini voi olla parempi." },
+        { "type": "h2", "text": "Valitse hellävarainen koostumus" },
+        { "type": "p", "text": "Suosi tuotetta, joka tuntuu iholla miellyttävältä eikä jätä kiristävää tunnetta. Vältä voimakkaasti kuivattavia tuotteita, jos ihosi on herkkä tai pintakuiva. Hajusteeton vaihtoehto voi sopia paremmin herkälle iholle. Uusi tuote kannattaa kokeilla ensin pienelle ihoalueelle." },
+        { "type": "h2", "text": "Näin lisäät kasvoveden rutiiniin" },
+        { "type": "ol", "items": ["Puhdista kasvot hellävaraisella puhdistustuotteella.", "Levitä pieni määrä kasvovettä käsin tai vanulapulla tuotteen ohjeen mukaan.", "Käytä tarvittaessa seerumia ja levitä lopuksi kosteusvoide.", "Aloita käytöstä muutamana päivänä viikossa ja seuraa, miltä iho tuntuu."] },
+        { "type": "h2", "text": "Kasvovesi ei korvaa kosteutusta" },
+        { "type": "p", "text": "Myös rasvoittuva iho tarvitsee kosteutusta. Kasvovesi ei yksinään korvaa kosteusvoidetta, ja liian voimakas puhdistus tai kuivattava tuote voi saada ihon tuntumaan epämukavalta. Pidä rutiini rauhallisena ja valitse tuotteet oman ihon tarpeiden mukaan." },
+        { "type": "product", "id": "purifying-toner" },
+        { "type": "h2", "text": "Yhteenveto" },
+        { "type": "p", "text": "Kasvovesi ei ole pakollinen kaikille. Jos ihosi on rasvoittuva tai sekaiho ja kaipaat rutiiniin kevyttä lisävaihetta, hellävarainen kasvovesi voi sopia kokeiltavaksi. Lopeta käyttö, jos iho ärtyy, ja muista, että usein yksinkertainen perusrutiini riittää." }
+      ],
+      "faq": [
+        { "q": "Voinko käyttää kasvovettä, jos ihoni on herkkä ja rasvoittuva?", "a": "Voit kokeilla hellävaraista, mieluiten hajusteetonta tuotetta pienelle alueelle ensin. Jos iho punoittaa, kirvelee tai kuivuu, lopeta käyttö." },
+        { "q": "Kuinka usein kasvovettä kannattaa käyttää?", "a": "Noudata tuotteen käyttöohjetta ja aloita esimerkiksi muutamalla käyttökerralla viikossa. Lisää käyttöä vain, jos iho tuntuu hyvältä." },
+        { "q": "Korvaako kasvovesi kosteusvoiteen?", "a": "Ei. Kasvovesi ei korvaa kosteusvoidetta. Valitse ihollesi sopiva kosteusvoide myös silloin, kun ihosi rasvoittuu." }
       ]
     }
   }
