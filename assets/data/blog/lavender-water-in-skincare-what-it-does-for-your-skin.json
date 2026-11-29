@@ -118,6 +118,31 @@
         { "q": "Kan de gevoelige huid lavendelwater gebruiken?", "a": "Vaak wel — veel mensen met een gevoelige huid verdragen lavendelwater goed. Maar omdat het van nature linalool bevat, een voor sommigen bekend geurallergeen, doet een erg reactieve of geurgevoelige huid er goed aan te testen voor regelmatig gebruik." },
         { "q": "Wat bevat de Purifying Toner van Elira?", "a": "Lavendelbloemwater, komkommer en een zacht vleugje salicylzuur, in een formule van 99% natuurlijke oorsprong, ECOCERT COSMOS Natural gecertificeerd en veganistisch — ontworpen om de huid schoon en in balans te laten voelen in plaats van strak." }
       ]
+    },
+    "fi": {
+      "title": "Laventelivesi ihonhoidossa: mitä se tekee iholle?",
+      "description": "Mitä laventelivesi on, miksi sitä käytetään kasvovedessä ja mitä herkkäihoisen kannattaa huomioida? Selkeä opas ainesosaan.",
+      "keywords": "laventelivesi ihonhoidossa, laventelivesi iholle, laventelikasvovesi, laventeli herkälle iholle, kasvovesi",
+      "excerpt": "Laventelivesi tuo kasvoveteen kevyen, raikkaan tunteen. Herkän tai hajusteille reagoivan ihon kannattaa kuitenkin tutustua ainesosaan ennen käyttöä.",
+      "readMins": 4,
+      "body": [
+        { "type": "p", "text": "Laventelivesi on tuttu ainesosa monissa kasvovesissä. Se ei ole sama asia kuin tiivistetty laventelin eteerinen öljy: laventelivesi on vesimäinen tisle, jota syntyy kukkien höyrytislauksessa. Kasvovedessä se muodostaa kevyen, raikkaan pohjan." },
+        { "type": "h2", "text": "Mitä laventelivesi tekee ihonhoitotuotteessa?" },
+        { "type": "p", "text": "Kasvovedessä laventelivesi auttaa ihoa tuntumaan puhdistuksen jälkeen raikkaalta ja mukavalta. Se sopii yhteen muiden kasvipohjaisten ainesosien kanssa. Tuotteen kokonaisvaikutelma riippuu kuitenkin koko koostumuksesta, ei yhdestä ainesosasta." },
+        { "type": "ul", "items": ["Tuo ihonhoitorutiiniin kevyen, vesimäisen vaiheen.", "Jättää iholle raikkaan tunteen puhdistuksen jälkeen.", "Toimii osana kasvoveden muuta koostumusta."] },
+        { "type": "h2", "text": "Huomio herkälle ja hajusteille reagoivalle iholle" },
+        { "type": "p", "text": "Laventelivesi on eteeristä öljyä miedompi, mutta se ei sovi automaattisesti kaikille. Laventelista peräisin olevat tuoksukomponentit, kuten linalooli, voivat aiheuttaa reaktion joillekin. Jos ihosi on hyvin herkkä tai reagoit tuoksuihin, tarkista tuotteen ainesosaluettelo ja kokeile uutta tuotetta ensin pienelle ihoalueelle." },
+        { "type": "h2", "text": "Näin käytät kasvovettä" },
+        { "type": "ol", "items": ["Puhdista kasvot hellävaraisesti.", "Levitä kasvovettä puhtaalle iholle tuotteen ohjeen mukaan.", "Jatka halutessasi seerumilla ja kosteusvoiteella.", "Lopeta käyttö, jos iho ärtyy."] },
+        { "type": "product", "id": "purifying-toner" },
+        { "type": "h2", "text": "Yhteenveto" },
+        { "type": "p", "text": "Laventelivesi tuo kasvoveteen kevyen ja raikkaan tunteen, mutta se ei ole ihonhoidon ihmeaine eikä sovi kaikille. Herkän ihon kannattaa huomioida tuoksukomponentit ja testata uusi tuote ensin. Valitse kasvovesi koko koostumuksen ja oman ihosi tuntemusten perusteella." }
+      ],
+      "faq": [
+        { "q": "Onko laventelivesi sama asia kuin laventelin eteerinen öljy?", "a": "Ei. Laventelivesi on kukkien höyrytislauksessa syntyvä vesimäinen tisle. Eteerinen öljy on tiivistetty tuote, joten ne eivät ole sama ainesosa." },
+        { "q": "Sopiiko laventelivesi herkälle iholle?", "a": "Se voi sopia joillekin, mutta ei kaikille. Tuoksukomponentit, kuten linalooli, voivat aiheuttaa reaktion. Tarkista ainesosaluettelo ja kokeile tuotetta ensin pienelle ihoalueelle." },
+        { "q": "Miten laventelikasvovettä käytetään?", "a": "Käytä tuotteen oman ohjeen mukaan puhdistuksen jälkeen. Jatka tarvittaessa seerumilla ja kosteusvoiteella." }
+      ]
     }
   }
 }

@@ -133,6 +133,32 @@
         {"q": "Maken peptiden de huid gevoelig voor de zon?", "a": "Nee, peptiden verhogen de zonnegevoeligheid niet zoals retinol dat doet. Draag toch elke ochtend SPF — dagelijkse zonbescherming is de meest effectieve gewoonte om de huid op termijn gladder te laten ogen."},
         {"q": "Wat zit er in het Elira Peptide Anti-Aging Serum?", "a": "Het combineert 2% Hexapeptide-11 met 1% Ginkgo Biloba, hyaluronzuur en antioxidantrijke bosbessen- en aardbeienzaadoliën om fijne lijntjes zichtbaar te verzachten en een stevigere, elastischer ogende huid te ondersteunen. Het is COSMOS Natural, veganistisch en geschikt voor een normale tot droge huid."}
       ]
+    },
+    "fi": {
+      "title": "Ihonhoito ilman retinolia: peptidit hellävaraisena vaihtoehtona",
+      "description": "Retinoli ei sovi kaikille. Lue, mitä peptideillä tarkoitetaan, miten ne eroavat retinolista ja miten lisäät peptidiseerumin rauhalliseen ihonhoitorutiiniin.",
+      "keywords": "ihonhoito ilman retinolia, peptidit ihonhoidossa, peptidiseerumi herkälle iholle, peptidit vai retinoli, hellävarainen anti-age ihonhoito",
+      "excerpt": "Retinoli ei ole ainoa tapa hoitaa ihon sileämmän ja kimmoisamman näköistä pintaa. Peptidit tarjoavat toisenlaisen, usein hellävaraisemman vaihtoehdon.",
+      "readMins": 5,
+      "body": [
+        { "type": "p", "text": "Retinoli on tunnettu ihonhoidon aktiiviaine, mutta se voi aiheuttaa osalle kuivuutta, punoitusta tai hilseilyä. Jos retinoli ei tunnu omalta, peptidit ovat yksi vaihtoehto ihonhoitorutiiniin. Ne eivät ole sama aine eivätkä vaikutuksiltaan suora korvike retinolille, vaan erilainen tapa tukea ihon sileämmän ja kimmoisamman näköistä pintaa." },
+        { "type": "h2", "text": "Mitä peptidit ovat?" },
+        { "type": "p", "text": "Peptidit ovat lyhyitä aminohappoketjuja. Ihonhoitotuotteissa niitä käytetään tukemaan ihon huoliteltua ja kimmoisan näköistä pintaa. Ainesosan toiminta riippuu tuotteesta ja sen koostumuksesta, joten yksittäisestä ainesosasta ei kannata odottaa nopeita tai varmoja tuloksia." },
+        { "type": "h2", "text": "Peptidit ja retinoli ovat erilaisia" },
+        { "type": "ul", "items": ["Retinoli voi olla tehokas mutta aiheuttaa joillekin ärsytystä etenkin käytön alussa.", "Peptidejä sisältävä tuote voi sopia rutiiniin, jossa halutaan välttää retinolin aiheuttamaa kuivuutta.", "Kummankaan sopivuutta ei voi taata kaikille: ihon yksilöllinen reaktio ratkaisee.", "Päivittäinen aurinkosuoja on hyvä osa ihonhoitoa aktiiviaineista riippumatta."] },
+        { "type": "h2", "text": "Näin lisäät peptidiseerumin rutiiniin" },
+        { "type": "ol", "items": ["Puhdista kasvot hellävaraisesti.", "Levitä seerumia puhtaalle iholle tuotteen ohjeen mukaan.", "Lisää kosteusvoide.", "Kokeile uutta tuotetta ensin pienelle ihoalueelle ja lopeta käyttö, jos iho ärtyy."] },
+        { "type": "h2", "text": "Hellävarainen vaihtoehto osaksi rutiinia" },
+        { "type": "p", "text": "Eliran Peptide Anti-Aging Serum sisältää peptidiä, hyaluronihappoa ja kasviöljyjä. Se on suunniteltu normaalille ja kuivalle iholle. Tutustu tuotteen koko ainesosaluetteloon ja käyttöohjeisiin ennen käyttöä, erityisesti jos ihosi reagoi herkästi." },
+        { "type": "product", "id": "peptide-anti-aging-serum" },
+        { "type": "h2", "text": "Yhteenveto" },
+        { "type": "p", "text": "Ihonhoidossa ei ole pakko käyttää retinolia. Peptidiseerumi voi olla sinulle sopiva vaihtoehto, jos etsit erilaista tapaa tukea ihon sileän ja kimmoisan näköistä pintaa. Pidä rutiini yksinkertaisena, seuraa ihosi reaktioita ja anna uudelle tuotteelle aikaa." }
+      ],
+      "faq": [
+        { "q": "Ovatko peptidit parempia kuin retinoli?", "a": "Ne ovat erilaisia aktiiviaineita, eikä kumpikaan ole kaikille parempi. Retinoli voi ärsyttää joitakin, kun taas peptidituote voi olla rutiiniin sopiva vaihtoehto. Valinta riippuu ihostasi ja tuotteesta." },
+        { "q": "Voiko peptidiseerumia käyttää herkällä iholla?", "a": "Uusi tuote kannattaa testata ensin pienelle ihoalueelle. Jos iho punoittaa, kirvelee tai ärtyy, lopeta käyttö ja tarkista tuotteen ainesosat." },
+        { "q": "Tarvitaanko peptidiseerumin kanssa aurinkosuojaa?", "a": "Päivittäinen aurinkosuoja on hyvä ihonhoitotapa kaikille. Noudata lisäksi tuotteen omaa käyttöohjetta." }
+      ]
     }
   }
 }
