@@ -293,6 +293,9 @@ const BADGE_LABEL = {
   en: { new: "New", bestseller: "Bestseller", bundle: "Save 10%" },
   de: { new: "Neu", bestseller: "Bestseller", bundle: "10% sparen" },
   nl: { new: "Nieuw", bestseller: "Bestseller", bundle: "10% korting" },
+  fr: { new: "Nouveau", bestseller: "Meilleure vente", bundle: "Économisez 10 %" },
+  it: { new: "Novità", bestseller: "Più venduto", bundle: "Risparmia il 10%" },
+  cs: { new: "Novinka", bestseller: "Nejprodávanější", bundle: "Ušetřete 10 %" },
 };
 function priceWithTaxNote(L, cents, noteClass = "price-vat") {
   return `${fmt(L, cents)} <span class="${noteClass}">${T(L, "price.vatIncluded")}</span>`;

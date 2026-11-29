@@ -8,19 +8,19 @@
   "lang": "it",
   "meta": {
     "home": {
-      "title": "Elira Living | Skincare & haircare naturali vegani — certificati COSMOS",
-      "description": "Skincare e haircare naturali vegani certificati ECOCERT COSMOS. Cruelty-free, prodotti nell’UE. Spedizione gratuita a impatto climatico neutro in tutta l’UE.",
-      "keywords": "skincare naturale, skincare vegana, certificato COSMOS, skincare biologica, haircare naturale, cosmetici cruelty-free, clean beauty, ECOCERT, made in EU, shampoo vegano, tonico purificante"
+      "title": "Elira Living | Cosmetici naturali e vegani per pelle e capelli — certificati COSMOS",
+      "description": "Prodotti naturali e vegani per la cura della pelle e dei capelli, certificati ECOCERT COSMOS. Senza test sugli animali, realizzati nell’UE. Spedizione gratuita a impatto climatico neutro in tutta l’UE.",
+      "keywords": "cosmetici naturali, cura della pelle vegana, certificazione COSMOS, cosmetici biologici, cura naturale dei capelli, cosmetici cruelty-free, bellezza sostenibile, ECOCERT, made in EU, shampoo vegano, tonico viso"
     },
     "shop": {
-      "title": "Acquista skincare & haircare naturali | Elira Living",
-      "description": "Scopri l’intera gamma Elira Living di skincare e haircare vegani certificati COSMOS. Detergenti, tonici, idratanti e shampoo — cruelty-free e prodotti nell’UE.",
-      "keywords": "acquista skincare naturale, skincare vegana, prodotti certificati COSMOS, haircare naturale, detergente viso, tonico purificante, crema idratante, shampoo cute sensibile, clean beauty store"
+      "title": "Cosmetici naturali per pelle e capelli | Elira Living",
+      "description": "Scopri la gamma Elira Living di prodotti vegani per la cura della pelle e dei capelli, certificati COSMOS. Detergenti, tonici, creme idratanti e shampoo, senza test sugli animali e realizzati nell’UE.",
+      "keywords": "negozio cosmetici naturali, prodotti vegani per la pelle, cosmetici certificati COSMOS, cura naturale dei capelli, detergente viso, tonico purificante, crema idratante, shampoo cute sensibile"
     },
     "about": {
-      "title": "Chi è Elira Living | Clean beauty, made in Europe",
-      "description": "Elira Living crea skincare e haircare vegani certificati ECOCERT COSMOS — formule pulite ed efficaci, ispirate alla natura e realizzate responsabilmente nell’UE.",
-      "keywords": "chi è Elira Living, brand clean beauty, cosmetici vegani Europa, ECOCERT COSMOS, skincare sostenibile, bellezza naturale"
+      "title": "Chi è Elira Living | Bellezza naturale, prodotta in Europa",
+      "description": "Elira Living crea cosmetici vegani certificati ECOCERT COSMOS — formule efficaci ispirate alla natura e prodotte responsabilmente nell’UE.",
+      "keywords": "chi è Elira Living, cosmetici vegani europei, ECOCERT COSMOS, cura sostenibile della pelle, bellezza naturale"
     },
     "productShippingNote": "Vegano, certificato ECOCERT COSMOS. Spedizione gratuita in tutta l’UE su ogni ordine.",
     "impressum": {
@@ -57,9 +57,9 @@
     "lifestyle.alt4": "Uomo che applica la crema idratante in bagno",
     "journal.homeTitle": "Per le domande a cui la tua mensola non sa rispondere.",
     "meta.langName": "Italiano",
-    "nav.shop": "Shop",
-    "nav.skincare": "Skincare",
-    "nav.haircare": "Haircare",
+    "nav.shop": "Negozio",
+    "nav.skincare": "Cura della pelle",
+    "nav.haircare": "Cura dei capelli",
     "nav.about": "Chi siamo",
     "nav.ingredients": "Ingredienti",
     "nav.certifications": "Certificazioni",
@@ -70,7 +70,7 @@
     "announce.1": "Spedizione gratuita in tutta l’UE — su ogni ordine",
     "announce.2": "Consegna a impatto climatico neutro · 3–7 giorni lavorativi",
     "announce.3": "Vegano & cruelty-free",
-    "hero.kicker": "Skincare & haircare vegani",
+    "hero.kicker": "Cura vegana della pelle e dei capelli",
     "hero.title1": "La tua pelle.",
     "hero.title2": "I tuoi cinque minuti.",
     "hero.lead": "Trattamenti certificati ECOCERT COSMOS, realizzati in Europa. Prenditi un momento per te.",
@@ -102,8 +102,8 @@
     "marq.fragrance": "Opzioni senza profumo",
     "cat.title": "Acquista per categoria",
     "cat.kicker": "La gamma",
-    "cat.skincare": "Skincare",
-    "cat.haircare": "Haircare",
+    "cat.skincare": "Cura della pelle",
+    "cat.haircare": "Cura dei capelli",
     "best.kicker": "La collezione",
     "best.title": "La tua mensola non è un hobby da collezionisti.",
     "best.lead": "Deterge, idrata, lava i capelli. Scegli ciò che serve alla tua routine. L’armadietto del bagno ha già abbastanza flaconi vuoti.",
@@ -131,7 +131,7 @@
     "news.consent": "Iscrivendoti accetti la nostra informativa sulla privacy.",
     "news.thanks": "Iscrizione completata. Controlla la tua inbox.",
     "foot.tag": "Cura vegana.",
-    "foot.shop": "Shop",
+    "foot.shop": "Negozio",
     "foot.help": "Assistenza",
     "foot.company": "Azienda",
     "foot.shipping": "Spedizioni e resi",
@@ -143,9 +143,9 @@
     "foot.privacy": "Privacy",
     "foot.terms": "Termini",
     "foot.withdrawal": "Recesso",
-    "foot.imprint": "Impressum",
+    "foot.imprint": "Note legali",
     "foot.rights": "Tutti i diritti riservati.",
-    "foot.businessId": "Business ID (Y-tunnus) 3526013-6",
+    "foot.businessId": "Numero identificativo aziendale finlandese (Y-tunnus): 3526013-6",
     "shop.title": "Lo shop",
     "shop.lead": "Scegli per la tua pelle e i tuoi capelli. Non serve riempire ogni spazio sulla mensola.",
     "shop.all": "Tutti",

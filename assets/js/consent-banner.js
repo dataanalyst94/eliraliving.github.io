@@ -28,7 +28,25 @@
       necessary: "Strikt noodzakelijk", necessaryD: "Nodig voor winkelwagen en afrekenen. Altijd aan.",
       analytics: "Statistieken", analyticsD: "Helpt ons begrijpen hoe de shop wordt gebruikt.",
       marketing: "Marketing", marketingD: "Maakt meting en relevante advertenties mogelijk (Meta, TikTok, Google).",
-      privacy: "Privacybeleid", settings: "Cookie-instellingen" }
+      privacy: "Privacybeleid", settings: "Cookie-instellingen" },
+    fr: { title: "Votre confidentialité", body: "Nous utilisons des cookies pour faire fonctionner la boutique et, avec votre consentement, mesurer le trafic et afficher des publicités pertinentes. Vous pouvez modifier votre choix à tout moment.",
+      accept: "Tout accepter", reject: "Tout refuser", prefs: "Préférences", save: "Enregistrer mes choix",
+      necessary: "Strictement nécessaires", necessaryD: "Nécessaires au panier et au paiement. Toujours actifs.",
+      analytics: "Mesure d’audience", analyticsD: "Nous aide à comprendre l’utilisation de la boutique.",
+      marketing: "Marketing", marketingD: "Permet de mesurer et d’afficher des publicités pertinentes (Meta, TikTok, Google).",
+      privacy: "Politique de confidentialité", settings: "Paramètres des cookies" },
+    it: { title: "La tua privacy", body: "Usiamo i cookie per far funzionare il negozio e, con il tuo consenso, misurare il traffico e mostrarti annunci pertinenti. Puoi modificare la scelta in qualsiasi momento.",
+      accept: "Accetta tutti", reject: "Rifiuta tutti", prefs: "Preferenze", save: "Salva le scelte",
+      necessary: "Strettamente necessari", necessaryD: "Necessari per il carrello e il pagamento. Sempre attivi.",
+      analytics: "Analisi", analyticsD: "Ci aiutano a capire come viene usato il negozio.",
+      marketing: "Marketing", marketingD: "Consentono di misurare e mostrare annunci pertinenti (Meta, TikTok, Google).",
+      privacy: "Informativa sulla privacy", settings: "Impostazioni cookie" },
+    cs: { title: "Vaše soukromí", body: "Soubory cookie používáme k fungování obchodu a s vaším souhlasem také k měření návštěvnosti a zobrazování relevantní reklamy. Volbu můžete kdykoli změnit.",
+      accept: "Přijmout vše", reject: "Odmítnout vše", prefs: "Nastavení", save: "Uložit volbu",
+      necessary: "Nezbytné", necessaryD: "Nutné pro košík a dokončení objednávky. Jsou vždy aktivní.",
+      analytics: "Analytické", analyticsD: "Pomáhají nám porozumět tomu, jak se obchod používá.",
+      marketing: "Marketingové", marketingD: "Umožňují měřit a zobrazovat relevantní reklamu (Meta, TikTok, Google).",
+      privacy: "Zásady ochrany osobních údajů", settings: "Nastavení cookies" }
   };
   const S = STR[LANG] || STR.en;
   const privacyHref = "/" + LANG + "/privacy.html";

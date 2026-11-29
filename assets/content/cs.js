@@ -143,9 +143,9 @@
     "foot.privacy": "Soukromí",
     "foot.terms": "Podmínky",
     "foot.withdrawal": "Odstoupení",
-    "foot.imprint": "Impressum",
+    "foot.imprint": "Právní informace",
     "foot.rights": "Všechna práva vyhrazena.",
-    "foot.businessId": "Business ID (Y-tunnus) 3526013-6",
+    "foot.businessId": "Finské identifikační číslo firmy (Y-tunnus): 3526013-6",
     "shop.title": "Obchod",
     "shop.lead": "Vyberte pro svou pleť i vlasy. Nemusíte zaplnit každé místo na poličce.",
     "shop.all": "Vše",
@@ -258,14 +258,14 @@
       "ingredients": "Aloe Barbadensis (Aloe) Leaf Juice*, Glycerin**, Simmondsia Chinensis (Jojoba) Seed Oil*, Pentylene Glycol, Polyglyceryl-6 Stearate, Cetearyl Alcohol, Propanediol, Dicaprylyl Carbonate, Astrocaryum Murumuru Seed Butter, Gossypium Herbaceum Seed Oil, Isoamyl Laurate, Bidens Pilosa Extract, Polyglyceryl-6 Behenate, Linum Usitatissimum Seed Oil, Parfum/Fragrance, Cellulose, Aqua/Water, Hippophae Rhamnoides (Sea Buckthorn) Fruit Extract*, Lactic Acid, Xanthan Gum, Rhodomyrtus Tomentosa (Rose Myrtle) Fruit Extract, Caprylic/Capric Triglyceride, Rosa Canina (Rosehip) Fruit Oil*, Mangifera Indica (Mango) Seed Butter*, Hydrolyzed Hyaluronic Acid, Sodium Hyaluronate, Sodium Phytate, Octyldodecanol, Tocopherol, Geraniol***, Citronellol***, Pelargonium Graveolens Flower Oil, Linalool***, Citral***.  *from organic farming  **made using organic ingredients  ***from natural essential oils · 99% natural origin · 24% organic · COSMOS Natural certified by ECOCERT Greenlife."
     },
     "peptide-anti-aging-serum": {
-      "name": "Peptidové anti-age sérum",
-      "desc": "Luxusní vyhlazující peptidové sérum s 2% Hexapeptide-11 a 1% Ginkgo Biloba, doplněné o kyselinu hyaluronovou a antioxidačně bohaté oleje z borůvkových a jahodových semínek. Viditelně zjemňuje jemné linky i vrásky pro plnější, pevnější a pružnější vzhled pleti — s jemnou květinovou vůní. COSMOS Natural, vegan, pro normální až suchou pleť.",
+      "name": "Peptidové sérum pro pevnější vzhled pleti",
+      "desc": "Luxusní vyhlazující peptidové sérum s 2% Hexapeptide-11 a 1% Ginkgo Biloba, doplněné o kyselinu hyaluronovou a antioxidačně bohaté oleje z borůvkových a jahodových semínek. Viditelně zjemňuje jemné linky i vrásky pro plnější, pevnější a pružnější vzhled pleti — s jemnou květinovou vůní. COSMOS Natural, veganské, pro normální až suchou pleť.",
       "ingredients": "Aloe Barbadensis (Aloe) Leaf Juice*, Glycerin, Simmondsia Chinensis (Jojoba) Seed Oil*, Aqua/Water, Pentylene Glycol, Cetearyl Alcohol, Sodium PCA, Isoamyl Laurate, Glyceryl Stearate Citrate, Dipalmitoyl Hydroxyproline, Propanediol, Parfum/Fragrance, Caprylic/Capric Triglyceride, Fragaria Ananassa (Strawberry) Seed Oil, Vaccinium Myrtillus (Blueberry) Seed Oil*, Xanthan Gum, Hexapeptide-11, Phytosterols, Ricinus Communis (Castor) Seed Oil*, Ascorbyl Palmitate, Hydrolyzed Hyaluronic Acid, Potassium Hydroxide, Sodium Hyaluronate, Sodium Phytate, Tocopherol, Leuconostoc/Radish Root Ferment Filtrate, Ginkgo Biloba Leaf Extract, CI 77491 (Iron Oxides), Citric Acid, Sodium Benzoate, Potassium Sorbate, Glycolipids, Linalool***, Geraniol***, Citronellol***.  *from organic farming  ***from natural essential oils · 99% natural origin · 20% organic · COSMOS Natural certified by ECOCERT Greenlife."
     },
     "anti-aging-duo": {
-      "name": "Anti-age duo",
-      "desc": "Dvě naše nejoblíbenější anti-age séra společně se slevou 10 % oproti nákupu zvlášť. Sérum – alternativa retinolu (2% Bidens Pilosa) zjemňuje texturu a jemné linky; peptidové sérum (Hexapeptide-11 + Ginkgo Biloba) vyhlazuje pro plnější a pevněji působící pleť. Obě obsahují kyselinu hyaluronovou pro hydrataci. COSMOS Natural, vegan, vyrobeno v EU.",
-      "ingredients": "Toto duo obsahuje dvě plná 30ml séra. Kompletní seznamy složek najdete na stránkách jednotlivých produktů — Retinol-Alternative Serum a Peptide Anti-Aging Serum."
+      "name": "Duo sér proti známkám stárnutí",
+      "desc": "Dvě oblíbená séra pro péči o zralou pleť v jednom balíčku, se slevou 10 % oproti samostatnému nákupu. Retinol Alternative Serum s 2 % Bidens Pilosa pomáhá zjemnit texturu pleti a vzhled jemných linek; peptidové sérum s Hexapeptide-11 a Ginkgo Biloba podporuje plnější a pevnější vzhled pleti. Obě séra obsahují kyselinu hyaluronovou pro hydrataci. COSMOS Natural, veganská, vyrobená v EU.",
+      "ingredients": "Duo obsahuje dvě plná balení sér po 30 ml. Kompletní seznamy ingrediencí najdete na stránkách jednotlivých produktů — Retinol Alternative Serum a Peptidové sérum pro pevnější vzhled pleti."
     }
   }
 };
