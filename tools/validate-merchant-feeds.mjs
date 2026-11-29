@@ -22,6 +22,11 @@ for (const lang of LANGS) {
   if (products !== EXPECTED_PRODUCTS) {
     throw new Error(`${lang}: expected ${EXPECTED_PRODUCTS} products, found ${products}`);
   }
+  const unitPricing = occurrences(xml, /<g:unit_pricing_measure>/g);
+  const unitBasePricing = occurrences(xml, /<g:unit_pricing_base_measure>100 ml<\/g:unit_pricing_base_measure>/g);
+  if (unitPricing !== EXPECTED_PRODUCTS || unitBasePricing !== EXPECTED_PRODUCTS) {
+    throw new Error(`${lang}: expected unit pricing for all ${EXPECTED_PRODUCTS} volume products`);
+  }
   if (!xml.includes(`<link>https://www.eliraliving.com/${lang}/</link>`)) {
     throw new Error(`${lang}: channel link does not match the localized storefront`);
   }

@@ -1237,6 +1237,19 @@ function merchantItemId(p, L) {
   return `${p.sku}-${L.toUpperCase()}`;
 }
 
+function merchantUnitPricing(p) {
+  const size = String(p.size || "").trim();
+  const single = size.match(/^(\d+(?:\.\d+)?)\s*ml$/i);
+  const bundle = size.match(/^(\d+)\s*[×x]\s*(\d+(?:\.\d+)?)\s*ml$/i);
+  const amount = single
+    ? Number(single[1])
+    : bundle
+      ? Number(bundle[1]) * Number(bundle[2])
+      : NaN;
+  if (!Number.isFinite(amount) || amount <= 0) return "";
+  return `\n      <g:unit_pricing_measure>${amount} ml</g:unit_pricing_measure>\n      <g:unit_pricing_base_measure>100 ml</g:unit_pricing_base_measure>`;
+}
+
 function writeLocalizedFeed(L, filename) {
   const items = CAT.PRODUCTS.map(p => {
     const gcat = p.category === "haircare"
@@ -1259,7 +1272,7 @@ function writeLocalizedFeed(L, filename) {
       <g:link>${BASE + url("product", L, p)}</g:link>
       <g:image_link>${BASE + productImage(L, p)}</g:image_link>${extraImages}
       <g:availability>in_stock</g:availability>
-      <g:price>${(p.price / 100).toFixed(2)} EUR</g:price>
+      <g:price>${(p.price / 100).toFixed(2)} EUR</g:price>${merchantUnitPricing(p)}
       <g:brand>Elira Living</g:brand>
       <g:condition>new</g:condition>
       <g:adult>no</g:adult>${identifiers}
