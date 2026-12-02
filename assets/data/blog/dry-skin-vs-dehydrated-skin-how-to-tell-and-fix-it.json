@@ -35,7 +35,7 @@
           "Support it from the inside too — water intake and limiting alcohol and excess caffeine genuinely help."
         ]},
         {"type": "h2", "text": "A gentle, fragrance-free way to restore moisture"},
-        {"type": "p", "text": "If your skin reads as dehydrated and reactive, fragrance-free matters as much as the hydration itself. Our Sensitive Moisturizing Cream pairs skin-loving glycerin and betaine to drench skin in lasting moisture and keep it sealed in — leaving skin soft, comfortable and never tight. It's ECOCERT COSMOS Organic, vegan, and made for sensitive skin, so it hydrates without the added fragrance that often tips reactive skin over the edge."},
+        {"type": "p", "text": "A fragrance-free face moisturiser for sensitive skin. Use it as the last moisturising step in your daily routine."},
         {"type": "product", "id": "sensitive-moisturizing-cream"},
         {"type": "quote", "text": "Match the fix to the cause: oil for dry skin, water-binding hydration for dehydrated skin. Most stubborn routines are just solving the wrong one."},
         {"type": "h2", "text": "The bottom line"},
@@ -45,7 +45,7 @@
         {"q": "What's the difference between dry and dehydrated skin?", "a": "Dry skin is a skin type that lacks oil and tends to feel rough or flaky most of the time. Dehydrated skin is a temporary condition where the surface lacks water — it can affect any skin type, including oily and combination. Dry skin needs oil-based nourishment; dehydrated skin needs water-binding humectants."},
         {"q": "What are the signs of dehydrated skin?", "a": "A dull complexion, more visible fine lines, tightness (especially after cleansing), and skin that can be oily yet still feel parched. A quick check: pinch your cheek gently — if it creases and bounces back slowly, dehydration may be present."},
         {"q": "Can oily skin be dehydrated?", "a": "Yes. Dehydration is about a lack of water, not oil, so oily and combination skin can be dehydrated at the same time. The fix is water-binding hydration from humectants like glycerin and hyaluronic acid, not heavier oils."},
-        {"q": "How do I hydrate sensitive skin without irritation?", "a": "Use a gentle, fragrance-free moisturiser built around humectants. Our Sensitive Moisturizing Cream uses glycerin and betaine to deliver and seal in lasting moisture, and it's fragrance-free, ECOCERT COSMOS Organic and vegan — made for sensitive, reactive skin."}
+        {"q": "How do I hydrate sensitive skin without irritation?", "a": "A fragrance-free face moisturiser for sensitive skin. Use it as the last moisturising step in your daily routine."}
       ]
     },
     "de": {
@@ -78,7 +78,7 @@
           "Auch von innen unterstützen — Wasser trinken und Alkohol sowie zu viel Koffein begrenzen hilft wirklich."
         ]},
         {"type": "h2", "text": "Sanft und parfümfrei Feuchtigkeit zurückbringen"},
-        {"type": "p", "text": "Wenn sich Ihre Haut dehydriert und reaktiv liest, zählt parfümfrei genauso wie die Feuchtigkeit selbst. Unsere Sensitive Moisturizing Cream kombiniert hautfreundliches Glycerin und Betain, um die Haut nachhaltig mit Feuchtigkeit zu versorgen und sie einzuschließen — für weiche, wohlige, nie spannende Haut. ECOCERT COSMOS Organic, vegan und für empfindliche Haut gemacht: Feuchtigkeit ohne zugesetzten Duft, der reaktive Haut oft kippt."},
+        {"type": "p", "text": "Eine parfümfreie Feuchtigkeitscreme fürs Gesicht, entwickelt für empfindliche Haut. Nach der Reinigung als letzten Pflegeschritt auftragen."},
         {"type": "product", "id": "sensitive-moisturizing-cream"},
         {"type": "quote", "text": "Pflege zur Ursache passen: Öl für trockene Haut, wasserbindende Feuchtigkeit für dehydrierte Haut. Die meisten hartnäckigen Routinen lösen einfach das Falsche."},
         {"type": "h2", "text": "Fazit"},
@@ -88,7 +88,7 @@
         {"q": "Was ist der Unterschied zwischen trockener und dehydrierter Haut?", "a": "Trockene Haut ist ein Hauttyp, dem Öl fehlt und der sich meist rau oder schuppig anfühlt. Dehydrierte Haut ist ein vorübergehender Zustand, bei dem der Oberfläche Wasser fehlt — er kann jeden Hauttyp treffen, auch ölige und Mischhaut. Trockene Haut braucht ölbasierte Pflege, dehydrierte Haut wasserbindende Feuchthaltestoffe."},
         {"q": "Was sind die Anzeichen dehydrierter Haut?", "a": "Ein matter Teint, deutlichere feine Linien, Spannungsgefühl (besonders nach der Reinigung) und Haut, die ölig sein kann und sich trotzdem ausgetrocknet anfühlt. Ein schneller Check: die Wange sanft zusammendrücken — knittert sie und springt langsam zurück, kann Dehydration vorliegen."},
         {"q": "Kann ölige Haut dehydriert sein?", "a": "Ja. Dehydration bedeutet einen Mangel an Wasser, nicht an Öl, daher können ölige und Mischhaut gleichzeitig dehydriert sein. Die Lösung ist wasserbindende Feuchtigkeit aus Feuchthaltestoffen wie Glycerin und Hyaluronsäure, nicht schwerere Öle."},
-        {"q": "Wie versorge ich empfindliche Haut ohne Reizung mit Feuchtigkeit?", "a": "Verwenden Sie eine sanfte, parfümfreie Creme auf Basis von Feuchthaltestoffen. Unsere Sensitive Moisturizing Cream nutzt Glycerin und Betain, um Feuchtigkeit zu liefern und einzuschließen, und ist parfümfrei, ECOCERT COSMOS Organic und vegan — für empfindliche, reaktive Haut gemacht."}
+        {"q": "Wie versorge ich empfindliche Haut ohne Reizung mit Feuchtigkeit?", "a": "Eine parfümfreie Feuchtigkeitscreme fürs Gesicht, entwickelt für empfindliche Haut. Nach der Reinigung als letzten Pflegeschritt auftragen."}
       ]
     },
     "nl": {
@@ -121,7 +121,7 @@
           "Ondersteun ook van binnenuit — water drinken en alcohol en te veel cafeïne beperken helpt echt."
         ]},
         {"type": "h2", "text": "Een milde, parfumvrije manier om vocht te herstellen"},
-        {"type": "p", "text": "Als je huid gedehydrateerd en reactief aanvoelt, telt parfumvrij net zo zwaar als de hydratatie zelf. Onze Sensitive Moisturizing Cream combineert huidvriendelijke glycerine en betaïne om de huid langdurig van vocht te voorzien en het in te sluiten — voor een zachte, comfortabele, nooit trekkerige huid. ECOCERT COSMOS Organic, veganistisch en gemaakt voor de gevoelige huid: hydratatie zonder toegevoegd parfum dat een reactieve huid vaak doet omslaan."},
+        {"type": "p", "text": "Een parfumvrije gezichtscrème voor de gevoelige huid. Breng na het reinigen aan als laatste hydraterende stap."},
         {"type": "product", "id": "sensitive-moisturizing-cream"},
         {"type": "quote", "text": "Pas de oplossing aan op de oorzaak: olie voor droge huid, watervasthoudende hydratatie voor gedehydrateerde huid. De meeste hardnekkige routines lossen gewoon het verkeerde op."},
         {"type": "h2", "text": "Tot slot"},
@@ -131,7 +131,7 @@
         {"q": "Wat is het verschil tussen droge en gedehydrateerde huid?", "a": "Droge huid is een huidtype dat olie mist en zich meestal ruw of schilferig voelt. Gedehydrateerde huid is een tijdelijke toestand waarbij het oppervlak water mist — het kan elk huidtype treffen, ook een vette en gemengde huid. Droge huid heeft olie-gebaseerde voeding nodig; gedehydrateerde huid watervasthoudende vochtbinders."},
         {"q": "Wat zijn de tekenen van een gedehydrateerde huid?", "a": "Een doffe teint, duidelijker zichtbare fijne lijntjes, trekkerigheid (vooral na het reinigen) en huid die vet kan zijn en zich toch uitgedroogd voelt. Een snelle check: knijp zacht in je wang — kreukt ze en veert ze langzaam terug, dan kan dehydratie aanwezig zijn."},
         {"q": "Kan een vette huid gedehydrateerd zijn?", "a": "Ja. Dehydratie gaat over een tekort aan water, niet aan olie, dus een vette en gemengde huid kan tegelijk gedehydrateerd zijn. De oplossing is watervasthoudende hydratatie uit vochtbinders zoals glycerine en hyaluronzuur, niet zwaardere oliën."},
-        {"q": "Hoe hydrateer ik een gevoelige huid zonder irritatie?", "a": "Gebruik een milde, parfumvrije moisturizer rond vochtbinders. Onze Sensitive Moisturizing Cream gebruikt glycerine en betaïne om vocht te leveren en in te sluiten, en is parfumvrij, ECOCERT COSMOS Organic en veganistisch — gemaakt voor een gevoelige, reactieve huid."}
+        {"q": "Hoe hydrateer ik een gevoelige huid zonder irritatie?", "a": "Een parfumvrije gezichtscrème voor de gevoelige huid. Breng na het reinigen aan als laatste hydraterende stap."}
       ]
     }
   }

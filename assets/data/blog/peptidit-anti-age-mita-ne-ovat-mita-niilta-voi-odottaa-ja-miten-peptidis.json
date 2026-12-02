@@ -13,249 +13,42 @@
   },
   "i18n": {
     "en": {
-      "title": "Peptidit anti‑age: mitä ne ovat, mitä niiltä voi odottaa ja miten peptidiseerumi käytetään oikein",
-      "description": "Selkeä opas peptideihin anti-age‑ihonhoidossa: realistiset odotukset, AM/PM‑käyttö, kerrostusvinkit ja hellävaraiset rutiinit.",
-      "keywords": [
-        "peptidit anti-age",
-        "peptidi ihonhoito",
-        "peptidi seerumi",
-        "peptidiseerumi",
-        "peptidi seerumi aamu",
-        "peptidi seerumi ilta",
-        "peptidi seerumi voide",
-        "peptide serum",
-        "peptides for anti-aging"
-      ],
-      "excerpt": "Peptidit ovat hellävarainen tapa tukea ihon sileämmän ja kimmoisamman näköistä pintaa. Tässä oppaassa käydään läpi, mitä peptideiltä kannattaa odottaa, milloin peptidiseerumi levitetään (aamu/ilta), miten se kerrostetaan ja miten rakennat yksinkertaisen rutiinin ilman turhaa ärsytystä.",
-      "readMins": 5,
+      "title": "How to use a peptide serum in your skincare routine",
+      "description": "Learn when to apply peptide serum, what to layer it with and what to expect from a simple routine.",
+      "excerpt": "Learn when to apply peptide serum, what to layer it with and what to expect from a simple routine.",
+      "readMins": 3,
       "body": [
         {
           "type": "p",
-          "text": "“Peptidit anti-age” kuulostaa usein lupauksilta, mutta käytännössä peptidit ovat yksi helpoimmin lähestyttävistä anti-aging‑aktiiveista: ne sopivat monelle, ja ne on yleensä helppo liittää rutiiniin ilman voimakasta kirvelyä tai hilseilyä."
-        },
-        {
-          "type": "p",
-          "text": "Tässä oppaassa kerromme, mitä peptidit ovat kosmetiikassa, millaisia näkyviä muutoksia niiltä voi realistisesti odottaa (ja milloin), sekä miten peptidiseerumi käytetään oikein aamuin/illoin – erityisesti, jos ihosi on normaali–kuiva tai herkästi ärtyvä."
+          "text": "A peptide serum is an optional step between cleansing and moisturising. Start with one product and use it consistently so you can tell how it feels on your skin."
         },
         {
           "type": "h2",
-          "text": "Mitä peptidit ovat ihonhoidossa? (Ja miksi niitä kutsutaan anti-age‑aktiiveiksi)"
+          "text": "What to expect from peptides"
         },
         {
           "type": "p",
-          "text": "Peptidit ovat lyhyitä aminohappoketjuja. Kosmetiikassa niitä käytetään tukemaan ihon hyvinvoinnin kannalta tärkeitä toimintoja – käytännössä ne toimivat “viestintuojina” tai ihoa hoitavina rakennuspalikoina eri muodoissaan. Siksi ne liitetään usein anti-aging‑ihonhoitoon: tavoitteena on ajan myötä sileämmän ja kimmoisamman näköinen iho ja pehmeämpi ihotuntuma."
-        },
-        {
-          "type": "p",
-          "text": "On hyvä muistaa, että peptidit eivät ole “pikasilottaja” samalla tavalla kuin esimerkiksi meikin alle laitettava silottava primer. Ne ovat rutiinin osa, jossa tulokset näkyvät tyypillisesti vähitellen ja erityisesti ihon tuntumassa ja pinnan ulkonäössä."
+          "text": "Peptides are short chains of amino acids. In skincare, their role depends on the specific peptide and the rest of the formula. Look for changes in how hydrated and smooth your skin looks over time, rather than expecting immediate changes to fine lines."
         },
         {
           "type": "h2",
-          "text": "Mitä peptideiltä voi odottaa – ja mitä ei"
+          "text": "When to apply a peptide serum"
         },
         {
           "type": "p",
-          "text": "Realistiset odotukset auttavat valitsemaan oikean tuotteen ja välttämään turhaa yliaktiivien kerrostamista. Peptidiseerumin käytöllä haetaan yleensä:"
-        },
-        {
-          "type": "ul",
-          "items": [
-            "Sileämmän ja pehmeämmän tuntuista ihoa (”plump”‑fiilis erityisesti, jos mukana on kosteuttavia aineita).",
-            "Hienojen juonteiden ja ihon pintakuivuuden korostumisen vähentymistä ulkonäössä, kun iho on paremmin kosteutettu ja hoitotasapainossa.",
-            "Kimmoisamman ja tasaisemman näköistä ihoa ajan myötä, kun rutiini on säännöllinen."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Sen sijaan on epäreilua odottaa peptideiltä nopeasti tapahtuvaa, dramaattista muutosta syviin ryppyihin tai veltostumiseen. Jos sinulla on jatkuvaa, selvästi pahenevaa ärsytystä, voimakasta punoitusta tai ihottumaa, on järkevää kääntyä ammattilaisen puoleen (apteekki/ihotautilääkäri) sen sijaan, että lisäät aktiivien määrää."
+          "text": "Follow the instructions on your product. In a simple routine, apply a few drops to clean skin, then follow with moisturiser. If you use it in the morning, finish with sunscreen. If you already use strong exfoliants or retinoids, try the new serum in a separate routine at first so it is easier to identify what your skin tolerates."
         },
         {
           "type": "h2",
-          "text": "Miten peptidiseerumi käytetään oikein (aamu/ilta)"
+          "text": "Choose for your skin type"
         },
         {
           "type": "p",
-          "text": "Useimmille helpoin tapa on ajatella peptidiseerumia perusseerumina: levitetään puhdistuksen jälkeen ja ennen voidetta. Jos käytät useampaa seerumia, yleissääntö on levittää ohuimmasta paksuimpaan."
-        },
-        {
-          "type": "h3",
-          "text": "Peptidi seerumi aamu"
-        },
-        {
-          "type": "ol",
-          "items": [
-            "Hellä puhdistus (tai pelkkä haalea vesi, jos ihosi on kuiva ja aamuinen puhdistus kuivattaa).",
-            "Peptidiseerumi (1–2 pumppausta/ muutama tippa; levitä kasvoille ja kaulalle).",
-            "Kasvovoide ihotyypin mukaan.",
-            "Aurinkosuoja (päivisin aina, erityisesti jos käytät muitakin aktiiveja)."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Aamulla peptidiseerumi sopii hyvin kosteuttavan ja ihoa silottavan rutiinin osaksi. Aurinkosuoja on anti-age‑perusta: ilman sitä moni “anti-aging‑tuote” jää käytännössä vajaaksi."
-        },
-        {
-          "type": "h3",
-          "text": "Peptidi seerumi ilta"
-        },
-        {
-          "type": "ol",
-          "items": [
-            "Puhdistus (meikki/aurinkosuoja pois huolellisesti).",
-            "Peptidiseerumi.",
-            "Kasvovoide – tarvittaessa hieman täyteläisempi yöksi, jos iho kiristää."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Ilta on hyvä hetki keskittyä ihon mukavuuteen ja ihon suojakerroksen tukemiseen. Jos käytät myös vahvempia aktiiveja (esim. kuorivia happoja tai retinoideja), voit pitää peptidit “palauttavana” vaihtoehtona niille illoille, jolloin haluat rutiinin tuntuvan erityisen hellävaraiselta."
-        },
-        {
-          "type": "h2",
-          "text": "Mitä voi kerrostaa peptideiden kanssa – ja mitä kannattaa varoa"
-        },
-        {
-          "type": "p",
-          "text": "Peptidit ovat yleensä helppo pari monenlaisiin rutiineihin, mutta ärsytyksen välttämiseksi kannattaa tehdä kokonaisuudesta yksinkertainen, etenkin alussa."
-        },
-        {
-          "type": "h3",
-          "text": "Hyviä parivaljakoita"
-        },
-        {
-          "type": "ul",
-          "items": [
-            "Kosteuttavat ainesosat (esim. hyaluronihappo): tukevat ihon “täyteläistä” tuntua ja vähentävät pintakuivuuden korostumista.",
-            "Kasvoöljyt ja ravitsevat voiteet (erityisesti normaali–kuivalle iholle): auttavat lukitsemaan kosteutta ja parantavat mukavuuden tunnetta.",
-            "Antioksidantit: täydentävät rutiinia päiväkäytössä, kun tavoitteena on suojata ihoa arjen rasitteilta."
-          ]
-        },
-        {
-          "type": "h3",
-          "text": "Varo näitä käytännön tilanteita"
-        },
-        {
-          "type": "ul",
-          "items": [
-            "Liian monta uutta tuotetta kerralla: jos iho reagoi, on mahdotonta tietää syytä. Lisää peptidiseerumi rutiiniin yksinään ja pidä muu rutiini ennallaan 1–2 viikkoa.",
-            "Herkkä iho + hajustetut tuotteet: jos reagoit helposti tuoksuihin, valitse mieluummin hajusteeton rutiini tai tee huolellinen koepala. (Tuoksu ei ole automaattisesti “paha”, mutta se on yleinen ärsytyksen lähde osalle käyttäjistä.)",
-            "Ylikuorinta: jos käytät happoja usein ja iho kiristelee tai punoittaa, pidä happoillat erillään ja tee väliin yksinkertaisia “peptidi + voide” -iltoja."
-          ]
-        },
-        {
-          "type": "h2",
-          "text": "Yksinkertaiset rutiinit: normaali–kuiva, herkkä ja talvikuivuus"
-        },
-        {
-          "type": "p",
-          "text": "Alla kolme käytännön rutiinipohjaa, joista voit valita yhden ja pitää sen mahdollisimman samanlaisena muutaman viikon. Se on paras tapa nähdä, tuntuuko peptidiseerumi ihollasi hyödylliseltä."
-        },
-        {
-          "type": "h3",
-          "text": "1) Normaali–kuiva iho (helppo perusrutiini)"
-        },
-        {
-          "type": "ul",
-          "items": [
-            "Aamu: hellä puhdistus → peptidiseerumi → kosteuttava voide → aurinkosuoja.",
-            "Ilta: puhdistus → peptidiseerumi → ravitsevampi voide (tarvittaessa)."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Jos iho tuntuu päivän aikana kiristävältä, syy on usein kokonaiskosteutuksessa (seerumi + voide + aurinkosuoja) eikä siinä, että tarvitsisit “vahvemman” aktiivin."
-        },
-        {
-          "type": "h3",
-          "text": "2) Herkähkö iho (minimoi ärsytys)"
-        },
-        {
-          "type": "ul",
-          "items": [
-            "Aamu: kevyt puhdistus → peptidiseerumi (ohut kerros) → yksinkertainen voide → aurinkosuoja.",
-            "Ilta: puhdistus → pelkkä voide TAI peptidiseerumi + voide (vuoropäivin)."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Aloita käyttämällä peptidiseerumia 3–4 iltana viikossa. Nosta käyttöä vähitellen, jos iho tuntuu rauhalliselta. Tee aina koepala (esim. leukalinjaan) etenkin, jos ihosi reagoi herkästi tuoksuihin tai kasviuutteisiin."
-        },
-        {
-          "type": "h3",
-          "text": "3) Talvikuivuus / sisäilma (”kerrostus, mutta fiksusti”)"
-        },
-        {
-          "type": "ul",
-          "items": [
-            "Aamu: hellä puhdistus → peptidiseerumi kostealle iholle → täyteläisempi voide → aurinkosuoja.",
-            "Ilta: puhdistus → peptidiseerumi → voide → halutessa muutama tippa kasvoöljyä viimeiseksi (jos iho on selvästi kuiva)."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Vinkki: levitä seerumi kevyesti kostealle iholle (esim. kasvosuihkeen tai puhdistuksen jäljiltä). Tämä voi tehdä rutiinista miellyttävämmän erityisesti, jos seerumissa on kosteuttavia ainesosia."
-        },
-        {
-          "type": "h2",
-          "text": "Miten valita peptidiseerumi: mitä etsiä koostumuksesta"
-        },
-        {
-          "type": "p",
-          "text": "Kun etsit peptide serum -tyyppistä tuotetta anti-age‑käyttöön, mieti ensin ihotyyppiäsi ja sitä, miltä haluat tuotteen tuntuvan. Kuiva iho hyötyy usein seerumista, jossa on sekä kosteuttajia että hoitavia lipidejä/öljyjä. Jos taas tukkeutuminen huolettaa, kevyt, nopeasti imeytyvä koostumus voi olla parempi."
-        },
-        {
-          "type": "p",
-          "text": "Katso myös kokonaisuutta: jos käytät jo useita aktiiveja (retinoidi, AHA/BHA, C‑vitamiini), peptidiseerumin rooli voi olla tasapainottaa rutiinia ja tukea ihon mukavuutta niin, ettei ärsytys vie motivaatiota."
-        },
-        {
-          "type": "h2",
-          "text": "Esimerkki: Peptide Anti-Aging Serum – kenelle se sopii?"
-        },
-        {
-          "type": "p",
-          "text": "Jos etsit ylellisemmän tuntuista peptidiseerumia normaali–kuivalle iholle, yksi vaihtoehto on seerumi, jossa yhdistyy peptidejä, kosteuttajia ja hoitavia öljyjä. Peptide Anti-Aging Serum on kuvauksensa mukaan silottava seerumi, jossa on 2% Hexapeptide-11 ja 1% Ginkgo Biloba sekä hyaluronihappoa ja antioksidanttipitoisia mustikka- ja mansikansiemenöljyjä. Tuotteella on myös hienovarainen kukkainen tuoksu ja se on COSMOS Natural sekä vegaaninen."
+          "text": "Check the ingredient list if you already know which ingredients or fragrances you prefer to avoid. Try new products on a small area first. Elira’s peptide serum is designed for normal to dry skin and goes on before moisturiser."
         },
         {
           "type": "product",
           "id": "peptide-anti-aging-serum"
-        },
-        {
-          "type": "p",
-          "text": "Kenelle tämäntyyppinen koostumus on usein käytännöllinen: jos ihosi tuntuu kuivalta, kaipaat seerumilta sekä “sileämpää” tuntua että ravitsevuutta, ja pidät kevyestä tuoksusta. Jos taas olet hyvin tuoksuherkkä, tuoksullinen seerumi voi olla riski – silloin koepala ja maltillinen käyttöönotto ovat erityisen tärkeitä."
-        },
-        {
-          "type": "h2",
-          "text": "Kuinka nopeasti tuloksia voi nähdä?"
-        },
-        {
-          "type": "p",
-          "text": "Peptidituotteissa “tulos” näkyy monelle ensin tuntemuksena: iho tuntuu pehmeämmältä ja joustavammalta, ja meikki asettuu tasaisemmin, kun pintakuivuus rauhoittuu. Ulkonäölliset muutokset (kuten juonteiden korostumisen vähentyminen kosteutuksen myötä) vaativat yleensä säännöllistä käyttöä viikkojen ajan. Jos iho ärtyy, vähennä käyttöä ja yksinkertaista rutiini mieluummin kuin lisäät uusia tuotteita."
-        },
-        {
-          "type": "h2",
-          "text": "Yhteenveto: peptidit anti-age‑rutiinissa, ilman hypeä"
-        },
-        {
-          "type": "p",
-          "text": "Peptidit ovat käytännöllinen anti-age‑valinta, kun tavoitteena on sileämmän ja kimmoisamman näköinen iho sekä mukavampi ihotuntuma – erityisesti, jos et halua aloittaa vahvimmista aktiiveista. Pidä rutiini yksinkertaisena (puhdistus → peptidiseerumi → voide → SPF), lisää tuotetta vähitellen ja suosi kokonaisuutta, joka tukee ihon kosteustasapainoa. Jos oireet ovat voimakkaita tai pitkittyviä, hae apua ammattilaiselta."
-        }
-      ],
-      "faq": [
-        {
-          "q": "Voiko peptidiseerumia käyttää joka päivä?",
-          "a": "Useimmat voivat käyttää peptidiseerumia päivittäin. Jos ihosi on herkkä tai reagoit helposti, aloita 3–4 kertaa viikossa (mieluiten iltaisin) ja lisää käyttöä vähitellen, jos iho pysyy rauhallisena."
-        },
-        {
-          "q": "Peptidi seerumi aamu vai ilta – kumpi on parempi?",
-          "a": "Molemmat käyvät. Aamulla peptidiseerumi toimii hyvin kosteuttavana ja ihoa silottavana kerroksena voiteen ja aurinkosuojan alla. Illalla se sopii yksinkertaiseen “palauttavaan” rutiiniin tai vaihtopäiviksi vahvempien aktiivien rinnalle."
-        },
-        {
-          "q": "Mitä laitetaan peptidiseerumin päälle?",
-          "a": "Tyypillisesti kasvovoide. Päivällä lisää vielä aurinkosuoja viimeiseksi. Jos iho on hyvin kuiva (esim. talvella), voit tarvittaessa lukita kosteuden muutamalla tipalla kasvoöljyä voiteen päälle iltarutiinissa."
-        },
-        {
-          "q": "Sopiiko peptidiseerumi herkälle iholle?",
-          "a": "Peptidit ovat monelle herkkäihoisellekin sopiva valinta, mutta kokonaisformula ratkaisee. Jos tuoksut tai kasviuutteet ärsyttävät ihoasi, tee koepala ja aloita harvemmalla käytöllä. Jos ärsytys on voimakasta tai jatkuu, keskeytä käyttö ja kysy neuvoa ammattilaiselta."
         }
       ]
     },

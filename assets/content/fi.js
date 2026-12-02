@@ -121,7 +121,7 @@
     "story.p3": "Valmistettu vastuullisesti EU:ssa",
     "story.cta": "Lue lisää meistä",
     "value.1.t": "Vegaaninen & puhdas",
-    "value.1.d": "Ei parabeeneja, sulfaatteja eikä eläinkokeita — aina.",
+    "value.1.d": "Vegaanista ihon- ja hiustenhoitoa päivittäiseen käyttöön.",
     "value.2.t": "Ilmastoneutraali",
     "value.2.d": "Hiilikompensoitu toimitus koko EU:hun.",
     "value.3.t": "COSMOS-sertifioitu",
@@ -239,7 +239,7 @@
   "products": {
     "sensitive-moisturizing-cream": {
       "name": "Herkän ihon kosteusvoide",
-      "desc": "Hajusteeton kosteusvoide, jossa ihoa hoitava glyseriini ja betaiini kylläävät reaktiivisen ihon pitkäkestoisella kosteudella. Rauhoittaa punoitusta ja vahvistaa kestävämpää suojakerrosta jokaisella käytöllä — jättäen ihon pehmeäksi, mukavaksi eikä koskaan kireäksi. ECOCERT COSMOS Organic, vegaaninen, herkälle iholle.",
+      "desc": "Hajusteeton kasvovoide herkälle iholle. Levitä puhtaalle iholle ihonhoitorutiinin kosteuttavana vaiheena.",
       "ingredients": "Vegaaninen · ECOCERT COSMOS Organic -sertifioitu · Hajusteeton. Täydellinen INCI-luettelo on painettu tuotepakkaukseen."
     },
     "radiant-glow-cleanser": {
@@ -254,7 +254,7 @@
     },
     "sensitive-scalp-shampoo": {
       "name": "Shampoo herkälle päänahalle",
-      "desc": "Hellävarainen ja sulfaatiton shampoo herkälle päänahalle. Miedot kookospohjaiset puhdistusaineet, ravitseva luumu-uute ja rauhoittava lehmuksenkukka auttavat vähentämään kutinan ja kireyden tunnetta. Jättää hiukset pehmeiksi, puhtaiksi ja helposti käsiteltäviksi. Dermatologisesti testattu, 98 % luonnollista alkuperää, COSMOS Natural ja vegaaninen.",
+      "desc": "Shampoo herkälle päänahalle. Hiero kosteisiin hiuksiin ja päänahkaan ja huuhtele huolellisesti.",
       "ingredients": "Aqua, Sodium Coco-Sulfate, Cocamidopropyl Betaine, Coco-Glucoside, Betaine, Glyceryl Oleate, Prunus Domestica (Plum) Fruit Extract*, Sodium Chloride, Citric Acid, Parfum, Benzyl Alcohol, Hydrolyzed Wheat Protein, Tilia Cordata (Linden) Flower Extract*, Sodium Benzoate, Potassium Sorbate, Jasminum Officinale (Jasmin) Extract, Leuconostoc/Radish Root Ferment Filtrate.  *luomuviljelystä · 98 % luonnollista alkuperää · ECOCERT COSMOS Natural."
     },
     "retinol-alternative-serum": {
@@ -264,7 +264,7 @@
     },
     "peptide-anti-aging-serum": {
       "name": "Peptidiseerumi juonteille",
-      "desc": "Silottava peptidiseerumi, jossa on 2 % heksapeptidi-11:tä, 1 % Ginkgo Bilobaa, hyaluronihappoa sekä antioksidanttipitoisia mustikan- ja mansikansiemenöljyjä. Auttaa vähentämään juonteiden näkyvyyttä ja tukee täyteläisemmän, kiinteämmän ja joustavamman näköistä ihoa. COSMOS Natural, vegaaninen, normaalille ja kuivalle iholle.",
+      "desc": "Hyaluronihappoa sisältävä peptidiseerumi normaalille ja kuivalle iholle. Levitä puhtaalle iholle ennen kosteusvoidetta.",
       "ingredients": "Aloe Barbadensis (Aloe) Leaf Juice*, Glycerin, Simmondsia Chinensis (Jojoba) Seed Oil*, Aqua/Water, Pentylene Glycol, Cetearyl Alcohol, Sodium PCA, Isoamyl Laurate, Glyceryl Stearate Citrate, Dipalmitoyl Hydroxyproline, Propanediol, Parfum/Fragrance, Caprylic/Capric Triglyceride, Fragaria Ananassa (Strawberry) Seed Oil, Vaccinium Myrtillus (Blueberry) Seed Oil*, Xanthan Gum, Hexapeptide-11, Phytosterols, Ricinus Communis (Castor) Seed Oil*, Ascorbyl Palmitate, Hydrolyzed Hyaluronic Acid, Potassium Hydroxide, Sodium Hyaluronate, Sodium Phytate, Tocopherol, Leuconostoc/Radish Root Ferment Filtrate, Ginkgo Biloba Leaf Extract, CI 77491 (Iron Oxides), Citric Acid, Sodium Benzoate, Potassium Sorbate, Glycolipids, Linalool***, Geraniol***, Citronellol***.  *luomuviljelystä  ***luonnollisista eteerisistä öljyistä · 99 % luonnollista alkuperää · 20 % luomua · COSMOS Natural, sertifioinut ECOCERT Greenlife."
     }
   }

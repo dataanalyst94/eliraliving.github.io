@@ -120,7 +120,7 @@
     "story.p3": "Verantwortungsvoll in der EU hergestellt",
     "story.cta": "Mehr über uns",
     "value.1.t": "Vegan & Clean",
-    "value.1.d": "Frei von Parabenen, Sulfaten und Tierversuchen — immer.",
+    "value.1.d": "Vegane Haut- und Haarpflege für die tägliche Routine.",
     "value.2.t": "Klimaneutral",
     "value.2.d": "Kompensierter CO₂-Versand in der gesamten EU.",
     "value.3.t": "COSMOS zertifiziert",
@@ -238,7 +238,7 @@
   "products": {
     "sensitive-moisturizing-cream": {
       "name": "Sensitive Feuchtigkeitscreme",
-      "desc": "Eine parfümfreie Feuchtigkeitscreme mit pflegendem Glycerin und Betain, die reaktive Haut langanhaltend mit Feuchtigkeit versorgt. Beruhigt Rötungen und stärkt mit jeder Anwendung eine widerstandsfähigere Hautbarriere — für ein weiches, angenehmes Hautgefühl, nie spannend. ECOCERT COSMOS Organic, vegan, für empfindliche Haut.",
+      "desc": "Eine parfümfreie Feuchtigkeitscreme fürs Gesicht, entwickelt für empfindliche Haut. Nach der Reinigung als letzten Pflegeschritt auftragen.",
       "ingredients": "Vegan · ECOCERT COSMOS Organic zertifiziert · Ohne Parfüm. Vollständige INCI-Liste auf der Verpackung."
     },
     "radiant-glow-cleanser": {
@@ -253,7 +253,7 @@
     },
     "sensitive-scalp-shampoo": {
       "name": "Sensitive Kopfhaut Shampoo",
-      "desc": "Ein sanftes, sulfatfreies Shampoo mit milden Reinigern auf Kokosbasis, pflegendem Pflaumenextrakt und beruhigender Lindenblüte für empfindliche, schnell gereizte Kopfhaut. Lindert Juckreiz und Spannungsgefühl und hinterlässt weiches, sauberes, gut kämmbares Haar — mild genug für die tägliche Anwendung. Dermatologisch getestet, 98 % natürlichen Ursprungs, COSMOS Natural, vegan, für alle Haartypen.",
+      "desc": "Ein Shampoo für empfindliche Kopfhaut. Ins nasse Haar und auf die Kopfhaut einmassieren und gründlich ausspülen.",
       "ingredients": "Aqua, Sodium Coco-Sulfate, Cocamidopropyl Betaine, Coco-Glucoside, Betaine, Glyceryl Oleate, Prunus Domestica (Plum) Fruit Extract*, Sodium Chloride, Citric Acid, Parfum, Benzyl Alcohol, Hydrolyzed Wheat Protein, Tilia Cordata (Linden) Flower Extract*, Sodium Benzoate, Potassium Sorbate, Jasminum Officinale (Jasmin) Extract, Leuconostoc/Radish Root Ferment Filtrate.  *aus biologischem Anbau · 98 % natürlichen Ursprungs · ECOCERT COSMOS Natural."
     },
     "retinol-alternative-serum": {
@@ -263,7 +263,7 @@
     },
     "peptide-anti-aging-serum": {
       "name": "Peptid Anti-Aging Serum",
-      "desc": "Ein luxuriöses, glättendes Serum mit 2 % Hexapeptid-11 und 1 % Ginkgo Biloba, dazu Hyaluronsäure und antioxidantienreiche Blaubeer- und Erdbeersamenöle. Mildert sichtbar feine Linien und Falten für vollere, festere und elastischere Haut — mit zart-blumigem Duft. COSMOS Natural, vegan, für normale bis trockene Haut.",
+      "desc": "Ein Peptidserum mit Hyaluronsäure für normale bis trockene Haut. Nach der Reinigung und vor der Feuchtigkeitscreme auftragen.",
       "ingredients": "Aloe Barbadensis (Aloe) Leaf Juice*, Glycerin, Simmondsia Chinensis (Jojoba) Seed Oil*, Aqua/Water, Pentylene Glycol, Cetearyl Alcohol, Sodium PCA, Isoamyl Laurate, Glyceryl Stearate Citrate, Dipalmitoyl Hydroxyproline, Propanediol, Parfum/Fragrance, Caprylic/Capric Triglyceride, Fragaria Ananassa (Strawberry) Seed Oil, Vaccinium Myrtillus (Blueberry) Seed Oil*, Xanthan Gum, Hexapeptide-11, Phytosterols, Ricinus Communis (Castor) Seed Oil*, Ascorbyl Palmitate, Hydrolyzed Hyaluronic Acid, Potassium Hydroxide, Sodium Hyaluronate, Sodium Phytate, Tocopherol, Leuconostoc/Radish Root Ferment Filtrate, Ginkgo Biloba Leaf Extract, CI 77491 (Iron Oxides), Citric Acid, Sodium Benzoate, Potassium Sorbate, Glycolipids, Linalool***, Geraniol***, Citronellol***.  *aus biologischem Anbau  ***aus natürlichen ätherischen Ölen · 99 % natürlichen Ursprungs · 20 % biologischen Ursprungs · COSMOS Natural zertifiziert durch ECOCERT Greenlife."
     },
     "anti-aging-duo": {

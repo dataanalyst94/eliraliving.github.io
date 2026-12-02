@@ -120,7 +120,7 @@
     "story.p3": "Responsibly made in the EU",
     "story.cta": "More about us",
     "value.1.t": "Vegan & Clean",
-    "value.1.d": "Free from parabens, sulfates and animal testing — always.",
+    "value.1.d": "Vegan skincare and haircare for everyday routines.",
     "value.2.t": "Climate-neutral",
     "value.2.d": "Offset CO₂ delivery across the EU.",
     "value.3.t": "COSMOS Certified",
@@ -238,7 +238,7 @@
   "products": {
     "sensitive-moisturizing-cream": {
       "name": "Sensitive Moisturizing Cream",
-      "desc": "A fragrance-free moisturiser with skin-loving glycerin and betaine that drench reactive skin in lasting moisture. Calms redness and reinforces a stronger, more resilient barrier with every use — leaving skin soft, comfortable and never tight. ECOCERT COSMOS Organic, vegan, for sensitive skin.",
+      "desc": "A fragrance-free face moisturiser for sensitive skin. Use it as the last moisturising step in your daily routine.",
       "ingredients": "Vegan · ECOCERT COSMOS Organic certified · Fragrance-free. Full INCI is printed on the product packaging."
     },
     "radiant-glow-cleanser": {
@@ -253,7 +253,7 @@
     },
     "sensitive-scalp-shampoo": {
       "name": "Sensitive Scalp Shampoo",
-      "desc": "A gentle, sulfate-free shampoo with mild coconut-derived cleansers, nourishing plum extract and calming linden flower for sensitive, easily-irritated scalps. Soothes itch and tightness while leaving hair soft, clean and manageable — kind enough for everyday washing. Dermatologically tested, 98% natural origin, COSMOS Natural, vegan, for all hair types.",
+      "desc": "A rinse-off shampoo for sensitive scalps. Massage into wet hair and scalp, then rinse thoroughly.",
       "ingredients": "Aqua, Sodium Coco-Sulfate, Cocamidopropyl Betaine, Coco-Glucoside, Betaine, Glyceryl Oleate, Prunus Domestica (Plum) Fruit Extract*, Sodium Chloride, Citric Acid, Parfum, Benzyl Alcohol, Hydrolyzed Wheat Protein, Tilia Cordata (Linden) Flower Extract*, Sodium Benzoate, Potassium Sorbate, Jasminum Officinale (Jasmin) Extract, Leuconostoc/Radish Root Ferment Filtrate.  *from organic farming · 98% natural origin · ECOCERT COSMOS Natural."
     },
     "retinol-alternative-serum": {
@@ -263,7 +263,7 @@
     },
     "peptide-anti-aging-serum": {
       "name": "Peptide Anti-Aging Serum",
-      "desc": "A luxurious smoothing serum with 2% Hexapeptide-11 and 1% Ginkgo Biloba, plus hyaluronic acid and antioxidant-rich blueberry and strawberry seed oils. Visibly softens fine lines and wrinkles for plumper, firmer, more elastic skin — with a delicate floral aroma. COSMOS Natural, vegan, for normal to dry skin.",
+      "desc": "A facial serum with peptides and hyaluronic acid for normal to dry skin. Apply to clean skin before moisturiser.",
       "ingredients": "Aloe Barbadensis (Aloe) Leaf Juice*, Glycerin, Simmondsia Chinensis (Jojoba) Seed Oil*, Aqua/Water, Pentylene Glycol, Cetearyl Alcohol, Sodium PCA, Isoamyl Laurate, Glyceryl Stearate Citrate, Dipalmitoyl Hydroxyproline, Propanediol, Parfum/Fragrance, Caprylic/Capric Triglyceride, Fragaria Ananassa (Strawberry) Seed Oil, Vaccinium Myrtillus (Blueberry) Seed Oil*, Xanthan Gum, Hexapeptide-11, Phytosterols, Ricinus Communis (Castor) Seed Oil*, Ascorbyl Palmitate, Hydrolyzed Hyaluronic Acid, Potassium Hydroxide, Sodium Hyaluronate, Sodium Phytate, Tocopherol, Leuconostoc/Radish Root Ferment Filtrate, Ginkgo Biloba Leaf Extract, CI 77491 (Iron Oxides), Citric Acid, Sodium Benzoate, Potassium Sorbate, Glycolipids, Linalool***, Geraniol***, Citronellol***.  *from organic farming  ***from natural essential oils · 99% natural origin · 20% organic · COSMOS Natural certified by ECOCERT Greenlife."
     },
     "anti-aging-duo": {

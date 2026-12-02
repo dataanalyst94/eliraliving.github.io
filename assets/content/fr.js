@@ -116,7 +116,7 @@
     "story.p3": "Fabriqué de façon responsable dans l’UE",
     "story.cta": "En savoir plus",
     "value.1.t": "Vegan & clean",
-    "value.1.d": "Sans parabènes, sans sulfates et sans tests sur les animaux — toujours.",
+    "value.1.d": "Des soins vegan pour la peau et les cheveux, au quotidien.",
     "value.2.t": "Climatiquement neutre",
     "value.2.d": "Livraison dans l’UE avec compensation CO₂.",
     "value.3.t": "Certifié COSMOS",
@@ -234,7 +234,7 @@
   "products": {
     "sensitive-moisturizing-cream": {
       "name": "Crème hydratante pour peaux sensibles",
-      "desc": "Une crème hydratante sans parfum, avec de la glycérine et de la bétaïne, qui enveloppe les peaux réactives d’une hydratation durable. Apaise les rougeurs et renforce la barrière cutanée, plus résistante à chaque application — pour une peau douce, confortable, jamais tiraillée. ECOCERT COSMOS Organic, vegan, pour peaux sensibles.",
+      "desc": "Une crème hydratante visage sans parfum pour les peaux sensibles. À appliquer sur peau propre en dernière étape de votre routine hydratante.",
       "ingredients": "Vegan · Certifié ECOCERT COSMOS Organic · Sans parfum. La liste INCI complète est imprimée sur l’emballage du produit."
     },
     "radiant-glow-cleanser": {
@@ -249,7 +249,7 @@
     },
     "sensitive-scalp-shampoo": {
       "name": "Shampooing cuir chevelu sensible",
-      "desc": "Un shampooing doux sans sulfates, avec des tensioactifs légers d’origine coco, de l’extrait de prune nourrissant et de la fleur de tilleul apaisante, pour les cuirs chevelus sensibles et facilement irrités. Soulage démangeaisons et sensations de tiraillement, tout en laissant les cheveux doux, propres et faciles à coiffer — assez délicat pour un lavage quotidien. Testé dermatologiquement, 98% d’origine naturelle, COSMOS Natural, vegan, pour tous types de cheveux.",
+      "desc": "Un shampooing pour cuir chevelu sensible. Massez sur les cheveux et le cuir chevelu mouillés, puis rincez soigneusement.",
       "ingredients": "Aqua, Sodium Coco-Sulfate, Cocamidopropyl Betaine, Coco-Glucoside, Betaine, Glyceryl Oleate, Prunus Domestica (Plum) Fruit Extract*, Sodium Chloride, Citric Acid, Parfum, Benzyl Alcohol, Hydrolyzed Wheat Protein, Tilia Cordata (Linden) Flower Extract*, Sodium Benzoate, Potassium Sorbate, Jasminum Officinale (Jasmin) Extract, Leuconostoc/Radish Root Ferment Filtrate.  *from organic farming · 98% natural origin · ECOCERT COSMOS Natural."
     },
     "retinol-alternative-serum": {
@@ -259,7 +259,7 @@
     },
     "peptide-anti-aging-serum": {
       "name": "Sérum anti-âge aux peptides",
-      "desc": "Un sérum lissant luxueux avec 2% d’Hexapeptide-11 et 1% de Ginkgo Biloba, enrichi en acide hyaluronique et en huiles de graines de myrtille et de fraise riches en antioxydants. Lisse visiblement ridules et rides pour une peau plus rebondie, à l’aspect plus ferme et plus élastique — avec un délicat parfum floral. COSMOS Natural, vegan, pour peaux normales à sèches. Un véritable sérum aux peptides au fini premium.",
+      "desc": "Un sérum visage aux peptides et à l’acide hyaluronique pour les peaux normales à sèches. À appliquer sur peau propre avant la crème hydratante.",
       "ingredients": "Aloe Barbadensis (Aloe) Leaf Juice*, Glycerin, Simmondsia Chinensis (Jojoba) Seed Oil*, Aqua/Water, Pentylene Glycol, Cetearyl Alcohol, Sodium PCA, Isoamyl Laurate, Glyceryl Stearate Citrate, Dipalmitoyl Hydroxyproline, Propanediol, Parfum/Fragrance, Caprylic/Capric Triglyceride, Fragaria Ananassa (Strawberry) Seed Oil, Vaccinium Myrtillus (Blueberry) Seed Oil*, Xanthan Gum, Hexapeptide-11, Phytosterols, Ricinus Communis (Castor) Seed Oil*, Ascorbyl Palmitate, Hydrolyzed Hyaluronic Acid, Potassium Hydroxide, Sodium Hyaluronate, Sodium Phytate, Tocopherol, Leuconostoc/Radish Root Ferment Filtrate, Ginkgo Biloba Leaf Extract, CI 77491 (Iron Oxides), Citric Acid, Sodium Benzoate, Potassium Sorbate, Glycolipids, Linalool***, Geraniol***, Citronellol***.  *from organic farming  ***from natural essential oils · 99% natural origin · 20% organic · COSMOS Natural certified by ECOCERT Greenlife."
     },
     "anti-aging-duo": {

@@ -16,6 +16,7 @@ const TRACK = require("./assets/data/analytics-config.js");
 const { LEGAL, DISCLAIMER } = require("./assets/data/legal-content.js");
 const { USAGE, PRODUCT_FAQ, INGREDIENTS, INGREDIENTS_PAGE } = require("./assets/data/faq-content.js");
 const { BLOG_UI, POSTS } = require("./assets/data/blog-content.js");
+const PRODUCT_SEARCH_TITLES = require("./assets/data/product-search-titles.json");
 const ingredientPage = (L) => INGREDIENTS_PAGE[L] || INGREDIENTS_PAGE.en;
 const FAQ_H = { en: "Frequently asked questions", de: "Häufige Fragen", nl: "Veelgestelde vragen", fi: "Usein kysytyt kysymykset", fr: "Questions fréquentes", it: "Domande frequenti", cs: "Časté otázky" };
 const USE_H = { en: "How to use", de: "Anwendung", nl: "Gebruik", fi: "Käyttöohjeet", fr: "Conseils d’utilisation", it: "Modo d’uso", cs: "Použití" };
@@ -564,8 +565,9 @@ function renderShop(L) {
 /* ---- PAGE: PRODUCT ----------------------------------------------------- */
 function renderProduct(L, p) {
   const m = meta(L);
-  const title = pname(L, p.id) + " – " + t(L, "cat." + p.category) + " | Elira Living";
-  const description = pdesc(L, p.id) + " " + m.productShippingNote;
+  const searchTitle = PRODUCT_SEARCH_TITLES[L]?.[p.id] || pname(L, p.id) + " – " + t(L, "cat." + p.category);
+  const title = searchTitle + " | Elira Living";
+  const description = pdesc(L, p.id) + (pdesc(L, p.id).length > 160 ? "" : " " + m.productShippingNote);
   const related = CAT.PRODUCTS.filter(x => x.id !== p.id).slice(0, 4);
   // Internal-link this product to the Journal articles that feature it (reverse
   // of each post's `related: [productId]`). Strong topical relevance for SEO + buyer education.
@@ -1372,33 +1374,28 @@ ${LANGS.map(L => `<link rel="alternate" hreflang="${L}" href="${BASE}/${L}/">`).
 function writeSitemap() {
   const pagesFor = L => {
     const list = [
-      { page: "home", pr: "1.0", cf: "weekly" },
-      { page: "shop", pr: "0.9", cf: "weekly" },
-      { page: "about", pr: "0.6" },
-      { page: "ingredients", pr: "0.7" },
-      { page: "certifications", pr: "0.7" },
-      { page: "blog", pr: "0.7", cf: "weekly" },
-      { page: "impressum", pr: "0.2" }, { page: "privacy", pr: "0.2" }, { page: "terms", pr: "0.2" }, { page: "withdrawal", pr: "0.2" }
+      { page: "home" }, { page: "shop" }, { page: "about" },
+      { page: "ingredients" }, { page: "certifications" }, { page: "blog" },
+      { page: "impressum" }, { page: "privacy" }, { page: "terms" }, { page: "withdrawal" }
     ];
-    CAT.PRODUCTS.forEach(p => list.push({ page: "product", p, pr: "0.8" }));
-    postsForLocale(L).forEach(post => list.push({ page: "post", p: post, pr: "0.6" }));
+    CAT.PRODUCTS.forEach(p => list.push({ page: "product", p }));
+    postsForLocale(L).forEach(post => list.push({ page: "post", p: post }));
     return list;
   };
-  const lastmod = new Date().toISOString().slice(0, 10);
   let urls = "";
   LANGS.forEach(L => pagesFor(L).forEach(it => {
     const loc = BASE + url(it.page, L, it.p);
     const alts = pageLanguages(it.page, it.p).map(x => `    <xhtml:link rel="alternate" hreflang="${x}" href="${BASE + url(it.page, x, it.p)}"/>`).join("\n") +
       `\n    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE + url(it.page, "en", it.p)}"/>`;
-    urls += `  <url>\n    <loc>${loc}</loc>\n${alts}\n    <lastmod>${lastmod}</lastmod>\n${it.cf ? `    <changefreq>${it.cf}</changefreq>\n` : ""}    <priority>${it.pr}</priority>\n  </url>\n`;
+    urls += `  <url>\n    <loc>${loc}</loc>\n${alts}\n  </url>\n`;
   }));
-  // Standalone research / PR assets that live outside the generated /en/de/nl
-  // tree (the clean() step never touches these). Single-language, no hreflang.
+  // Match the standalone research page's own language annotations.
   const STATIC_EXTRAS = [
-    { loc: "/research/sensitive-skin-statistics-2026.html", pr: "0.7", cf: "monthly" }
+    "/research/sensitive-skin-statistics-2026.html"
   ];
   STATIC_EXTRAS.forEach(it => {
-    urls += `  <url>\n    <loc>${BASE + it.loc}</loc>\n    <lastmod>${lastmod}</lastmod>\n${it.cf ? `    <changefreq>${it.cf}</changefreq>\n` : ""}    <priority>${it.pr}</priority>\n  </url>\n`;
+    const loc = BASE + it;
+    urls += `  <url>\n    <loc>${loc}</loc>\n    <xhtml:link rel="alternate" hreflang="en" href="${loc}"/>\n    <xhtml:link rel="alternate" hreflang="x-default" href="${loc}"/>\n  </url>\n`;
   });
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls}</urlset>\n`;
   write("sitemap.xml", xml);

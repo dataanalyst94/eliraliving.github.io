@@ -116,7 +116,7 @@
     "story.p3": "Zodpovědně vyrobeno v EU",
     "story.cta": "Více o nás",
     "value.1.t": "Veganské & čisté",
-    "value.1.d": "Bez parabenů, sulfátů a testování na zvířatech — vždy.",
+    "value.1.d": "Veganská péče o pleť a vlasy pro každý den.",
     "value.2.t": "Klimaticky neutrální",
     "value.2.d": "Kompenzace CO₂ za doručení po celé EU.",
     "value.3.t": "Certifikace COSMOS",
@@ -234,7 +234,7 @@
   "products": {
     "sensitive-moisturizing-cream": {
       "name": "Hydratační krém pro citlivou pleť",
-      "desc": "Hydratační krém bez parfemace s glycerinem a betainem, který dopřeje reaktivní pleti dlouhotrvající dávku hydratace. Zklidňuje začervenání a s každým použitím posiluje kožní bariéru — pleť zůstává jemná, komfortní a nikdy napjatá. ECOCERT COSMOS Organic, veganské, pro citlivou pleť.",
+      "desc": "Hydratační krém bez parfemace pro citlivou pleť. Nanášejte jej na čistou pleť jako poslední hydratační krok péče.",
       "ingredients": "Veganské · certifikováno ECOCERT COSMOS Organic · bez parfemace. Kompletní INCI je uvedeno na obalu produktu."
     },
     "radiant-glow-cleanser": {
@@ -249,7 +249,7 @@
     },
     "sensitive-scalp-shampoo": {
       "name": "Šampon pro citlivou pokožku hlavy",
-      "desc": "Jemný šampon bez sulfátů s šetrnými mycími složkami z kokosu, vyživujícím extraktem ze švestky a zklidňujícím květem lípy pro citlivou, snadno podrážděnou pokožku hlavy. Zmírňuje svědění a pnutí a zanechává vlasy hebké, čisté a snadno upravitelné — dostatečně jemný i pro každodenní mytí. Dermatologicky testováno, 98% přírodního původu, COSMOS Natural, veganské, pro všechny typy vlasů.",
+      "desc": "Šampon pro citlivou pokožku hlavy. Vmasírujte do mokrých vlasů a pokožky hlavy a důkladně opláchněte.",
       "ingredients": "Aqua, Sodium Coco-Sulfate, Cocamidopropyl Betaine, Coco-Glucoside, Betaine, Glyceryl Oleate, Prunus Domestica (Plum) Fruit Extract*, Sodium Chloride, Citric Acid, Parfum, Benzyl Alcohol, Hydrolyzed Wheat Protein, Tilia Cordata (Linden) Flower Extract*, Sodium Benzoate, Potassium Sorbate, Jasminum Officinale (Jasmin) Extract, Leuconostoc/Radish Root Ferment Filtrate.  *from organic farming · 98% natural origin · ECOCERT COSMOS Natural."
     },
     "retinol-alternative-serum": {
@@ -259,7 +259,7 @@
     },
     "peptide-anti-aging-serum": {
       "name": "Peptidové anti-age sérum",
-      "desc": "Luxusní vyhlazující peptidové sérum s 2% Hexapeptide-11 a 1% Ginkgo Biloba, doplněné o kyselinu hyaluronovou a antioxidačně bohaté oleje z borůvkových a jahodových semínek. Viditelně zjemňuje jemné linky a vrásky pro plnější, pevnější a pružnější vzhled pleti — s jemným květinovým aroma. COSMOS Natural, veganské, pro normální až suchou pleť.",
+      "desc": "Pleťové sérum s peptidy a kyselinou hyaluronovou pro normální až suchou pleť. Nanášejte jej na čistou pleť před hydratačním krémem.",
       "ingredients": "Aloe Barbadensis (Aloe) Leaf Juice*, Glycerin, Simmondsia Chinensis (Jojoba) Seed Oil*, Aqua/Water, Pentylene Glycol, Cetearyl Alcohol, Sodium PCA, Isoamyl Laurate, Glyceryl Stearate Citrate, Dipalmitoyl Hydroxyproline, Propanediol, Parfum/Fragrance, Caprylic/Capric Triglyceride, Fragaria Ananassa (Strawberry) Seed Oil, Vaccinium Myrtillus (Blueberry) Seed Oil*, Xanthan Gum, Hexapeptide-11, Phytosterols, Ricinus Communis (Castor) Seed Oil*, Ascorbyl Palmitate, Hydrolyzed Hyaluronic Acid, Potassium Hydroxide, Sodium Hyaluronate, Sodium Phytate, Tocopherol, Leuconostoc/Radish Root Ferment Filtrate, Ginkgo Biloba Leaf Extract, CI 77491 (Iron Oxides), Citric Acid, Sodium Benzoate, Potassium Sorbate, Glycolipids, Linalool***, Geraniol***, Citronellol***.  *from organic farming  ***from natural essential oils · 99% natural origin · 20% organic · COSMOS Natural certified by ECOCERT Greenlife."
     },
     "anti-aging-duo": {

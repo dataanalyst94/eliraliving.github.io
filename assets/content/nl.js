@@ -120,7 +120,7 @@
     "story.p3": "Verantwoord gemaakt in de EU",
     "story.cta": "Meer over ons",
     "value.1.t": "Vegan & Clean",
-    "value.1.d": "Vrij van parabenen, sulfaten en dierproeven — altijd.",
+    "value.1.d": "Vegan huid- en haarverzorging voor elke dag.",
     "value.2.t": "Klimaatneutraal",
     "value.2.d": "Gecompenseerde CO₂-verzending door heel de EU.",
     "value.3.t": "COSMOS gecertificeerd",
@@ -238,7 +238,7 @@
   "products": {
     "sensitive-moisturizing-cream": {
       "name": "Sensitieve Hydraterende Crème",
-      "desc": "Een parfumvrije moisturizer met verzorgende glycerine en betaïne die de reactieve huid langdurig hydrateert. Kalmeert roodheid en versterkt bij elk gebruik een veerkrachtigere huidbarrière — voor een zachte, comfortabele huid die nooit trekt. ECOCERT COSMOS Organic, veganistisch, voor de gevoelige huid.",
+      "desc": "Een parfumvrije gezichtscrème voor de gevoelige huid. Breng na het reinigen aan als laatste hydraterende stap.",
       "ingredients": "Vegan · ECOCERT COSMOS Organic gecertificeerd · Parfumvrij. Volledige INCI op de verpakking."
     },
     "radiant-glow-cleanser": {
@@ -253,7 +253,7 @@
     },
     "sensitive-scalp-shampoo": {
       "name": "Shampoo Gevoelige Hoofdhuid",
-      "desc": "Een milde, sulfaatvrije shampoo met zachte reinigers op kokosbasis, verzorgend pruimenextract en kalmerende lindebloesem voor de gevoelige, snel geïrriteerde hoofdhuid. Verlicht jeuk en een trekkerig gevoel en laat zacht, schoon en goed doorkambaar haar achter — mild genoeg voor dagelijks gebruik. Dermatologisch getest, 98% natuurlijke oorsprong, COSMOS Natural, veganistisch, voor alle haartypes.",
+      "desc": "Een shampoo voor de gevoelige hoofdhuid. Masseer in op nat haar en de hoofdhuid en spoel grondig uit.",
       "ingredients": "Aqua, Sodium Coco-Sulfate, Cocamidopropyl Betaine, Coco-Glucoside, Betaine, Glyceryl Oleate, Prunus Domestica (Plum) Fruit Extract*, Sodium Chloride, Citric Acid, Parfum, Benzyl Alcohol, Hydrolyzed Wheat Protein, Tilia Cordata (Linden) Flower Extract*, Sodium Benzoate, Potassium Sorbate, Jasminum Officinale (Jasmin) Extract, Leuconostoc/Radish Root Ferment Filtrate.  *uit biologische landbouw · 98% natuurlijke oorsprong · ECOCERT COSMOS Natural."
     },
     "retinol-alternative-serum": {
@@ -263,7 +263,7 @@
     },
     "peptide-anti-aging-serum": {
       "name": "Peptide Anti-Aging Serum",
-      "desc": "Een luxueus, gladmakend serum met 2% Hexapeptide-11 en 1% Ginkgo Biloba, plus hyaluronzuur en antioxidantrijke blauwebessen- en aardbeienzaadoliën. Verzacht zichtbaar fijne lijntjes en rimpels voor een voller, steviger en elastischer ogende huid — met een delicaat bloemig aroma. COSMOS Natural, veganistisch, voor de normale tot droge huid.",
+      "desc": "Een peptideserum met hyaluronzuur voor de normale tot droge huid. Breng aan op een schone huid vóór je gezichtscrème.",
       "ingredients": "Aloe Barbadensis (Aloe) Leaf Juice*, Glycerin, Simmondsia Chinensis (Jojoba) Seed Oil*, Aqua/Water, Pentylene Glycol, Cetearyl Alcohol, Sodium PCA, Isoamyl Laurate, Glyceryl Stearate Citrate, Dipalmitoyl Hydroxyproline, Propanediol, Parfum/Fragrance, Caprylic/Capric Triglyceride, Fragaria Ananassa (Strawberry) Seed Oil, Vaccinium Myrtillus (Blueberry) Seed Oil*, Xanthan Gum, Hexapeptide-11, Phytosterols, Ricinus Communis (Castor) Seed Oil*, Ascorbyl Palmitate, Hydrolyzed Hyaluronic Acid, Potassium Hydroxide, Sodium Hyaluronate, Sodium Phytate, Tocopherol, Leuconostoc/Radish Root Ferment Filtrate, Ginkgo Biloba Leaf Extract, CI 77491 (Iron Oxides), Citric Acid, Sodium Benzoate, Potassium Sorbate, Glycolipids, Linalool***, Geraniol***, Citronellol***.  *uit biologische landbouw  ***uit natuurlijke etherische oliën · 99% natuurlijke oorsprong · 20% biologische oorsprong · COSMOS Natural gecertificeerd door ECOCERT Greenlife."
     },
     "anti-aging-duo": {

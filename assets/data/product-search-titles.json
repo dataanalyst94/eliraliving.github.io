@@ -1,0 +1,42 @@
+{
+  "fi": {
+    "sensitive-moisturizing-cream": "Hajusteeton kosteusvoide herkälle iholle",
+    "radiant-glow-cleanser": "Kasvojenpuhdistusaine päivittäiseen käyttöön",
+    "purifying-toner": "Puhdistava kasvovesi seka- ja rasvoittuvalle iholle",
+    "sensitive-scalp-shampoo": "Shampoo herkälle päänahalle",
+    "retinol-alternative-serum": "Seerumi, vaihtoehto retinolille",
+    "peptide-anti-aging-serum": "Peptidiseerumi normaalille ja kuivalle iholle"
+  },
+  "de": {
+    "sensitive-moisturizing-cream": "Parfümfreie Feuchtigkeitscreme für empfindliche Haut",
+    "radiant-glow-cleanser": "Gesichtsreiniger für die tägliche Reinigung",
+    "purifying-toner": "Klärendes Gesichtswasser für Mischhaut",
+    "sensitive-scalp-shampoo": "Shampoo für empfindliche Kopfhaut",
+    "retinol-alternative-serum": "Gesichtsserum als Alternative zu Retinol",
+    "peptide-anti-aging-serum": "Peptidserum für normale bis trockene Haut"
+  },
+  "fr": {
+    "sensitive-moisturizing-cream": "Crème hydratante sans parfum pour peau sensible",
+    "radiant-glow-cleanser": "Nettoyant visage pour un usage quotidien",
+    "purifying-toner": "Lotion tonique purifiante pour peau mixte",
+    "sensitive-scalp-shampoo": "Shampooing pour cuir chevelu sensible",
+    "retinol-alternative-serum": "Sérum visage, alternative au rétinol",
+    "peptide-anti-aging-serum": "Sérum aux peptides pour peau normale à sèche"
+  },
+  "it": {
+    "sensitive-moisturizing-cream": "Crema idratante senza profumo per pelle sensibile",
+    "radiant-glow-cleanser": "Detergente viso per la pulizia quotidiana",
+    "purifying-toner": "Tonico viso purificante per pelle mista",
+    "sensitive-scalp-shampoo": "Shampoo per cuoio capelluto sensibile",
+    "retinol-alternative-serum": "Siero viso alternativo al retinolo",
+    "peptide-anti-aging-serum": "Siero ai peptidi per pelle da normale a secca"
+  },
+  "cs": {
+    "sensitive-moisturizing-cream": "Hydratační krém bez parfemace pro citlivou pleť",
+    "radiant-glow-cleanser": "Čisticí přípravek na obličej pro každý den",
+    "purifying-toner": "Čisticí tonikum pro smíšenou pleť",
+    "sensitive-scalp-shampoo": "Šampon pro citlivou pokožku hlavy",
+    "retinol-alternative-serum": "Pleťové sérum jako alternativa retinolu",
+    "peptide-anti-aging-serum": "Peptidové sérum pro normální až suchou pleť"
+  }
+}

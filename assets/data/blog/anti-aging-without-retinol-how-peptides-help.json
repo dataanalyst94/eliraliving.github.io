@@ -35,7 +35,7 @@
           "Give it time — peptides work over weeks of consistent use, not overnight."
         ]},
         {"type": "h2", "text": "A gentle peptide serum for firmer-looking skin"},
-        {"type": "p", "text": "Our Peptide Anti-Aging Serum pairs 2% Hexapeptide-11 with Ginkgo Biloba, hyaluronic acid and antioxidant-rich blueberry and strawberry seed oils to visibly soften fine lines and support plumper, firmer, more elastic-looking skin — with a delicate floral aroma. It's COSMOS Natural and vegan, and a calm choice if retinol has never been your friend."},
+        {"type": "p", "text": "A facial serum with peptides and hyaluronic acid for normal to dry skin. Apply to clean skin before moisturiser."},
         {"type": "product", "id": "peptide-anti-aging-serum"},
         {"type": "quote", "text": "Gentler isn't a compromise — for a lot of skin, it's the only approach that actually gets used long enough to see a difference."},
         {"type": "h2", "text": "The bottom line"},
@@ -45,7 +45,7 @@
         {"q": "Are peptides better than retinol for anti-aging?", "a": "Neither is simply \"better\" — they suit different skin. Retinol is more potent and faster but commonly causes redness, dryness and flaking. Peptides are gentler, generally well tolerated even on sensitive skin, and work more gradually. For reactive skin or anyone wanting a low-irritation routine, peptides are often the better fit."},
         {"q": "Can I use peptides if I have sensitive skin?", "a": "Yes — peptides are generally well tolerated and a popular choice for sensitive and reactive skin precisely because they target the look of fine lines and firmness without the sting associated with stronger actives. As always, patch test any new product first."},
         {"q": "Do peptides make skin sensitive to the sun?", "a": "No, peptides don't increase sun sensitivity the way retinol does. You should still wear SPF every morning, though — daily sun protection is the most effective habit for keeping skin looking smoother over time."},
-        {"q": "What does the Elira Peptide Anti-Aging Serum contain?", "a": "It pairs 2% Hexapeptide-11 with 1% Ginkgo Biloba, hyaluronic acid and antioxidant-rich blueberry and strawberry seed oils to visibly soften fine lines and support firmer, more elastic-looking skin. It's COSMOS Natural, vegan, and suited to normal to dry skin."}
+        {"q": "What does the Elira Peptide Anti-Aging Serum contain?", "a": "A facial serum with peptides and hyaluronic acid for normal to dry skin. Apply to clean skin before moisturiser."}
       ]
     },
     "de": {
@@ -78,7 +78,7 @@
           "Geben Sie ihm Zeit — Peptide wirken über Wochen regelmäßiger Anwendung, nicht über Nacht."
         ]},
         {"type": "h2", "text": "Ein sanftes Peptidserum für straffer wirkende Haut"},
-        {"type": "p", "text": "Unser Peptide Anti-Aging Serum kombiniert 2% Hexapeptide-11 mit Ginkgo Biloba, Hyaluronsäure und antioxidantienreichen Blaubeer- und Erdbeersamenölen, um Fältchen sichtbar zu mildern und prallere, straffere, elastischer wirkende Haut zu unterstützen — mit einem zarten Blütenduft. Es ist COSMOS Natural und vegan und eine ruhige Wahl, wenn Retinol nie Ihr Freund war."},
+        {"type": "p", "text": "Ein Peptidserum mit Hyaluronsäure für normale bis trockene Haut. Nach der Reinigung und vor der Feuchtigkeitscreme auftragen."},
         {"type": "product", "id": "peptide-anti-aging-serum"},
         {"type": "quote", "text": "Sanfter ist kein Kompromiss — für viele Hauttypen ist es der einzige Ansatz, der lange genug angewendet wird, um einen Unterschied zu sehen."},
         {"type": "h2", "text": "Fazit"},
@@ -88,7 +88,7 @@
         {"q": "Sind Peptide besser als Retinol für Anti-Aging?", "a": "Keines ist einfach \"besser\" — sie passen zu unterschiedlicher Haut. Retinol ist potenter und schneller, verursacht aber häufig Rötung, Trockenheit und Schuppung. Peptide sind sanfter, meist gut verträglich auch bei empfindlicher Haut und wirken allmählicher. Für reaktive Haut oder eine reizarme Routine sind Peptide oft die bessere Wahl."},
         {"q": "Kann ich Peptide bei empfindlicher Haut verwenden?", "a": "Ja — Peptide sind generell gut verträglich und gerade bei empfindlicher und reaktiver Haut beliebt, weil sie das Erscheinungsbild von Fältchen und Festigkeit angehen, ohne das Brennen stärkerer Wirkstoffe. Machen Sie wie immer zuerst einen Verträglichkeitstest."},
         {"q": "Machen Peptide die Haut sonnenempfindlich?", "a": "Nein, Peptide erhöhen die Sonnenempfindlichkeit nicht so wie Retinol. Tragen Sie dennoch jeden Morgen Sonnenschutz — täglicher Schutz ist die wirksamste Gewohnheit, damit die Haut mit der Zeit glatter aussieht."},
-        {"q": "Was enthält das Elira Peptide Anti-Aging Serum?", "a": "Es kombiniert 2% Hexapeptide-11 mit 1% Ginkgo Biloba, Hyaluronsäure und antioxidantienreichen Blaubeer- und Erdbeersamenölen, um Fältchen sichtbar zu mildern und straffer, elastischer wirkende Haut zu unterstützen. Es ist COSMOS Natural, vegan und für normale bis trockene Haut geeignet."}
+        {"q": "Was enthält das Elira Peptide Anti-Aging Serum?", "a": "Ein Peptidserum mit Hyaluronsäure für normale bis trockene Haut. Nach der Reinigung und vor der Feuchtigkeitscreme auftragen."}
       ]
     },
     "nl": {
@@ -121,7 +121,7 @@
           "Geef het tijd — peptiden werken over weken van consistent gebruik, niet in één nacht."
         ]},
         {"type": "h2", "text": "Een mild peptideserum voor een steviger ogende huid"},
-        {"type": "p", "text": "Ons Peptide Anti-Aging Serum combineert 2% Hexapeptide-11 met Ginkgo Biloba, hyaluronzuur en antioxidantrijke bosbessen- en aardbeienzaadoliën om fijne lijntjes zichtbaar te verzachten en een vollere, stevigere, elastischer ogende huid te ondersteunen — met een delicate bloemige geur. Het is COSMOS Natural en veganistisch, en een rustige keuze als retinol nooit je vriend is geweest."},
+        {"type": "p", "text": "Een peptideserum met hyaluronzuur voor de normale tot droge huid. Breng aan op een schone huid vóór je gezichtscrème."},
         {"type": "product", "id": "peptide-anti-aging-serum"},
         {"type": "quote", "text": "Milder is geen compromis — voor veel huid is het de enige aanpak die lang genoeg wordt gebruikt om verschil te zien."},
         {"type": "h2", "text": "Tot slot"},
@@ -131,7 +131,7 @@
         {"q": "Zijn peptiden beter dan retinol voor anti-aging?", "a": "Geen van beide is simpelweg \"beter\" — ze passen bij verschillende huid. Retinol is krachtiger en sneller, maar veroorzaakt vaak roodheid, droogheid en vervelling. Peptiden zijn milder, doorgaans goed verdragen ook op een gevoelige huid, en werken geleidelijker. Voor een reactieve huid of een routine met weinig irritatie zijn peptiden vaak de betere keuze."},
         {"q": "Kan ik peptiden gebruiken bij een gevoelige huid?", "a": "Ja — peptiden worden doorgaans goed verdragen en zijn juist bij een gevoelige en reactieve huid populair omdat ze het uiterlijk van lijntjes en stevigheid aanpakken zonder het prikken van sterkere actieve stoffen. Doe zoals altijd eerst een gevoeligheidstest met een nieuw product."},
         {"q": "Maken peptiden de huid gevoelig voor de zon?", "a": "Nee, peptiden verhogen de zonnegevoeligheid niet zoals retinol dat doet. Draag toch elke ochtend SPF — dagelijkse zonbescherming is de meest effectieve gewoonte om de huid op termijn gladder te laten ogen."},
-        {"q": "Wat zit er in het Elira Peptide Anti-Aging Serum?", "a": "Het combineert 2% Hexapeptide-11 met 1% Ginkgo Biloba, hyaluronzuur en antioxidantrijke bosbessen- en aardbeienzaadoliën om fijne lijntjes zichtbaar te verzachten en een stevigere, elastischer ogende huid te ondersteunen. Het is COSMOS Natural, veganistisch en geschikt voor een normale tot droge huid."}
+        {"q": "Wat zit er in het Elira Peptide Anti-Aging Serum?", "a": "Een peptideserum met hyaluronzuur voor de normale tot droge huid. Breng aan op een schone huid vóór je gezichtscrème."}
       ]
     },
     "fi": {

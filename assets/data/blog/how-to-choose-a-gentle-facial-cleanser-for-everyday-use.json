@@ -595,6 +595,126 @@
         {"q":"Kuinka usein kasvot kannattaa pestä?","a":"Sopiva pesutiheys riippuu ihosta ja arjesta. Monet pesevät kasvot illalla ja tarvittaessa aamulla. Jos iho kuivuu tai ärtyy, kokeile harvempaa pesua ja seuraa, miltä iho tuntuu."},
         {"q":"Sopiiko hajusteeton puhdistusaine herkälle iholle?","a":"Hajusteeton vaihtoehto voi sopia, jos ihosi reagoi hajusteisiin, mutta se ei takaa tuotteen sopivuutta kaikille. Tarkista koko ainesosaluettelo ja kokeile uutta tuotetta ensin pienelle ihoalueelle."}
       ]
+    },
+    "fr": {
+      "title": "Comment choisir un nettoyant visage doux au quotidien",
+      "description": "Gel, lait ou crème lavante : choisissez un nettoyant visage selon votre type de peau et ce que vous souhaitez retirer en fin de journée.",
+      "excerpt": "Gel, lait ou crème lavante : choisissez un nettoyant visage selon votre type de peau et ce que vous souhaitez retirer en fin de journée.",
+      "readMins": 3,
+      "body": [
+        {
+          "type": "p",
+          "text": "Le bon nettoyant retire les résidus de la journée sans laisser une sensation de tiraillement. Le choix dépend moins de la mousse que de votre peau, de votre maquillage et du confort après rinçage."
+        },
+        {
+          "type": "h2",
+          "text": "Choisir une texture selon sa peau"
+        },
+        {
+          "type": "p",
+          "text": "Pour une peau sèche, essayez un lait ou une crème lavante. Une peau mixte ou grasse peut préférer un gel qui se rince facilement. Si votre peau réagit au parfum, vérifiez la liste INCI plutôt que de vous fier à la mention « doux »."
+        },
+        {
+          "type": "h2",
+          "text": "Nettoyer sans frotter"
+        },
+        {
+          "type": "p",
+          "text": "Utilisez de l’eau tiède et massez avec le bout des doigts, sans brosse. Rincez soigneusement et séchez en tamponnant. Pour un maquillage waterproof, utilisez un démaquillant adapté au lieu de frotter ou de répéter plusieurs fois le nettoyage."
+        },
+        {
+          "type": "h2",
+          "text": "Faire un essai dans sa routine"
+        },
+        {
+          "type": "p",
+          "text": "Pour savoir si un nettoyant vous convient, gardez le reste de votre routine stable. Si la peau tire après chaque lavage, essayez une autre texture ou espacez les nettoyages. Le nettoyant Radiant Glow d’Elira s’utilise en rinçant."
+        },
+        {
+          "type": "product",
+          "id": "radiant-glow-cleanser"
+        }
+      ]
+    },
+    "it": {
+      "title": "Come scegliere un detergente viso delicato per tutti i giorni",
+      "description": "Come scegliere tra gel, latte e crema detergente in base alla pelle e alla propria routine, senza confondere la schiuma con l’efficacia.",
+      "excerpt": "Come scegliere tra gel, latte e crema detergente in base alla pelle e alla propria routine, senza confondere la schiuma con l’efficacia.",
+      "readMins": 3,
+      "body": [
+        {
+          "type": "p",
+          "text": "Il detergente quotidiano dovrebbe rimuovere residui e sebo senza lasciare la pelle che tira. La quantità di schiuma non dice se un prodotto è adatto al tuo viso."
+        },
+        {
+          "type": "h2",
+          "text": "Gel, latte o crema detergente?"
+        },
+        {
+          "type": "p",
+          "text": "Se la pelle è secca, prova un latte o una crema da risciacquare. Per la pelle mista o grassa può essere più piacevole un gel leggero. Se sai di reagire al profumo, controlla l’INCI: la dicitura «delicato» da sola non basta."
+        },
+        {
+          "type": "h2",
+          "text": "Come usarlo senza strofinare"
+        },
+        {
+          "type": "p",
+          "text": "Bagna il viso con acqua tiepida, massaggia il detergente con le dita e risciacqua bene. Se usi trucco waterproof, rimuovilo con uno struccante adatto invece di insistere con il detergente. Asciuga tamponando con un asciugamano pulito."
+        },
+        {
+          "type": "h2",
+          "text": "Valuta come si sente la pelle dopo il lavaggio"
+        },
+        {
+          "type": "p",
+          "text": "Introduci un prodotto alla volta. Se il viso tira regolarmente dopo il risciacquo, prova una consistenza diversa o riduci la frequenza. Radiant Glow di Elira è un detergente viso da risciacquare."
+        },
+        {
+          "type": "product",
+          "id": "radiant-glow-cleanser"
+        }
+      ]
+    },
+    "cs": {
+      "title": "Jak vybrat jemný čisticí přípravek na obličej",
+      "description": "Jak vybrat gel, mléko nebo krém na každodenní čištění pleti a poznat, zda vám přípravek vyhovuje.",
+      "excerpt": "Jak vybrat gel, mléko nebo krém na každodenní čištění pleti a poznat, zda vám přípravek vyhovuje.",
+      "readMins": 3,
+      "body": [
+        {
+          "type": "p",
+          "text": "Čisticí přípravek má odstranit maz a zbytky z celého dne, aniž by po opláchnutí pleť nepříjemně pnula. Samotné množství pěny o šetrnosti přípravku nic neříká."
+        },
+        {
+          "type": "h2",
+          "text": "Vybírejte podle typu pleti"
+        },
+        {
+          "type": "p",
+          "text": "Suché pleti může vyhovovat čisticí mléko nebo krém. U smíšené či mastné pleti bývá příjemný lehký gel, který se snadno oplachuje. Pokud vám vadí parfemace, ověřte si složení INCI, nejen označení „jemný“."
+        },
+        {
+          "type": "h2",
+          "text": "Čistěte vlažnou vodou a bez tření"
+        },
+        {
+          "type": "p",
+          "text": "Přípravek jemně vmasírujte konečky prstů a důkladně opláchněte. Voděodolné líčení nejdřív odstraňte vhodným odličovačem, místo abyste obličej opakovaně myli nebo drhli. Nakonec pleť jemně osušte."
+        },
+        {
+          "type": "h2",
+          "text": "Sledujte pocit po opláchnutí"
+        },
+        {
+          "type": "p",
+          "text": "Nové přípravky zkoušejte postupně. Jestliže pleť po každém umytí pne, zkuste jinou texturu nebo méně časté mytí. Radiant Glow od Elira je oplachový čisticí přípravek na obličej."
+        },
+        {
+          "type": "product",
+          "id": "radiant-glow-cleanser"
+        }
+      ]
     }
   }
 }

@@ -33,7 +33,7 @@
           "Be gentle — massage with fingertips, not nails, and don't scrub."
         ]},
         {"type": "h2", "text": "A gentle shampoo made for sensitive scalps"},
-        {"type": "p", "text": "If harsh shampoos leave your scalp tight and itchy, a formula designed for sensitivity makes the difference. Our Sensitive Scalp Shampoo is sulfate-free, with mild coconut-derived cleansers, nourishing plum extract and calming linden flower — it soothes the feeling of itch and tightness while leaving hair soft, clean and manageable. It's dermatologically tested, 98% natural origin, COSMOS Natural and vegan, and gentle enough for everyday washing."},
+        {"type": "p", "text": "Elira Living’s shampoo: A rinse-off shampoo for sensitive scalps. Massage into wet hair and scalp, then rinse thoroughly."},
         {"type": "product", "id": "sensitive-scalp-shampoo"},
         {"type": "quote", "text": "If the itch flares after every wash and there are no flakes, look at your shampoo first — it's the most common, and most fixable, cause."},
         {"type": "h2", "text": "When to see a professional"},
@@ -42,7 +42,7 @@
       "faq": [
         {"q": "Why is my scalp itchy but I have no dandruff?", "a": "An itchy scalp without flakes is usually down to irritation or dryness rather than dandruff. Common everyday causes include harsh sulfates, added fragrance, product buildup, and a dry, tight scalp. Switching to a gentle, sulfate-free shampoo is a sensible first step."},
         {"q": "Can shampoo cause an itchy scalp?", "a": "Yes. Strong sulfates and added fragrance are common triggers for a sensitive scalp, leaving it tight, dry and itchy — often most noticeable just after washing. If your itch flares after every wash with no flakes, your shampoo is a good first thing to change."},
-        {"q": "Is sulfate-free shampoo better for a sensitive scalp?", "a": "For many people, yes. Sulfate-free formulas clean more gently and are less likely to strip and irritate a sensitive scalp. Our Sensitive Scalp Shampoo uses mild coconut-derived cleansers with calming linden flower, is fragrance-conscious, dermatologically tested and gentle enough for everyday washing."},
+        {"q": "What should I check when choosing a shampoo for a sensitive scalp?", "a": "Read the full ingredient list and consider what you have tolerated before. No single ingredient label predicts how a shampoo will feel."},
         {"q": "When should I see a doctor about an itchy scalp?", "a": "If the itch is persistent or severe, or comes with a rash, sores, hair loss, or spreading redness, see a pharmacist or doctor. A gentle shampoo helps keep an everyday sensitive scalp comfortable, but it isn't a substitute for medical advice when something more is going on."}
       ]
     },
@@ -74,7 +74,7 @@
           "Sanft sein — mit den Fingerkuppen massieren, nicht mit den Nägeln, und nicht scheuern."
         ]},
         {"type": "h2", "text": "Ein sanftes Shampoo für empfindliche Kopfhaut"},
-        {"type": "p", "text": "Wenn aggressive Shampoos Ihre Kopfhaut straff und juckend hinterlassen, macht eine auf Empfindlichkeit ausgelegte Formel den Unterschied. Unser Sensitive Scalp Shampoo ist sulfatfrei, mit milden kokosbasierten Reinigern, nährendem Pflaumenextrakt und beruhigender Lindenblüte — es lindert das Gefühl von Jucken und Spannung und lässt das Haar weich, sauber und geschmeidig. Dermatologisch getestet, 98% natürlichen Ursprungs, COSMOS Natural und vegan, sanft genug für die tägliche Wäsche."},
+        {"type": "p", "text": "Das Shampoo von Elira Living: Ein Shampoo für empfindliche Kopfhaut. Ins nasse Haar und auf die Kopfhaut einmassieren und gründlich ausspülen."},
         {"type": "product", "id": "sensitive-scalp-shampoo"},
         {"type": "quote", "text": "Wenn das Jucken nach jeder Wäsche aufflammt und keine Schuppen da sind, schauen Sie zuerst auf Ihr Shampoo — die häufigste und am einfachsten behebbare Ursache."},
         {"type": "h2", "text": "Wann zum Fachmann"},
@@ -83,7 +83,7 @@
       "faq": [
         {"q": "Warum juckt meine Kopfhaut, obwohl ich keine Schuppen habe?", "a": "Eine juckende Kopfhaut ohne Schuppen liegt meist an Reizung oder Trockenheit, nicht an Schuppen. Häufige Alltagsursachen sind aggressive Sulfate, zugesetzter Duft, Produktrückstände und eine trockene, straffe Kopfhaut. Der Wechsel zu einem sanften, sulfatfreien Shampoo ist ein sinnvoller erster Schritt."},
         {"q": "Kann Shampoo eine juckende Kopfhaut verursachen?", "a": "Ja. Starke Sulfate und zugesetzter Duft sind häufige Auslöser für eine empfindliche Kopfhaut und hinterlassen sie straff, trocken und juckend — oft am stärksten direkt nach dem Waschen. Wenn das Jucken nach jeder Wäsche ohne Schuppen aufflammt, ist Ihr Shampoo das Erste zum Wechseln."},
-        {"q": "Ist sulfatfreies Shampoo besser für eine empfindliche Kopfhaut?", "a": "Für viele ja. Sulfatfreie Formeln reinigen sanfter und reizen eine empfindliche Kopfhaut seltener. Unser Sensitive Scalp Shampoo nutzt milde kokosbasierte Reiniger mit beruhigender Lindenblüte, ist duftbewusst, dermatologisch getestet und sanft genug für die tägliche Wäsche."},
+        {"q": "Worauf sollte ich bei Shampoo für empfindliche Kopfhaut achten?", "a": "Prüfen Sie die vollständige Zutatenliste und achten Sie darauf, was Sie bisher gut vertragen haben. Ein einzelner Inhaltsstoff sagt nicht voraus, wie sich das Shampoo anfühlt."},
         {"q": "Wann sollte ich wegen juckender Kopfhaut zum Arzt?", "a": "Wenn das Jucken anhaltend oder stark ist oder mit Ausschlag, wunden Stellen, Haarausfall oder sich ausbreitender Rötung einhergeht, gehen Sie zu Apotheke oder Arzt. Ein sanftes Shampoo hält eine alltäglich empfindliche Kopfhaut wohl, ersetzt aber keine medizinische Beratung, wenn mehr dahintersteckt."}
       ]
     },
@@ -115,7 +115,7 @@
           "Wees zacht — masseer met je vingertoppen, niet met je nagels, en schrob niet."
         ]},
         {"type": "h2", "text": "Een milde shampoo voor een gevoelige hoofdhuid"},
-        {"type": "p", "text": "Als agressieve shampoos je hoofdhuid strak en jeukend achterlaten, maakt een formule die op gevoeligheid is ontworpen het verschil. Onze Sensitive Scalp Shampoo is sulfaatvrij, met milde op kokos gebaseerde reinigers, voedend pruimenextract en kalmerende lindebloesem — het verzacht het gevoel van jeuk en strakheid en laat het haar zacht, schoon en handelbaar. Dermatologisch getest, 98% natuurlijke oorsprong, COSMOS Natural en veganistisch, en zacht genoeg voor dagelijks wassen."},
+        {"type": "p", "text": "De shampoo van Elira Living: Een shampoo voor de gevoelige hoofdhuid. Masseer in op nat haar en de hoofdhuid en spoel grondig uit."},
         {"type": "product", "id": "sensitive-scalp-shampoo"},
         {"type": "quote", "text": "Als de jeuk na elke wasbeurt opspeelt en er geen schilfers zijn, kijk dan eerst naar je shampoo — de meest voorkomende en best op te lossen oorzaak."},
         {"type": "h2", "text": "Wanneer naar een professional"},
@@ -124,7 +124,7 @@
       "faq": [
         {"q": "Waarom jeukt mijn hoofdhuid maar heb ik geen roos?", "a": "Een jeukende hoofdhuid zonder schilfers komt meestal door irritatie of droogheid in plaats van roos. Veelvoorkomende alledaagse oorzaken zijn agressieve sulfaten, toegevoegd parfum, productopbouw en een droge, strakke hoofdhuid. Overstappen op een milde, sulfaatvrije shampoo is een verstandige eerste stap."},
         {"q": "Kan shampoo een jeukende hoofdhuid veroorzaken?", "a": "Ja. Sterke sulfaten en toegevoegd parfum zijn veelvoorkomende triggers voor een gevoelige hoofdhuid en laten die strak, droog en jeukend achter — vaak het duidelijkst net na het wassen. Als je jeuk na elke wasbeurt opspeelt zonder schilfers, is je shampoo het eerste om te veranderen."},
-        {"q": "Is sulfaatvrije shampoo beter voor een gevoelige hoofdhuid?", "a": "Voor veel mensen wel. Sulfaatvrije formules reinigen milder en irriteren een gevoelige hoofdhuid minder snel. Onze Sensitive Scalp Shampoo gebruikt milde op kokos gebaseerde reinigers met kalmerende lindebloesem, is parfumbewust, dermatologisch getest en zacht genoeg voor dagelijks wassen."},
+        {"q": "Waar let ik op bij shampoo voor een gevoelige hoofdhuid?", "a": "Bekijk de volledige ingrediëntenlijst en let op wat je eerder goed verdroeg. Eén ingrediënt zegt niet hoe een shampoo zal aanvoelen."},
         {"q": "Wanneer moet ik met een jeukende hoofdhuid naar de dokter?", "a": "Als de jeuk aanhoudend of hevig is, of gepaard gaat met uitslag, wondjes, haaruitval of uitbreidende roodheid, ga dan naar een apotheker of arts. Een milde shampoo helpt een alledaags gevoelige hoofdhuid comfortabel te houden, maar vervangt geen medisch advies als er meer aan de hand is."}
       ]
     }
