@@ -3,11 +3,11 @@
   <channel>
     <title>Elira Living (IT)</title>
     <link>https://www.eliraliving.com/it/</link>
-    <description>Skincare e haircare naturali vegani certificati ECOCERT COSMOS. Cruelty-free, prodotti nell’UE. Spedizione gratuita e climate-neutral in tutta l’UE.</description>
+    <description>Skincare e haircare naturali vegani certificati ECOCERT COSMOS. Cruelty-free, prodotti nell’UE. Spedizione gratuita a impatto climatico neutro in tutta l’UE.</description>
     <item>
       <g:id>EL-SC-CREAM-50-IT</g:id>
       <g:title>Crema Idratante per Pelle Sensibile</g:title>
-      <g:description>Crema idratante viso senza profumo per pelli sensibili. Applicala sulla pelle pulita come ultimo passaggio idratante della routine.</g:description>
+      <g:description>Una crema viso idratante senza profumo, pensata per la pelle sensibile. Usala come ultimo step idratante della tua routine quotidiana.</g:description>
       <g:link>https://www.eliraliving.com/it/products/sensitive-moisturizing-cream.html</g:link>
       <g:image_link>https://www.eliraliving.com/assets/img/products/de/sensitive-moisturizing-cream.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -50,7 +50,7 @@
     <item>
       <g:id>EL-SC-CLEAN-145-IT</g:id>
       <g:title>Detergente Viso Radiant Glow</g:title>
-      <g:description>Un detergente quotidiano delicato che scioglie trucco, impurità ed eccesso di sebo senza mai aggredire la pelle. Lascia l’incarnato pulito, fresco e visibilmente luminoso — mai che tira o “scricchiola” — così è un piacere usarlo mattina e sera. COSMOS Natural, vegano, per tutti i tipi di pelle.</g:description>
+      <g:description>Un detergente delicato per l’uso quotidiano che scioglie trucco, impurità ed eccesso di sebo senza mai seccare la pelle. Lascia l’incarnato pulito, fresco e visibilmente luminoso — mai che tira o “che scricchiola” — per un piacere d’uso mattina e sera. COSMOS Natural, vegano, per tutti i tipi di pelle.</g:description>
       <g:link>https://www.eliraliving.com/it/products/radiant-glow-cleanser.html</g:link>
       <g:image_link>https://www.eliraliving.com/assets/img/products/de/radiant-glow-cleanser.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -93,7 +93,7 @@
     <item>
       <g:id>EL-SC-TONER-200-IT</g:id>
       <g:title>Tonico Purificante</g:title>
-      <g:description>Un tonico purificante con acqua di lavanda lenitiva, cetriolo idratante e un tocco di acido salicilico (BHA) delicato, per liberare i pori e riequilibrare la pelle grassa e mista. Affina e rinfresca per un risultato più uniforme, liscio e senza lucidità — senza bruciore. 99% di origine naturale, senza profumo, COSMOS Natural, vegano.</g:description>
+      <g:description>Un tonico purificante con acqua lenitiva di lavanda, cetriolo idratante e un tocco di acido salicilico (BHA) delicato, che libera i pori e riequilibra la pelle grassa e mista. Affina e rinfresca per un finish più uniforme, liscio e senza lucidità — senza pizzicare. 99% di origine naturale, senza profumo, COSMOS Natural, vegano.</g:description>
       <g:link>https://www.eliraliving.com/it/products/purifying-toner.html</g:link>
       <g:image_link>https://www.eliraliving.com/assets/img/products/de/purifying-toner.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -135,8 +135,8 @@
     </item>
     <item>
       <g:id>EL-HC-SHAMP-400-IT</g:id>
-      <g:title>Shampoo per Cute Sensibile</g:title>
-      <g:description>Shampoo per cute sensibile. Massaggialo su capelli e cuoio capelluto bagnati, quindi risciacqua con cura.</g:description>
+      <g:title>Shampoo Cute Sensibile</g:title>
+      <g:description>Uno shampoo da risciacquo per shampoo cute sensibile. Massaggia su capelli e cuoio capelluto bagnati, poi risciacqua accuratamente.</g:description>
       <g:link>https://www.eliraliving.com/it/products/sensitive-scalp-shampoo.html</g:link>
       <g:image_link>https://www.eliraliving.com/assets/img/products/de/sensitive-scalp-shampoo.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -179,7 +179,7 @@
     <item>
       <g:id>EL-SC-SERUM-30-IT</g:id>
       <g:title>Siero Alternativa al Retinolo</g:title>
-      <g:description>Un siero anti-età naturale e delicato con 2% di Bidens Pilosa — un’alternativa vegetale al retinolo — e acido ialuronico. Migliora visibilmente la grana della pelle e attenua linee sottili e macchie scure, senza irritazioni. COSMOS Natural, vegano, per tutti i tipi di pelle.</g:description>
+      <g:description>Un siero anti-età naturale e delicato con 2% di Bidens Pilosa — un’alternativa vegetale al retinolo per pelle sensibile — più acido ialuronico. Affina visibilmente la grana della pelle e attenua linee sottili e macchie scure, senza irritazioni. COSMOS Natural, vegano, per tutti i tipi di pelle.</g:description>
       <g:link>https://www.eliraliving.com/it/products/retinol-alternative-serum.html</g:link>
       <g:image_link>https://www.eliraliving.com/assets/img/products/de/retinol-alternative-serum.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -222,7 +222,7 @@
     <item>
       <g:id>EL-SC-PEP-30-IT</g:id>
       <g:title>Siero Anti-Età ai Peptidi</g:title>
-      <g:description>Siero viso ai peptidi e acido ialuronico per pelli da normali a secche. Applicalo sulla pelle pulita prima della crema idratante.</g:description>
+      <g:description>Un siero ai peptidi con acido ialuronico per pelle da normale a secca. Applica sulla pelle pulita prima della crema idratante.</g:description>
       <g:link>https://www.eliraliving.com/it/products/peptide-anti-aging-serum.html</g:link>
       <g:image_link>https://www.eliraliving.com/assets/img/products/de/peptide-anti-aging-serum.jpg</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -265,7 +265,7 @@
     <item>
       <g:id>EL-BND-AAD-IT</g:id>
       <g:title>Duo Anti-Età</g:title>
-      <g:description>Due dei nostri sieri anti-età più amati insieme, con il 10% di sconto rispetto all’acquisto separato. Il Siero Alternativa al Retinolo (2% Bidens Pilosa) migliora la grana e attenua le linee sottili; il Siero Anti-Età ai Peptidi (Hexapeptide-11 + Ginkgo Biloba) leviga per una pelle dall’aspetto più pieno e compatto. Entrambi contengono acido ialuronico per l’idratazione. COSMOS Natural, vegano, made in the EU.</g:description>
+      <g:description>Due dei nostri sieri anti-età più amati insieme, con il 10% di sconto rispetto all’acquisto separato. Siero Alternativa al Retinolo (2% Bidens Pilosa) affina la texture e attenua le linee sottili; Siero Anti-Età ai Peptidi (Hexapeptide-11 + Ginkgo Biloba) leviga per una pelle dall’aspetto più rimpolpato e compatto. Entrambi contengono acido ialuronico per idratare. COSMOS Natural, vegani, prodotti nell’UE.</g:description>
       <g:link>https://www.eliraliving.com/it/products/anti-aging-duo.html</g:link>
       <g:image_link>https://www.eliraliving.com/assets/img/products/de/anti-aging-duo.jpg</g:image_link>
       <g:additional_image_link>https://www.eliraliving.com/assets/img/products/de/retinol-alternative-serum.jpg</g:additional_image_link>
