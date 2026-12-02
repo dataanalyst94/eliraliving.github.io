@@ -3,11 +3,11 @@
     "usage": {
       "sensitive-moisturizing-cream": "Appliquez matin et soir sur peau propre, en dernière étape de votre routine. Convient à un usage quotidien sur peau sensible.",
       "radiant-glow-cleanser": "Massez une petite quantité sur peau humide matin et soir, puis rincez à l’eau tiède.",
-      "purifying-toner": "Après le nettoyage, appliquez sur le visage avec des mains propres ou un coton, en évitant le contour des yeux. Utilisez matin et soir.",
+      "purifying-toner": "Après le nettoyage, appliquez sur le visage avec des mains propres ou un coton, en évitant le contour des yeux. À utiliser matin et soir.",
       "sensitive-scalp-shampoo": "Massez sur cheveux et cuir chevelu mouillés, faites mousser, puis rincez soigneusement. Assez doux pour un usage fréquent.",
-      "retinol-alternative-serum": "Nettoyez le visage puis séchez en tamponnant. Appliquez quelques gouttes sur le visage et le cou, puis massez délicatement. Utilisez matin et/ou soir, avant la crème hydratante ; évitez le contour des yeux.",
-      "peptide-anti-aging-serum": "Appliquez quelques gouttes sur peau propre puis massez délicatement. Utilisez matin et/ou soir avant la crème hydratante. Évitez le contour des yeux.",
-      "anti-aging-duo": "Utilisez le Sérum Alternative au rétinol le soir et le Sérum Anti-Âge aux peptides le matin (ou un soir sur deux) — les deux s’appliquent sur peau propre, légèrement humide, avant la crème hydratante. Faites un test cutané au préalable si vous les introduisez en même temps."
+      "retinol-alternative-serum": "Nettoyez votre visage et séchez en tapotant. Appliquez quelques gouttes sur le visage et le cou, puis massez délicatement. Utilisez matin et/ou soir, avant la crème hydratante ; évitez le contour des yeux.",
+      "peptide-anti-aging-serum": "Appliquez quelques gouttes sur peau propre, puis massez délicatement. Utilisez matin et/ou soir avant la crème hydratante. Évitez le contour des yeux.",
+      "anti-aging-duo": "Utilisez le Sérum Alternative au rétinol le soir et le Sérum anti-âge aux peptides le matin (ou alternez un soir sur deux) — les deux s’appliquent sur peau propre, légèrement humide, avant la crème hydratante. Effectuez d’abord un test cutané si vous les introduisez tous les deux en même temps."
     },
     "productFaq": {
       "sensitive-moisturizing-cream": [
@@ -17,7 +17,7 @@
         },
         {
           "q": "Contient-elle du parfum ou des huiles essentielles ?",
-          "a": "Non — elle est entièrement sans parfum, ce qui en fait un excellent choix pour les peaux réactives, sujettes aux allergies ou à l’eczéma."
+          "a": "Non — elle est totalement sans parfum, ce qui en fait un excellent choix pour les peaux réactives, sujettes aux allergies ou à l’eczéma."
         },
         {
           "q": "Est-elle vegan et cruelty-free ?",
@@ -27,39 +27,39 @@
       "radiant-glow-cleanser": [
         {
           "q": "À quel type de peau ce nettoyant visage convient-il ?",
-          "a": "À tous les types de peau, y compris normales et grasses. Il élimine en douceur les impuretés et l’excès de sébum sans décaper ni laisser de sensation de tiraillement."
+          "a": "À tous les types de peau, y compris normales et grasses. Il élimine en douceur les impuretés et l’excès de sébum, sans décaper ni tirer la peau."
         },
         {
           "q": "Est-ce un nettoyant naturel et vegan ?",
-          "a": "Oui — vegan et certifié ECOCERT COSMOS Natural, formulé avec des ingrédients sélectionnés avec exigence."
+          "a": "Oui — vegan et certifié ECOCERT COSMOS Natural, formulé avec des ingrédients rigoureusement sélectionnés."
         },
         {
-          "q": "À quelle fréquence dois-je l’utiliser ?",
-          "a": "Tous les jours, matin et soir. Massez sur peau humide puis rincez."
+          "q": "À quelle fréquence l’utiliser ?",
+          "a": "Chaque jour, matin et soir. Massez sur peau humide puis rincez."
         }
       ],
       "purifying-toner": [
         {
-          "q": "Cette lotion tonique aide-t-elle les peaux grasses ou sujettes aux imperfections ?",
-          "a": "Oui. Elle aide à débarrasser les pores de l’excès de sébum et des impuretés et contribue à équilibrer les peaux grasses et mixtes, grâce à l’acide salicylique associé à de l’eau de lavande bio et du concombre."
+          "q": "Ce tonique aide-t-il les peaux grasses ou sujettes aux imperfections ?",
+          "a": "Oui. Il aide à libérer les pores de l’excès de sébum et des impuretés, et contribue à équilibrer les peaux grasses et mixtes, grâce à l’acide salicylique associé à de l’eau de lavande bio et du concombre."
         },
         {
-          "q": "La lotion tonique est-elle sans parfum ?",
-          "a": "Oui, aucun parfum n’est ajouté. Elle contient une petite quantité d’alcool, typique des toniques purifiants, équilibrée par la glycérine et le concombre pour garder la peau souple."
+          "q": "Le tonique est-il sans parfum ?",
+          "a": "Oui, sans parfum ajouté. Il contient une petite quantité d’alcool, typique des toniques clarifiants, équilibrée par la glycérine et le concombre pour préserver le confort et la souplesse de la peau."
         },
         {
-          "q": "Comment utiliser une lotion tonique ?",
-          "a": "Après le nettoyage, appliquez sur le visage avec des mains propres ou un coton, en évitant les yeux, puis poursuivez avec une crème hydratante."
+          "q": "Comment utiliser un tonique ?",
+          "a": "Après le nettoyage, appliquez sur le visage avec des mains propres ou un coton, en évitant les yeux, puis poursuivez avec votre crème hydratante."
         }
       ],
       "sensitive-scalp-shampoo": [
         {
-          "q": "Ce shampooing est-il adapté à un cuir chevelu sensible ou qui démange ?",
-          "a": "Oui. C’est une formule douce, testée dermatologiquement, conçue pour les cuirs chevelus délicats et facilement irrités, adaptée à tous les types de cheveux."
+          "q": "Ce shampooing convient-il à un cuir chevelu sensible ou sujet aux démangeaisons ?",
+          "a": "Oui. Une formule douce, testée dermatologiquement, conçue pour les cuirs chevelus délicats, facilement irrités, et adaptée à tous types de cheveux."
         },
         {
           "q": "Est-il vegan et doux sans sulfates agressifs ?",
-          "a": "Oui — vegan, certifié ECOCERT COSMOS Natural, et basé sur des agents lavants doux sélectionnés pour les cuirs chevelus sensibles."
+          "a": "Oui — vegan, certifié ECOCERT COSMOS Natural, et basé sur des agents lavants doux, sélectionnés pour les cuirs chevelus sensibles."
         },
         {
           "q": "Puis-je l’utiliser tous les jours ?",
@@ -68,8 +68,8 @@
       ],
       "retinol-alternative-serum": [
         {
-          "q": "Est-ce un vrai rétinol ?",
-          "a": "Non — c’est une alternative au rétinol peau sensible, douce et d’origine végétale, basée sur 2% de Bidens Pilosa. Elle offre des bénéfices lissants façon rétinol, sans l’irritation, et convient donc aux peaux sensibles comme à tous les types de peau."
+          "q": "S’agit-il d’un vrai rétinol ?",
+          "a": "Non — c’est une alternative au rétinol peau sensible, d’origine végétale et douce, formulée avec 2% de Bidens Pilosa. Elle offre un effet lissant type rétinol, sans l’irritation, et convient ainsi aux peaux sensibles comme à tous les types de peau."
         },
         {
           "q": "Comment et quand utiliser le sérum ?",
@@ -83,14 +83,14 @@
       "anti-aging-duo": [
         {
           "q": "Que contient le Duo Anti-Âge ?",
-          "a": "Un Sérum Alternative au rétinol 30ml format standard et un sérum aux peptides 30ml format standard — les mêmes produits vendus à l’unité, réunis avec 10% de réduction."
+          "a": "Un Sérum Alternative au rétinol 30ml format standard et un sérum aux peptides anti-âge 30ml format standard — les mêmes produits vendus séparément, réunis avec 10% de remise."
         },
         {
           "q": "Puis-je utiliser les deux sérums ensemble ?",
-          "a": "Oui. Beaucoup de personnes utilisent le Sérum Alternative au rétinol le soir et le Sérum Anti-Âge aux peptides le matin, ou les alternent. Faites un test cutané au préalable si vous débutez avec l’un ou l’autre."
+          "a": "Oui. Beaucoup de personnes utilisent le Sérum Alternative au rétinol le soir et le sérum aux peptides le matin, ou les alternent. Faites d’abord un test cutané si vous découvrez l’un ou l’autre."
         },
         {
-          "q": "Le coffret est-il vegan et certifié COSMOS ?",
+          "q": "Le duo est-il vegan et certifié COSMOS ?",
           "a": "Oui — les deux sérums sont 100% vegan et certifiés ECOCERT COSMOS Natural, fabriqués dans l’UE."
         }
       ]
@@ -100,31 +100,31 @@
         "name": "Lavender Flower Water",
         "inci": "Lavandula Angustifolia Flower Water",
         "what": "Eau florale bio distillée à partir de lavande.",
-        "why": "Apaise et tonifie la peau et apporte à notre lotion tonique une base douce, d’origine naturelle."
+        "why": "Apaise et tonifie la peau, et apporte à notre tonique une base douce d’origine naturelle."
       },
       {
         "name": "Cucumber Extract",
         "inci": "Cucumis Sativus Fruit Extract",
-        "what": "Extrait bio du fruit du concombre.",
-        "why": "Hydrate et rafraîchit, aidant à équilibrer les peaux grasses et mixtes."
+        "what": "Extrait bio de fruit de concombre.",
+        "why": "Hydrate et rafraîchit, contribuant à équilibrer les peaux grasses et mixtes."
       },
       {
         "name": "Salicylic Acid",
         "inci": "Salicylic Acid",
         "what": "Un acide bêta-hydroxylé (BHA).",
-        "why": "Aide à éliminer en douceur l’excès de sébum et à garder les pores dégagés, pour une peau visiblement plus fraîche et plus nette."
+        "why": "Aide à éliminer en douceur l’excès de sébum et à maintenir les pores nets, pour une peau d’apparence plus fraîche et plus nette."
       },
       {
         "name": "Glycerin",
         "inci": "Glycerin",
-        "what": "Humectant d’origine végétale, obtenu à partir d’ingrédients bio.",
-        "why": "Attire et retient l’hydratation pour une peau souple, sans sensation de tiraillement."
+        "what": "Humectant d’origine végétale, fabriqué à partir d’ingrédients bio.",
+        "why": "Attire et retient l’hydratation pour que la peau reste souple, sans sensation de tiraillement."
       },
       {
         "name": "Betaine",
         "inci": "Betaine",
-        "what": "Actif hydratant d’origine naturelle.",
-        "why": "Apporte une hydratation douce et améliore le toucher de peau, sans alourdir."
+        "what": "Agent hydratant d’origine naturelle.",
+        "why": "Apporte une hydratation douce et améliore le toucher peau, sans effet lourd."
       },
       {
         "name": "Plum Extract",
@@ -135,7 +135,7 @@
       {
         "name": "Linden Flower Extract",
         "inci": "Tilia Cordata Flower Extract",
-        "what": "Extrait bio de fleurs de tilleul.",
+        "what": "Extrait bio de fleur de tilleul.",
         "why": "Apaise le cuir chevelu et favorise une sensation de confort et d’équilibre."
       },
       {
@@ -148,28 +148,28 @@
     "ingredientsPage": {
       "title": "À propos de nos ingrédients",
       "lead": "Chaque formule Elira Living est vegan et certifiée ECOCERT COSMOS. Voici ce qu’elle contient — et pourquoi.",
-      "intro": "Nous pensons que vous devez savoir exactement ce que vous appliquez sur votre peau et vos cheveux. Ci-dessous, nous expliquons les ingrédients clés de notre gamme avec des mots simples. Les listes INCI complètes sont imprimées sur chaque produit."
+      "intro": "Nous pensons que vous devez savoir exactement ce que vous appliquez sur votre peau et vos cheveux. Ci-dessous, nous expliquons les ingrédients clés de notre gamme en termes simples. Les listes INCI complètes figurent sur chaque produit."
     }
   },
   "it": {
     "usage": {
-      "sensitive-moisturizing-cream": "Applica mattina e sera sulla pelle detersa come ultimo step della routine. Adatta all’uso quotidiano sulla pelle sensibile.",
+      "sensitive-moisturizing-cream": "Applica mattina e sera sulla pelle detersa, come ultimo step della routine. Adatta all’uso quotidiano sulla pelle sensibile.",
       "radiant-glow-cleanser": "Massaggia una piccola quantità sulla pelle umida mattina e sera, poi risciacqua con acqua tiepida.",
       "purifying-toner": "Dopo la detersione, applica sul viso con mani pulite o con un dischetto di cotone, evitando il contorno occhi. Usa mattina e sera.",
-      "sensitive-scalp-shampoo": "Massaggia su capelli e cute bagnati, emulsiona e poi risciacqua accuratamente. Delicato, ideale anche per lavaggi frequenti.",
-      "retinol-alternative-serum": "Detergi il viso e tampona. Applica alcune gocce su viso e collo e massaggia delicatamente. Usa mattina e/o sera, prima della crema; evita il contorno occhi.",
-      "peptide-anti-aging-serum": "Applica alcune gocce sulla pelle pulita e massaggia delicatamente. Usa mattina e/o sera prima della crema. Evita il contorno occhi.",
-      "anti-aging-duo": "Usa il Retinol-Alternative Serum la sera e il Peptide Anti-Aging Serum al mattino (oppure alternali a sere alterne): entrambi si applicano su pelle pulita, leggermente umida, prima della crema. Se li introduci insieme, fai prima un patch test."
+      "sensitive-scalp-shampoo": "Massaggia su capelli e cute bagnati, emulsiona, poi risciacqua accuratamente. Abbastanza delicato per un uso frequente.",
+      "retinol-alternative-serum": "Detergi il viso e tampona per asciugare. Applica qualche goccia su viso e collo e massaggia delicatamente. Usa al mattino e/o alla sera, prima della crema idratante; evita il contorno occhi.",
+      "peptide-anti-aging-serum": "Applica qualche goccia sulla pelle pulita e massaggia delicatamente. Usa al mattino e/o alla sera prima della crema idratante. Evita il contorno occhi.",
+      "anti-aging-duo": "Usa il Retinol-Alternative Serum la sera e il siero ai peptidi (Peptide Anti-Aging Serum) al mattino (oppure alternali la sera) — entrambi si applicano su pelle pulita, leggermente umida, prima della crema idratante. Se li introduci insieme, fai prima un patch test."
     },
     "productFaq": {
       "sensitive-moisturizing-cream": [
         {
-          "q": "Questa crema idratante è adatta alla pelle sensibile o reattiva?",
+          "q": "Questa crema idratante è adatta a pelle sensibile o reattiva?",
           "a": "Sì. È senza profumo, vegana e certificata ECOCERT COSMOS Organic, formulata per lenire e rinforzare la pelle sensibile e facilmente irritabile."
         },
         {
           "q": "Contiene profumo o oli essenziali?",
-          "a": "No: è completamente priva di profumo, quindi è un’ottima scelta per pelle reattiva, soggetta ad allergie o a eczema."
+          "a": "No — è completamente senza profumo, quindi è una scelta adatta per pelle reattiva, soggetta ad allergie o a eczema."
         },
         {
           "q": "È vegana e cruelty-free?",
@@ -178,72 +178,72 @@
       ],
       "radiant-glow-cleanser": [
         {
-          "q": "Per quale tipo di pelle è indicato questo detergente viso?",
-          "a": "Per tutti i tipi di pelle, inclusa normale e grassa. Rimuove delicatamente impurità e sebo in eccesso senza seccare né dare sensazione di pelle che tira."
+          "q": "Per che tipo di pelle è indicato questo detergente viso?",
+          "a": "Per tutti i tipi di pelle, inclusa normale e grassa. Rimuove delicatamente impurità e sebo in eccesso senza seccare né lasciare la pelle che tira."
         },
         {
           "q": "È un detergente naturale e vegano?",
-          "a": "Sì: vegano e certificato ECOCERT COSMOS Natural, realizzato con ingredienti da filiere selezionate."
+          "a": "Sì — vegano e certificato ECOCERT COSMOS Natural, realizzato con ingredienti di origine controllata."
         },
         {
-          "q": "Con quale frequenza dovrei usarlo?",
+          "q": "Con che frequenza dovrei usarlo?",
           "a": "Ogni giorno, mattina e sera. Massaggia sulla pelle umida e risciacqua."
         }
       ],
       "purifying-toner": [
         {
-          "q": "Questo tonico aiuta in caso di pelle grassa o a tendenza imperfezioni?",
-          "a": "Sì. Libera i pori da sebo in eccesso e impurità e aiuta a riequilibrare la pelle grassa e mista, grazie all’acido salicilico con acqua di lavanda biologica e cetriolo."
+          "q": "Questo tonico aiuta con pelle grassa o a tendenza imperfezioni?",
+          "a": "Sì. Aiuta a liberare i pori da sebo in eccesso e impurità e a riequilibrare pelle grassa e mista, grazie all’acido salicilico con acqua di lavanda biologica e cetriolo."
         },
         {
           "q": "Il tonico è senza profumo?",
-          "a": "Sì, non contiene profumo aggiunto. Contiene una piccola quantità di alcol tipica dei tonici purificanti, bilanciata da glicerina e cetriolo per mantenere la pelle morbida."
+          "a": "Sì, non contiene profumo aggiunto. Contiene una piccola quantità di alcol tipica dei tonici purificanti, bilanciata con glicerina e cetriolo per mantenere la pelle confortevole."
         },
         {
           "q": "Come si usa un tonico?",
-          "a": "Dopo la detersione, applicalo sul viso con mani pulite o con un dischetto di cotone evitando il contorno occhi, poi prosegui con la crema idratante."
+          "a": "Dopo la detersione, applica sul viso con mani pulite o un dischetto di cotone, evitando gli occhi, poi prosegui con la crema idratante."
         }
       ],
       "sensitive-scalp-shampoo": [
         {
           "q": "Questo shampoo è indicato per cute sensibile o che prude?",
-          "a": "Sì. È una formula delicata, dermatologicamente testata, pensata per cute fragile e facilmente irritabile e adatta a tutti i tipi di capelli."
+          "a": "Sì. È una formula delicata, dermatologicamente testata, pensata per la cute fragile e facilmente irritabile, adatta a tutti i tipi di capelli."
         },
         {
-          "q": "È vegano e con tensioattivi delicati (senza solfati aggressivi)?",
-          "a": "Sì: vegano, certificato ECOCERT COSMOS Natural e basato su detergenti delicati selezionati per le cuti sensibili."
+          "q": "È vegano e delicato (senza tensioattivi aggressivi)?",
+          "a": "Sì — vegano, certificato ECOCERT COSMOS Natural, e basato su detergenti delicati selezionati per la cute sensibile."
         },
         {
-          "q": "Posso usarlo tutti i giorni?",
-          "a": "Sì, è abbastanza delicato per un uso frequente. Massaggia su capelli e cute bagnati, emulsiona e risciacqua."
+          "q": "Posso usarlo ogni giorno?",
+          "a": "Sì, è abbastanza delicato per un uso frequente. Massaggia su capelli e cute bagnati, emulsiona, poi risciacqua."
         }
       ],
       "retinol-alternative-serum": [
         {
           "q": "È un vero retinolo?",
-          "a": "No: è un’alternativa al retinolo per pelle sensibile, delicata e di origine vegetale, basata su 2% Bidens Pilosa, per un effetto levigante simile al retinolo senza irritazione, adatta anche alle pelli sensibili e a tutti i tipi di pelle."
+          "a": "No — è un’alternativa al retinolo pelle sensibile, delicata e di origine vegetale, basata su 2% Bidens Pilosa: offre benefici leviganti simili al retinolo senza l’irritazione, quindi è adatta a pelle sensibile e a tutti i tipi di pelle."
         },
         {
-          "q": "Come e quando uso il siero?",
-          "a": "Applica alcune gocce sulla pelle pulita mattina e/o sera, prima della crema idratante, e massaggia delicatamente. Evita il contorno occhi."
+          "q": "Come e quando si usa il siero?",
+          "a": "Applica qualche goccia sulla pelle pulita al mattino e/o alla sera, prima della crema idratante, e massaggia delicatamente. Evita il contorno occhi."
         },
         {
           "q": "È vegano e certificato?",
-          "a": "Sì: 100% vegano e certificato COSMOS Natural da ECOCERT Greenlife, con il 99% di ingredienti di origine naturale e acido ialuronico per l’idratazione."
+          "a": "Sì — 100% vegano e certificato COSMOS Natural da ECOCERT Greenlife, con il 99% di ingredienti di origine naturale e acido ialuronico per l’idratazione."
         }
       ],
       "anti-aging-duo": [
         {
           "q": "Cosa include l’Anti-Aging Duo?",
-          "a": "Un Retinol-Alternative Serum da 30 ml in formato full size e un Peptide Anti-Aging Serum da 30 ml in formato full size: gli stessi prodotti venduti singolarmente, in un set con 10% di sconto."
+          "a": "Un Retinol-Alternative Serum da 30ml in formato standard e un Peptide Anti-Aging Serum da 30ml in formato standard — gli stessi prodotti venduti singolarmente, in bundle con il 10% di sconto."
         },
         {
           "q": "Posso usare entrambi i sieri insieme?",
-          "a": "Sì. Molte persone usano il siero ai peptidi al mattino e il Retinol-Alternative Serum la sera, oppure li alternano. Se non hai mai usato uno dei due, fai prima un patch test."
+          "a": "Sì. Molte persone usano il Retinol-Alternative Serum la sera e il siero ai peptidi (Peptide Anti-Aging Serum) al mattino, oppure li alternano. Se non hai mai usato uno dei due, fai prima un patch test."
         },
         {
-          "q": "Il set è vegano e certificato COSMOS?",
-          "a": "Sì: entrambi i sieri sono 100% vegani e certificati ECOCERT COSMOS Natural, prodotti nell’UE."
+          "q": "Il bundle è vegano e certificato COSMOS?",
+          "a": "Sì — entrambi i sieri sono 100% vegani e certificati ECOCERT COSMOS Natural, prodotti nell’UE."
         }
       ]
     },
@@ -251,38 +251,38 @@
       {
         "name": "Acqua di Fiori di Lavanda",
         "inci": "Lavandula Angustifolia Flower Water",
-        "what": "Acqua floreale biologica distillata dalla lavanda.",
+        "what": "Acqua floreale biologica distillata dai fiori di lavanda.",
         "why": "Lenisce e tonifica la pelle e dà al nostro tonico una base delicata di origine naturale."
       },
       {
         "name": "Estratto di Cetriolo",
         "inci": "Cucumis Sativus Fruit Extract",
-        "what": "Estratto biologico del frutto del cetriolo.",
-        "why": "Idrata e rinfresca, contribuendo a riequilibrare la pelle grassa e mista."
+        "what": "Estratto biologico del frutto di cetriolo.",
+        "why": "Idrata e rinfresca, aiutando a riequilibrare pelle grassa e mista."
       },
       {
         "name": "Acido Salicilico",
         "inci": "Salicylic Acid",
         "what": "Un beta-idrossiacido (BHA).",
-        "why": "Aiuta a rimuovere delicatamente il sebo in eccesso e a mantenere i pori puliti, per una pelle dall’aspetto più fresco e uniforme."
+        "why": "Aiuta delicatamente a rimuovere il sebo in eccesso e a mantenere i pori puliti, per una pelle dall’aspetto più fresco e uniforme."
       },
       {
         "name": "Glicerina",
         "inci": "Glycerin",
         "what": "Umettante di origine vegetale, ottenuto con ingredienti biologici.",
-        "why": "Attira e trattiene l’idratazione, così la pelle resta morbida e non “che tira”."
+        "why": "Attira e trattiene l’idratazione, così la pelle resta morbida e confortevole, non “che tira”."
       },
       {
         "name": "Betaina",
         "inci": "Betaine",
         "what": "Agente idratante di origine naturale.",
-        "why": "Aggiunge un’idratazione delicata e migliora la sensorialità della pelle senza appesantire."
+        "why": "Aggiunge idratazione delicata e migliora la sensorialità sulla pelle senza appesantire."
       },
       {
         "name": "Estratto di Prugna",
         "inci": "Prunus Domestica Fruit Extract",
         "what": "Estratto biologico del frutto di prugna.",
-        "why": "Condiziona capelli e cuoio capelluto nel nostro shampoo cute sensibile."
+        "why": "Condiziona capelli e cute nel nostro shampoo cute sensibile."
       },
       {
         "name": "Estratto di Fiori di Tiglio",
@@ -293,35 +293,35 @@
       {
         "name": "Coco-Glucoside",
         "inci": "Coco-Glucoside",
-        "what": "Detergente delicato di origine zuccherina e da cocco.",
-        "why": "Deterge con dolcezza: scelto per le cuti sensibili al posto di detergenti aggressivi."
+        "what": "Detergente delicato derivato da zuccheri e cocco.",
+        "why": "Detergenza delicata — scelto per la cute sensibile al posto di tensioattivi aggressivi."
       }
     ],
     "ingredientsPage": {
       "title": "Scopri i nostri ingredienti",
-      "lead": "Ogni formula Elira Living è vegana e certificata ECOCERT COSMOS. Ecco cosa c’è dentro — e perché.",
-      "intro": "Crediamo che tu debba sapere esattamente cosa applichi su pelle e capelli. Qui sotto spieghiamo, in modo semplice, gli ingredienti chiave della nostra gamma. Le liste INCI complete sono stampate su ogni prodotto."
+      "lead": "Ogni formula Elira Living è vegana e certificata ECOCERT COSMOS. Ecco cosa contiene — e perché.",
+      "intro": "Crediamo che tu debba sapere esattamente cosa applichi su pelle e capelli. Qui sotto spieghiamo in modo semplice gli ingredienti chiave della nostra gamma. L’elenco INCI completo è riportato su ogni prodotto."
     }
   },
   "cs": {
     "usage": {
-      "sensitive-moisturizing-cream": "Nanášejte ráno i večer na čistou pleť jako poslední krok rutiny. Vhodné pro každodenní použití na citlivé pleti.",
-      "radiant-glow-cleanser": "Malé množství vmasírujte do vlhké pleti ráno i večer a poté opláchněte vlažnou vodou.",
+      "sensitive-moisturizing-cream": "Naneste ráno i večer na čistou pleť jako poslední krok rutiny. Vhodné pro každodenní použití na citlivou pleť.",
+      "radiant-glow-cleanser": "Ráno i večer vmasírujte malé množství do navlhčené pleti a poté opláchněte vlažnou vodou.",
       "purifying-toner": "Po vyčištění pleti naneste na obličej čistýma rukama nebo vatovým tamponkem, vyhněte se očnímu okolí. Používejte ráno i večer.",
-      "sensitive-scalp-shampoo": "Vmasírujte do mokrých vlasů a pokožky hlavy, napěňte a důkladně opláchněte. Dostatečně jemný i pro časté použití.",
-      "retinol-alternative-serum": "Vyčistěte pleť a jemně osušte. Naneste pár kapek na obličej a krk a zlehka vmasírujte. Používejte ráno a/nebo večer před hydratačním krémem; vyhněte se očnímu okolí.",
-      "peptide-anti-aging-serum": "Naneste několik kapek na čistou pleť a jemně vmasírujte. Používejte ráno a/nebo večer před hydratačním krémem. Vyhněte se očnímu okolí.",
-      "anti-aging-duo": "Retinol-Alternative Serum používejte večer a Peptide Anti-Aging Serum ráno (nebo je střídejte po večerech) — obě séra patří na čistou, lehce vlhkou pleť před hydratačním krémem. Pokud zavádíte obě najednou, nejprve proveďte patch test."
+      "sensitive-scalp-shampoo": "Vmasírujte do mokrých vlasů a pokožky hlavy, napěňte a důkladně opláchněte. Jemný i pro časté používání.",
+      "retinol-alternative-serum": "Pleť vyčistěte a jemně osušte. Naneste pár kapek na obličej a krk a šetrně vmasírujte. Používejte ráno a/nebo večer před hydratační péčí; vyhněte se očnímu okolí.",
+      "peptide-anti-aging-serum": "Naneste pár kapek na čistou pleť a jemně vmasírujte. Používejte ráno a/nebo večer před hydratační péčí. Vyhněte se očnímu okolí.",
+      "anti-aging-duo": "Večer používejte Retinol-Alternative Serum a ráno Peptide Anti-Aging Serum (nebo je střídejte ob den) — oba patří na čistou, lehce navlhčenou pleť před hydratační péčí. Pokud oba zavádíte najednou, nejdřív proveďte test snášenlivosti na malé ploše."
     },
     "productFaq": {
       "sensitive-moisturizing-cream": [
         {
           "q": "Je tento hydratační krém vhodný pro citlivou nebo reaktivní pleť?",
-          "a": "Ano. Je bez parfemace, veganský a certifikovaný ECOCERT COSMOS Organic, vytvořený tak, aby zklidňoval a posiloval citlivou pleť se sklonem k podráždění."
+          "a": "Ano. Je bez parfemace, veganský a certifikovaný ECOCERT COSMOS Organic. Je navržen tak, aby zklidňoval a posiloval citlivou pleť, která se snadno podráždí."
         },
         {
           "q": "Obsahuje parfemaci nebo esenciální oleje?",
-          "a": "Ne — je zcela bez parfemace, takže je skvělou volbou pro reaktivní pleť se sklonem k alergiím nebo ekzému."
+          "a": "Ne — je zcela bez parfemace, takže je vhodnou volbou pro reaktivní pleť, pleť se sklony k alergiím i k ekzému."
         },
         {
           "q": "Je veganský a cruelty-free?",
@@ -330,8 +330,8 @@
       ],
       "radiant-glow-cleanser": [
         {
-          "q": "Pro jaký typ pleti je tento čisticí gel určený?",
-          "a": "Pro všechny typy pleti včetně normální a mastné. Jemně odstraňuje nečistoty i přebytečný maz, aniž by pleť vysušoval nebo zanechával nepříjemně napjatou."
+          "q": "Pro jaký typ pleti je tento čisticí gel na obličej určený?",
+          "a": "Pro všechny typy pleti, včetně normální a mastné. Jemně odstraňuje nečistoty i přebytečný maz, aniž by pleť zbytečně vysušoval nebo stahoval."
         },
         {
           "q": "Je to přírodní veganský čisticí produkt?",
@@ -339,120 +339,120 @@
         },
         {
           "q": "Jak často ho mám používat?",
-          "a": "Každý den, ráno i večer. Vmasírujte do vlhké pleti a opláchněte."
+          "a": "Denně, ráno i večer. Vmasírujte do navlhčené pleti a opláchněte."
         }
       ],
       "purifying-toner": [
         {
-          "q": "Pomáhá toto tonikum mastné pleti nebo pleti se sklonem k nedokonalostem?",
-          "a": "Ano. Pomáhá uvolňovat póry od přebytečného mazu a nečistot a podporuje rovnováhu mastné a smíšené pleti díky kyselině salicylové v kombinaci s organickou levandulovou vodou a okurkou."
+          "q": "Pomáhá toto tonikum mastné nebo problematické pleti?",
+          "a": "Ano. Čistí póry od přebytečného mazu a nečistot a pomáhá vyrovnávat mastnou a smíšenou pleť díky kyselině salicylové v kombinaci s organickou levandulovou vodou a okurkou."
         },
         {
           "q": "Je tonikum bez parfemace?",
-          "a": "Ano, bez přidané parfemace. Obsahuje malé množství alkoholu typické pro čisticí tonika, vyvážené glycerinem a okurkou, aby pleť zůstala příjemně pružná."
+          "a": "Ano, neobsahuje přidanou parfemaci. Obsahuje malé množství alkoholu typické pro dočišťující tonika, které je vyvážené glycerinem a okurkou, aby pleť zůstala pružná."
         },
         {
-          "q": "Jak tonikum používat?",
-          "a": "Po vyčištění pleti naneste na obličej čistýma rukama nebo vatovým tamponkem, vyhněte se očnímu okolí, a poté pokračujte hydratačním krémem."
+          "q": "Jak se tonikum používá?",
+          "a": "Po vyčištění pleti naneste na obličej čistýma rukama nebo vatovým tamponkem, vyhněte se očnímu okolí, a poté pokračujte hydratační péčí."
         }
       ],
       "sensitive-scalp-shampoo": [
         {
-          "q": "Je tento šampon vhodný pro citlivou nebo svědící pokožku hlavy?",
-          "a": "Ano. Jemné, dermatologicky testované složení pro delikátní, snadno podrážděnou pokožku hlavy; vhodné pro všechny typy vlasů."
+          "q": "Je tento šampon pro citlivou pokožku hlavy vhodný při citlivé nebo svědivé pokožce?",
+          "a": "Ano. Jde o jemné, dermatologicky testované složení vytvořené pro citlivou, snadno podrážděnou pokožku hlavy a vhodné pro všechny typy vlasů."
         },
         {
-          "q": "Je veganský a jemný i bez agresivních sulfátů?",
-          "a": "Ano — veganský, certifikovaný ECOCERT COSMOS Natural a postavený na šetrných mycích složkách vybraných pro citlivou pokožku hlavy. Ideální jako šampon pro citlivou pokožku hlavy."
+          "q": "Je veganský a šetrný bez agresivních sulfátů?",
+          "a": "Ano — veganský, certifikovaný ECOCERT COSMOS Natural a postavený na jemných mycích složkách zvolených pro citlivou pokožku hlavy."
         },
         {
           "q": "Mohu ho používat každý den?",
-          "a": "Ano, je dostatečně jemný i pro časté použití. Vmasírujte do mokrých vlasů a pokožky hlavy, napěňte a opláchněte."
+          "a": "Ano, je dostatečně jemný pro časté používání. Vmasírujte do mokrých vlasů a pokožky hlavy, napěňte a opláchněte."
         }
       ],
       "retinol-alternative-serum": [
         {
           "q": "Je to skutečný retinol?",
-          "a": "Ne — je to jemná, rostlinná alternativa retinolu pro citlivou pleť i všechny typy pleti, založená na 2% Bidens Pilosa. Nabízí vyhlazující efekt podobný retinolu bez typického podráždění."
+          "a": "Ne — je to jemná, rostlinná alternativa retinolu založená na 2% Bidens Pilosa. Poskytuje vyhlazující efekt podobný retinolu bez podráždění, takže je vhodná jako alternativa retinolu pro citlivou pleť i pro všechny typy pleti."
         },
         {
           "q": "Jak a kdy sérum používat?",
-          "a": "Naneste pár kapek na čistou pleť ráno a/nebo večer, před hydratačním krémem, a jemně vmasírujte. Vyhněte se očnímu okolí."
+          "a": "Naneste pár kapek na čistou pleť ráno a/nebo večer před hydratační péčí a jemně vmasírujte. Vyhněte se očnímu okolí."
         },
         {
           "q": "Je veganské a certifikované?",
-          "a": "Ano — 100% veganské a certifikované COSMOS Natural od ECOCERT Greenlife, s 99 % ingrediencí přírodního původu a kyselinou hyaluronovou pro hydrataci."
+          "a": "Ano — 100% veganské a certifikované COSMOS Natural organizací ECOCERT Greenlife, s 99% ingrediencí přírodního původu a kyselinou hyaluronovou pro hydrataci."
         }
       ],
       "anti-aging-duo": [
         {
-          "q": "Co obsahuje Anti-Aging Duo?",
-          "a": "Jedno plné balení 30 ml Retinol-Alternative Serum a jedno plné balení 30 ml Peptide Anti-Aging Serum — stejné produkty, které se prodávají i samostatně, v setu se slevou 10 %."
+          "q": "Co obsahuje sada Anti-Aging Duo?",
+          "a": "Jedno plné balení 30 ml Retinol-Alternative Serum a jedno plné balení 30 ml Peptide Anti-Aging Serum — stejné produkty jako při samostatném prodeji, v sadě se slevou 10%."
         },
         {
-          "q": "Mohu používat obě séra zároveň?",
-          "a": "Ano. Mnoho lidí používá Retinol-Alternative Serum večer a peptidové sérum (Peptide Anti-Aging Serum) ráno, případně je střídá. Pokud je používáte poprvé, nejprve proveďte patch test."
+          "q": "Mohu používat obě séra společně?",
+          "a": "Ano. Mnoho lidí používá Retinol-Alternative Serum večer a peptidové sérum Peptide Anti-Aging Serum ráno, případně je střídá. Pokud s některým z nich začínáte, nejdřív proveďte test snášenlivosti na malé ploše."
         },
         {
-          "q": "Je set veganský a COSMOS certifikovaný?",
+          "q": "Je sada veganská a COSMOS certifikovaná?",
           "a": "Ano — obě séra jsou 100% veganská a certifikovaná ECOCERT COSMOS Natural, vyrobená v EU."
         }
       ]
     },
     "ingredients": [
       {
-        "name": "Lavender Flower Water",
+        "name": "Květová voda z levandule",
         "inci": "Lavandula Angustifolia Flower Water",
         "what": "Organická květová voda destilovaná z levandule.",
         "why": "Zklidňuje a tonizuje pleť a tvoří jemný, přirozeně získaný základ našeho tonika."
       },
       {
-        "name": "Cucumber Extract",
+        "name": "Extrakt z okurky",
         "inci": "Cucumis Sativus Fruit Extract",
         "what": "Organický extrakt z plodu okurky.",
-        "why": "Hydratuje a osvěžuje, pomáhá vyvažovat mastnou a smíšenou pleť."
+        "why": "Hydratuje a osvěžuje, pomáhá vyrovnávat mastnou a smíšenou pleť."
       },
       {
-        "name": "Salicylic Acid",
+        "name": "Kyselina salicylová",
         "inci": "Salicylic Acid",
         "what": "Beta-hydroxykyselina (BHA).",
-        "why": "Jemně pomáhá odstranit přebytečný maz a udržovat póry čisté pro svěžejší, čistší vzhled pleti."
+        "why": "Jemně odstraňuje přebytečný maz a pomáhá udržovat póry čisté, pro svěží a čistší vzhled pleti."
       },
       {
         "name": "Glycerin",
         "inci": "Glycerin",
-        "what": "Rostlinný humektant vyrobený s použitím organických surovin.",
-        "why": "Přitahuje a udržuje vlhkost, takže pleť zůstává pružná, ne nepříjemně napjatá."
+        "what": "Rostlinný humektant vyrobený z organických surovin.",
+        "why": "Přitahuje a váže vlhkost, takže pleť zůstává pružná, ne napjatá."
       },
       {
-        "name": "Betaine",
+        "name": "Betain",
         "inci": "Betaine",
         "what": "Přirozeně získaná hydratační složka.",
         "why": "Dodává jemnou hydrataci a zlepšuje pocit na pleti bez zatížení."
       },
       {
-        "name": "Plum Extract",
+        "name": "Extrakt ze švestky",
         "inci": "Prunus Domestica Fruit Extract",
         "what": "Organický extrakt z plodu švestky.",
-        "why": "Pomáhá pečovat o vlasy i pokožku hlavy v našem šetrném šamponu."
+        "why": "Pečuje o vlasy i pokožku hlavy v našem šamponu pro citlivou pokožku hlavy."
       },
       {
-        "name": "Linden Flower Extract",
+        "name": "Extrakt z lipového květu",
         "inci": "Tilia Cordata Flower Extract",
-        "what": "Organický extrakt z květů lípy.",
-        "why": "Zklidňuje pokožku hlavy a podporuje příjemný, vyvážený pocit."
+        "what": "Organický extrakt z lipového květu.",
+        "why": "Zklidňuje pokožku hlavy a podporuje její komfortní, vyvážený pocit."
       },
       {
         "name": "Coco-Glucoside",
         "inci": "Coco-Glucoside",
         "what": "Jemná mycí složka z cukru a kokosu.",
-        "why": "Čistí šetrně — vybraná pro citlivou pokožku hlavy jako alternativa k agresivním detergentům."
+        "why": "Čistí šetrně — u citlivé pokožky hlavy je upřednostněn před agresivními detergenty."
       }
     ],
     "ingredientsPage": {
       "title": "O našich ingrediencích",
-      "lead": "Každé složení Elira Living je veganské a certifikované ECOCERT COSMOS. Tady je, co obsahuje — a proč.",
-      "intro": "Věříme, že byste měli přesně vědět, co si nanášíte na pleť a do vlasů. Níže srozumitelně vysvětlujeme klíčové ingredience napříč celou řadou. Kompletní INCI seznamy najdete na každém produktu."
+      "lead": "Každé složení Elira Living je veganské a certifikované ECOCERT COSMOS. Podívejte se, co je uvnitř — a proč.",
+      "intro": "Věříme, že máte vědět, co přesně dáváte na pleť i do vlasů. Níže srozumitelně vysvětlujeme klíčové ingredience napříč naší řadou. Kompletní INCI seznamy najdete vytištěné na každém produktu."
     }
   }
 }
