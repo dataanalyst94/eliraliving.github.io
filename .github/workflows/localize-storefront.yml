@@ -1,14 +1,9 @@
 name: Generate EU storefront localizations
 
 on:
+  # Language source files are maintained after their initial generation.
+  # Regeneration costs model usage and can overwrite reviewed copy.
   workflow_dispatch: {}
-  push:
-    branches: [ main ]
-    paths:
-      - '.github/workflows/localize-storefront.yml'
-      - 'tools/generate-storefront-locales.mjs'
-      - 'assets/data/faq-content.js'
-      - 'build.js'
 
 permissions:
   contents: write

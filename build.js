@@ -573,11 +573,17 @@ function renderProduct(L, p) {
   const searchTitle = PRODUCT_SEARCH_TITLES[L]?.[p.id] || pname(L, p.id) + " – " + t(L, "cat." + p.category);
   const title = searchTitle + " | Elira Living";
   const description = pdesc(L, p.id) + (pdesc(L, p.id).length > 160 ? "" : " " + m.productShippingNote);
-  const related = CAT.PRODUCTS.filter(x => x.id !== p.id).slice(0, 4);
+  const duoComponents = ["peptide-anti-aging-serum", "retinol-alternative-serum"];
+  const priorityRelated = p.id === "anti-aging-duo" ? duoComponents
+    : duoComponents.includes(p.id) ? ["anti-aging-duo"] : [];
+  const related = [
+    ...priorityRelated.map(id => CAT.getProduct(id)),
+    ...CAT.PRODUCTS.filter(x => x.id !== p.id && !priorityRelated.includes(x.id)),
+  ].slice(0, 4);
   // Internal-link this product to the Journal articles that feature it (reverse
   // of each post's `related: [productId]`). Strong topical relevance for SEO + buyer education.
   const guideProductIds = p.id === "anti-aging-duo"
-    ? new Set([p.id, "peptide-anti-aging-serum", "retinol-alternative-serum"])
+    ? new Set([p.id, ...duoComponents])
     : new Set([p.id]);
   const guides = postsForLocale(L).filter(post => (post.related || []).some(id => guideProductIds.has(id))).slice(0, 4);
   const features = (CAT.getProduct(p.id).featureKeys || []).map(k => `<span class="tag">${esc(feat(L, k))}</span>`).join("");

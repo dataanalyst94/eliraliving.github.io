@@ -5,7 +5,8 @@
     "purifying-toner": "Puhdistava kasvovesi seka- ja rasvoittuvalle iholle",
     "sensitive-scalp-shampoo": "Shampoo herkälle päänahalle",
     "retinol-alternative-serum": "Seerumi, vaihtoehto retinolille",
-    "peptide-anti-aging-serum": "Peptidiseerumi normaalille ja kuivalle iholle"
+    "peptide-anti-aging-serum": "Peptidiseerumi normaalille ja kuivalle iholle",
+    "anti-aging-duo": "Kasvoseerumisetti: peptidiseerumi ja retinolin vaihtoehto"
   },
   "de": {
     "sensitive-moisturizing-cream": "Parfümfreie Feuchtigkeitscreme für empfindliche Haut",
@@ -13,7 +14,8 @@
     "purifying-toner": "Klärendes Gesichtswasser für Mischhaut",
     "sensitive-scalp-shampoo": "Shampoo für empfindliche Kopfhaut",
     "retinol-alternative-serum": "Gesichtsserum als Alternative zu Retinol",
-    "peptide-anti-aging-serum": "Peptidserum für normale bis trockene Haut"
+    "peptide-anti-aging-serum": "Peptidserum für normale bis trockene Haut",
+    "anti-aging-duo": "Gesichtsserum-Set mit Peptiden und Retinol-Alternative"
   },
   "fr": {
     "sensitive-moisturizing-cream": "Crème hydratante sans parfum pour peau sensible",
@@ -21,7 +23,8 @@
     "purifying-toner": "Lotion tonique purifiante pour peau mixte",
     "sensitive-scalp-shampoo": "Shampooing pour cuir chevelu sensible",
     "retinol-alternative-serum": "Sérum visage, alternative au rétinol",
-    "peptide-anti-aging-serum": "Sérum aux peptides pour peau normale à sèche"
+    "peptide-anti-aging-serum": "Sérum aux peptides pour peau normale à sèche",
+    "anti-aging-duo": "Duo de sérums : peptides et alternative au rétinol"
   },
   "it": {
     "sensitive-moisturizing-cream": "Crema idratante senza profumo per pelle sensibile",
@@ -29,7 +32,8 @@
     "purifying-toner": "Tonico viso purificante per pelle mista",
     "sensitive-scalp-shampoo": "Shampoo per cuoio capelluto sensibile",
     "retinol-alternative-serum": "Siero viso alternativo al retinolo",
-    "peptide-anti-aging-serum": "Siero ai peptidi per pelle da normale a secca"
+    "peptide-anti-aging-serum": "Siero ai peptidi per pelle da normale a secca",
+    "anti-aging-duo": "Duo di sieri: peptidi e alternativa al retinolo"
   },
   "cs": {
     "sensitive-moisturizing-cream": "Hydratační krém bez parfemace pro citlivou pleť",
@@ -37,6 +41,7 @@
     "purifying-toner": "Čisticí tonikum pro smíšenou pleť",
     "sensitive-scalp-shampoo": "Šampon pro citlivou pokožku hlavy",
     "retinol-alternative-serum": "Pleťové sérum jako alternativa retinolu",
-    "peptide-anti-aging-serum": "Peptidové sérum pro normální až suchou pleť"
+    "peptide-anti-aging-serum": "Peptidové sérum pro normální až suchou pleť",
+    "anti-aging-duo": "Sada pleťových sér: peptidy a alternativa retinolu"
   }
 }

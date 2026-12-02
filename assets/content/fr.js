@@ -56,7 +56,7 @@
     "lifestyle.alt3": "Femme utilisant un sérum aux peptides dans son salon",
     "lifestyle.alt4": "Homme appliquant une crème hydratante dans sa salle de bain",
     "journal.homeTitle": "Pour les questions auxquelles votre étagère ne peut pas répondre.",
-    "meta.langName": "Anglais",
+    "meta.langName": "Français",
     "nav.shop": "Boutique",
     "nav.skincare": "Soins visage",
     "nav.haircare": "Soins cheveux",

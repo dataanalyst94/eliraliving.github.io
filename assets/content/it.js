@@ -249,7 +249,7 @@
     },
     "sensitive-scalp-shampoo": {
       "name": "Shampoo Cute Sensibile",
-      "desc": "Uno shampoo da risciacquo per shampoo cute sensibile. Massaggia su capelli e cuoio capelluto bagnati, poi risciacqua accuratamente.",
+      "desc": "Shampoo per cute sensibile. Massaggialo su capelli e cuoio capelluto bagnati, quindi risciacqua con cura.",
       "ingredients": "Aqua, Sodium Coco-Sulfate, Cocamidopropyl Betaine, Coco-Glucoside, Betaine, Glyceryl Oleate, Prunus Domestica (Plum) Fruit Extract*, Sodium Chloride, Citric Acid, Parfum, Benzyl Alcohol, Hydrolyzed Wheat Protein, Tilia Cordata (Linden) Flower Extract*, Sodium Benzoate, Potassium Sorbate, Jasminum Officinale (Jasmin) Extract, Leuconostoc/Radish Root Ferment Filtrate.  *from organic farming · 98% natural origin · ECOCERT COSMOS Natural."
     },
     "retinol-alternative-serum": {

@@ -266,6 +266,11 @@
       "name": "Peptidiseerumi juonteille",
       "desc": "Hyaluronihappoa sisältävä peptidiseerumi normaalille ja kuivalle iholle. Levitä puhtaalle iholle ennen kosteusvoidetta.",
       "ingredients": "Aloe Barbadensis (Aloe) Leaf Juice*, Glycerin, Simmondsia Chinensis (Jojoba) Seed Oil*, Aqua/Water, Pentylene Glycol, Cetearyl Alcohol, Sodium PCA, Isoamyl Laurate, Glyceryl Stearate Citrate, Dipalmitoyl Hydroxyproline, Propanediol, Parfum/Fragrance, Caprylic/Capric Triglyceride, Fragaria Ananassa (Strawberry) Seed Oil, Vaccinium Myrtillus (Blueberry) Seed Oil*, Xanthan Gum, Hexapeptide-11, Phytosterols, Ricinus Communis (Castor) Seed Oil*, Ascorbyl Palmitate, Hydrolyzed Hyaluronic Acid, Potassium Hydroxide, Sodium Hyaluronate, Sodium Phytate, Tocopherol, Leuconostoc/Radish Root Ferment Filtrate, Ginkgo Biloba Leaf Extract, CI 77491 (Iron Oxides), Citric Acid, Sodium Benzoate, Potassium Sorbate, Glycolipids, Linalool***, Geraniol***, Citronellol***.  *luomuviljelystä  ***luonnollisista eteerisistä öljyistä · 99 % luonnollista alkuperää · 20 % luomua · COSMOS Natural, sertifioinut ECOCERT Greenlife."
+    },
+    "anti-aging-duo": {
+      "name": "Kahden kasvoseerumin setti",
+      "desc": "Kaksi 30 ml:n kasvoseerumia samassa setissä: peptidiseerumi ja retinolin vaihtoehdoksi kehitetty seerumi.",
+      "ingredients": "Setissä on kaksi täysikokoista seerumia (2 × 30 ml). Tarkista kummankin seerumin ainesosat sen omalta tuotesivulta."
     }
   }
 };
