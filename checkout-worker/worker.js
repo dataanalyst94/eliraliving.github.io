@@ -108,7 +108,7 @@ export default {
       if (items.length > 50) return json({ error: "Too many items" }, 400, origin);
 
       const pricing = await loadPricing(); // current prices from the site catalog
-      const loc = ["de", "nl", "en", "fi"].includes(body.locale) ? body.locale : "en";
+      const loc = ["de", "nl", "en", "fi", "fr", "it", "cs"].includes(body.locale) ? body.locale : "en";
 
       const form = new URLSearchParams();
       form.append("mode", "payment");
@@ -203,7 +203,8 @@ async function googleReviewsOrder(sessionId, env, origin) {
   }
 
   const email = session.customer_details?.email || session.customer_email;
-  const country = session.shipping_details?.address?.country || session.customer_details?.address?.country;
+  const country = session.collected_information?.shipping_details?.address?.country
+    || session.shipping_details?.address?.country;
   if (typeof email !== "string" || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !/^[A-Z]{2}$/.test(country || "") || country === "ZZ") {
     return json({ error: "Order details are incomplete" }, 422, origin);
   }
@@ -237,6 +238,6 @@ function estimateDeliveryDate(created) {
 function json(obj, status, origin) {
   return new Response(JSON.stringify(obj), {
     status,
-    headers: { "Content-Type": "application/json", ...cors(origin) }
+    headers: { "Content-Type": "application/json", "Cache-Control": "no-store", ...cors(origin) }
   });
 }
