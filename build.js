@@ -200,8 +200,13 @@ function head(L, o) {
 </head>`;
 }
 
-function header(L, current) {
+function header(L, { current, page, p }) {
   const P = "/" + L, cur = pg => current === pg ? 'aria-current="page"' : "";
+  const translated = new Set(pageLanguages(page, p));
+  const languages = LANGS.map(lang => {
+    const destination = translated.has(lang) ? url(page, lang, p) : url("blog", lang);
+    return `<option value="${lang}" data-destination="${destination}"${lang === L ? " selected" : ""}>${lang.toUpperCase()}</option>`;
+  }).join("");
   return `<header class="site-header"><div class="container nav">
   <div style="display:flex;align-items:center;gap:1.5rem">
     <button class="icon-btn menu-btn" data-menu-open aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
@@ -217,7 +222,7 @@ function header(L, current) {
     <a href="${P}/certifications.html" class="nav-link" ${cur("certifications")}>${T(L, "nav.certifications")}</a>
   </nav>
   <div class="nav-actions">
-    <select class="lang-select" data-lang aria-label="Language"><option value="de">DE</option><option value="nl">NL</option><option value="en">EN</option><option value="fi">FI</option></select>
+    <select class="lang-select" data-lang aria-label="Language">${languages}</select>
     <button class="icon-btn" data-cart-open aria-label="${escA(t(L, "nav.cart"))}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="cart-badge" data-cart-count style="display:none">0</span></button>
   </div>
 </div></header>`;
@@ -287,7 +292,7 @@ ${o.bodyPage === "success" ? `<script defer src="/assets/js/google-reviews.js${v
 
 function shell(L, o, bodyHtml) {
   const inline = o.inlineData ? `<script>${o.inlineData}</script>\n` : "";
-  return head(L, o) + `\n<body data-page="${o.bodyPage}">\n` + gtmBody() + "\n" + header(L, o.current) + "\n" + bodyHtml + "\n" + footer(L) + "\n" + drawerMenu(L) + "\n" + inline + scripts(L, o) + "\n</body>\n</html>\n";
+  return head(L, o) + `\n<body data-page="${o.bodyPage}">\n` + gtmBody() + "\n" + header(L, o) + "\n" + bodyHtml + "\n" + footer(L) + "\n" + drawerMenu(L) + "\n" + inline + scripts(L, o) + "\n</body>\n</html>\n";
 }
 
 const BADGE_LABEL = {

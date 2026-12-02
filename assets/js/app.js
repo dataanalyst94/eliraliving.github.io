@@ -10,7 +10,7 @@
   const C = window.CONTENT || { ui: {}, products: {}, features: {}, meta: {} };
   const CAT = window.CATALOG;
   const CFG = CAT.CONFIG;
-  const LOCALES = { de: "de-DE", nl: "nl-NL", en: "en-IE", fi: "fi-FI" };
+  const LOCALES = { de: "de-DE", nl: "nl-NL", en: "en-IE", fi: "fi-FI", fr: "fr-FR", it: "it-IT", cs: "cs-CZ" };
   const REDUCED = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   const t = (k) => (C.ui && C.ui[k] != null ? C.ui[k] : k);
@@ -30,7 +30,6 @@
     return p ? ((p.images && p.images.length) ? p.images : [p.image]) : [];
   };
   const langPrefix = "/" + LANG;
-  const switchLangPath = (to) => location.pathname.replace(/^\/(en|de|nl|fi)(\/|$)/, "/" + to + "$2") || "/" + to + "/";
   const responsiveSet = (src, ext) => {
     if (!/\.jpe?g$/i.test(src)) return "";
     const base = src.replace(/\.jpe?g$/i, "");
@@ -315,7 +314,11 @@
   function wireShell() {
     document.querySelectorAll("[data-year]").forEach(e => e.textContent = new Date().getFullYear());
     const sel = document.querySelector("[data-lang]");
-    if (sel) { sel.value = LANG; sel.addEventListener("change", e => { location.href = switchLangPath(e.target.value); }); }
+    if (sel) sel.addEventListener("change", () => {
+      const destination = sel.selectedOptions[0]?.dataset.destination;
+      if (!destination) return;
+      location.href = destination + (destination.endsWith("/shop.html") ? location.search : "");
+    });
     document.querySelector("[data-cart-open]")?.addEventListener("click", openCart);
     document.querySelector("[data-cart-close]")?.addEventListener("click", closeCart);
     document.querySelector("[data-cart-overlay]")?.addEventListener("click", closeCart);

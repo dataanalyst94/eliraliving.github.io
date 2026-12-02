@@ -29,6 +29,7 @@ class Page(HTMLParser):
         self.in_title = False
         self.alternates = {}
         self.links = set()
+        self.locale_destinations = {}
         self.feed(source)
 
     def handle_starttag(self, tag, attrs):
@@ -39,6 +40,8 @@ class Page(HTMLParser):
             self.in_title = True
         elif tag == "a" and attrs.get("href"):
             self.links.add(attrs["href"])
+        elif tag == "option" and attrs.get("data-destination"):
+            self.locale_destinations[attrs["value"]] = attrs["data-destination"]
         elif tag == "link" and attrs.get("rel") == "canonical":
             self.canonical = attrs.get("href", "")
         elif tag == "link" and attrs.get("rel") == "alternate" and attrs.get("hreflang"):
@@ -128,6 +131,12 @@ def main():
                     issues.append("missing title or description")
                 if page.alternates != sitemap_alts[url]:
                     issues.append("HTML and sitemap hreflang differ")
+                if page.locale_destinations:
+                    for lang in {"en", "de", "nl", "fi", "fr", "it", "cs"}:
+                        target = BASE + page.locale_destinations.get(lang, "")
+                        expected = page.alternates.get(lang, f"{BASE}/{lang}/blog/")
+                        if target != expected or target not in url_set:
+                            issues.append(f"invalid language selector destination: {lang}")
                 for lang, alt in page.alternates.items():
                     other = pages.get(alt)
                     if not other or other.canonical != alt or (lang != "x-default" and other.lang != lang):
