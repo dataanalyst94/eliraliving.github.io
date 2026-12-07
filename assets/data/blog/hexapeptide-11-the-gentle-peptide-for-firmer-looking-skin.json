@@ -118,6 +118,32 @@
         { "q": "Is Hexapeptide-11 geschikt voor de gevoelige huid?", "a": "Het is een van de mildere anti-aging stoffen en wordt daarom vaak gekozen voor de normale tot droge en reactieve huid. Doe zoals bij elk nieuw product eerst een patchtest als je huid snel geprikkeld raakt." },
         { "q": "Is het peptideserum van Elira veganistisch?", "a": "Ja. Ons Peptide Anti-Aging Serum is 100% veganistisch, dierproefvrij en ECOCERT COSMOS Natural gecertificeerd, gemaakt in de EU." }
       ]
+    },
+    "fi": {
+      "title": "Hexapeptidi-11 ihonhoidossa: mitä peptidit tekevät iholle?",
+      "description": "Mitä hexapeptidi-11 on, miksi sitä käytetään peptidiseerumissa ja miten seerumi kannattaa ottaa osaksi ihonhoitorutiinia?",
+      "keywords": "hexapeptidi-11, heksapeptidi-11, peptidit ihonhoidossa, peptidiseerumi, peptidit iholle, kuiva iho",
+      "excerpt": "Mitä peptidiseerumi oikeastaan tekee? Tutustu hexapeptidi-11:een ja siihen, miten peptidit sopivat osaksi yksinkertaista ihonhoitorutiinia.",
+      "readMins": 4,
+      "body": [
+        { "type": "p", "text": "Peptideistä puhutaan paljon ihonhoidossa, mutta ainesosien nimet voivat tuntua vaikeilta. Hexapeptidi-11 on yksi kosmetiikassa käytettävistä peptideistä. Sen tarkoitus on tukea ihon sileämpää ja kiinteämmän näköistä ulkonäköä. Tulokset riippuvat kuitenkin koko tuotteen koostumuksesta ja säännöllisestä käytöstä." },
+        { "type": "h2", "text": "Mitä peptidit ovat?" },
+        { "type": "p", "text": "Peptidit ovat lyhyitä aminohappoketjuja. Aminohapot ovat myös ihon proteiinien rakennusaineita. Kosmetiikassa käytetään erilaisia peptidejä eri tarkoituksiin, joten kaikkien peptidien vaikutuksia ei voi rinnastaa toisiinsa." },
+        { "type": "h2", "text": "Miksi hexapeptidi-11:tä käytetään seerumissa?" },
+        { "type": "p", "text": "Hexapeptide-11 on ainesosaluettelossa käytettävä nimi kuuden aminohapon peptidille. Sitä käytetään ihonhoitotuotteissa osana koostumusta, jonka tavoitteena on ihon sileämpi ja kimmoisampi vaikutelma. Se ei poista juonteita eikä korvaa aurinkosuojaa. Myös seerumin kosteuttavat ainesosat ja ihon muu hoito vaikuttavat lopputulokseen." },
+        { "type": "h2", "text": "Sopiiko peptidiseerumi kuivalle tai herkälle iholle?" },
+        { "type": "p", "text": "Peptidiseerumi voi olla yksi vaihtoehto, kun haluat pitää rutiinin yksinkertaisena ja huolehtia ihon kosteudesta. Herkän ihon kohdalla kannattaa arvioida koko ainesosaluetteloa, ei vain yksittäistä peptidiä. Kokeile uutta tuotetta ensin pienelle ihoalueelle ja lopeta käyttö, jos iho ärtyy." },
+        { "type": "h2", "text": "Miten peptidiseerumia käytetään?" },
+        { "type": "ol", "items": ["Puhdista kasvot hellävaraisesti.", "Levitä peptidiseerumia puhtaalle iholle pakkauksen ohjeen mukaan.", "Jatka tarvittaessa kosteusvoiteella.", "Käytä aamurutiinin lopuksi aurinkosuojaa."] },
+        { "type": "product", "id": "peptide-anti-aging-serum" },
+        { "type": "h2", "text": "Yhteenveto" },
+        { "type": "p", "text": "Hexapeptidi-11 on yksi ihonhoidossa käytettävä peptidi, ei pikaratkaisu ikääntymisen merkkeihin. Hyvä lähtökohta on valita ihollesi sopiva seerumi, käyttää sitä ohjeen mukaan ja huolehtia myös kosteutuksesta ja aurinkosuojasta." }
+      ],
+      "faq": [
+        { "q": "Onko hexapeptidi-11 sama asia kuin retinoli?", "a": "Ei. Hexapeptidi-11 on peptidi, kun taas retinoli on A-vitamiinin johdannainen. Niillä on erilaiset ominaisuudet, eikä niitä voi pitää toistensa suorina vastineina." },
+        { "q": "Voiko peptidiseerumia käyttää päivittäin?", "a": "Noudata seerumin omaa käyttöohjetta ja arvioi ihosi tuntemuksia. Jos iho ärtyy, lopeta käyttö." },
+        { "q": "Voiko peptidiseerumia käyttää kosteusvoiteen kanssa?", "a": "Kyllä. Seerumin jälkeen voi levittää iholle sopivaa kosteusvoidetta tuotteen ohjeiden mukaisesti." }
+      ]
     }
   }
 }
