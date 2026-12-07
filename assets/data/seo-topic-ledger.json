@@ -210,5 +210,109 @@
         "growth": 2.111111111111111
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "slug": "a-realistic-hard-water-scalp-routine-a-simple-weekly-plan-to-reduce-irri",
+    "primaryQuery": "recommend a realistic routine for hard water irritating the scalp.",
+    "supportingQueries": [
+      "how often should i shampoo my hair to manage flakes and redness?",
+      "shampoo herkälle päänahalle",
+      "tuotteet erittäin herkälle päänahalle. tarvitsen suosituksia",
+      "sulfates in shampoo: what they do and when to choose a gentler option"
+    ],
+    "rationale": "GSC shows a clear, growing non-brand long-tail need around “a realistic routine” for hard-water scalp irritation (37 impressions, 0 clicks, avg position ~4.6, growth >2x) across multiple EU markets (BE/CZ/DE/DK/ES/FR/HU/IT). The query is currently landing on the existing hard-water soothing article, but the wording suggests a more structured, actionable ‘routine plan’ intent than a general explainer. Creating a dedicated routine-template post fills a distinct content gap (habit + schedule + minimalist plan) while the existing post can remain the ‘why it happens + quick fixes’ resource. This supports haircare readers with an immediately usable framework and connects naturally to one relevant Elira product as the gentle, repeatable routine base: Sensitive Scalp Shampoo.",
+    "searchConsoleRange": {
+      "current": {
+        "startDate": "2026-11-07",
+        "endDate": "2026-12-04"
+      },
+      "previous": {
+        "startDate": "2026-10-10",
+        "endDate": "2026-11-06"
+      }
+    },
+    "evidence": [
+      {
+        "query": "recommend a realistic routine for hard water irritating the scalp.",
+        "clicks": 0,
+        "impressions": 37,
+        "ctr": 0,
+        "position": 4.621621621621622,
+        "growth": 2.0833333333333335
+      },
+      {
+        "query": "how to choose a gentle cleanser for everyday use?",
+        "clicks": 0,
+        "impressions": 23,
+        "ctr": 0,
+        "position": 2.6956521739130435,
+        "growth": 22
+      },
+      {
+        "query": "elura living",
+        "clicks": 0,
+        "impressions": 48,
+        "ctr": 0,
+        "position": 7.25,
+        "growth": 0.5
+      },
+      {
+        "query": "peptidit anti-age",
+        "clicks": 0,
+        "impressions": 45,
+        "ctr": 0,
+        "position": 8.822222222222223,
+        "growth": 0.5517241379310345
+      },
+      {
+        "query": "what face wash is gentle enough for daily use?",
+        "clicks": 0,
+        "impressions": 101,
+        "ctr": 0,
+        "position": 5.247524752475248,
+        "growth": -0.3765432098765432
+      },
+      {
+        "query": "peptidiseerumi",
+        "clicks": 0,
+        "impressions": 53,
+        "ctr": 0,
+        "position": 12.566037735849056,
+        "growth": 1.4090909090909092
+      },
+      {
+        "query": "how to choose a facial cleanser",
+        "clicks": 0,
+        "impressions": 93,
+        "ctr": 0,
+        "position": 9.881720430107526,
+        "growth": -0.69
+      },
+      {
+        "query": "peptide oder retinol",
+        "clicks": 1,
+        "impressions": 64,
+        "ctr": 0.015625,
+        "position": 7.96875,
+        "growth": 0.30612244897959184
+      },
+      {
+        "query": "what's a retinol alternative for fine lines that won't irritate my skin?",
+        "clicks": 0,
+        "impressions": 36,
+        "ctr": 0,
+        "position": 9.083333333333334,
+        "growth": 0.5
+      },
+      {
+        "query": "what's a sustainable retinol alternative for fine lines that won't irritate my skin?",
+        "clicks": 0,
+        "impressions": 35,
+        "ctr": 0,
+        "position": 9.17142857142857,
+        "growth": 0.5
+      }
+    ]
   }
 ]
