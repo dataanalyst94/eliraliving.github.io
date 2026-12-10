@@ -265,11 +265,11 @@
   window.Cart = Cart;
 
   /* ---- Checkout (Stripe via Cloudflare Worker) ------------------------ */
-  const STRIPE = { endpoint: "https://elira-checkout.elira-living.workers.dev" };
+  const STRIPE = { endpoint: (window.ELIRA_TRACKING || {}).CHECKOUT_ENDPOINT || "https://elira-checkout.elira-living.workers.dev" };
   async function checkout() {
     const items = Cart.read(); if (!items.length) return;
     if (!STRIPE.endpoint) { showToast("Demo mode — Stripe not configured.", 3500); return; }
-    // Analytics: begin_checkout / InitiateCheckout (+ stores a pending-purchase snapshot for the success page)
+    // Analytics: consented begin_checkout; purchase is confirmed server-side.
     if (window.EliraAnalytics) {
       const gaItems = items.map(i => { const p = CAT.getProduct(i.id) || {}; return { item_id: p.sku || i.id, item_name: pname(i.id), item_category: t("cat." + p.category), price: +(i.unitPrice / 100).toFixed(2), quantity: i.qty }; });
       window.EliraAnalytics.beginCheckout(gaItems, +(Cart.total() / 100).toFixed(2));
@@ -279,10 +279,13 @@
     try {
       Cart.setLoading(true);
       const origin = location.origin;
+      let attribution;
+      try { attribution = await window.EliraAnalytics?.checkoutAttribution(); } catch {}
       const res = await fetch(STRIPE.endpoint, {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           locale: LANG,
+          attribution,
           items: items.map(i => ({ id: i.id, name: i.name, variant: i.variant, amount: i.unitPrice, quantity: i.qty, priceId: (CAT.getProduct(i.id) || {}).priceId || "" })),
           successUrl: origin + langPrefix + "/success.html?session_id={CHECKOUT_SESSION_ID}",
           cancelUrl: origin + langPrefix + "/cancel.html"
@@ -290,7 +293,7 @@
       });
       if (!res.ok) throw new Error("checkout " + res.status);
       const data = await res.json();
-      if (data.url) { location.href = data.url; return; }
+      if (data.url) { window.EliraAnalytics?.rememberAttribution(data.attributionRef, attribution); location.href = data.url; return; }
       throw new Error("no url");
     } catch (e) { console.error(e); Cart.setLoading(false); showToast("Checkout error — please try again.", 3500); }
   }

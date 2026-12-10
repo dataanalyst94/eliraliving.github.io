@@ -13,7 +13,7 @@ const CONTENT = Object.fromEntries(SUPPORTED_LANGS
   .map(L => [L, require(`./assets/content/${L}.js`)]));
 const LANGS = Object.keys(CONTENT);
 const TRACK = require("./assets/data/analytics-config.js");
-const { LEGAL, DISCLAIMER } = require("./assets/data/legal-content.js");
+const { LEGAL, DISCLAIMER, ATTRIBUTION_NOTICE } = require("./assets/data/legal-content.js");
 const { USAGE, PRODUCT_FAQ, INGREDIENTS, INGREDIENTS_PAGE } = require("./assets/data/faq-content.js");
 const { BLOG_UI, POSTS } = require("./assets/data/blog-content.js");
 const PRODUCT_SEARCH_TITLES = require("./assets/data/product-search-titles.json");
@@ -1111,7 +1111,7 @@ function legalPage(L, type) {
   const body = `<main class="page-main"><article class="container legal-prose" style="padding-bottom:6rem">
   <h1 class="font-display">${d.title}</h1>
   <p class="muted">${d.subtitle}</p>
-  ${inner}
+  ${inner}${type === "privacy" ? `\n  <p>${ATTRIBUTION_NOTICE[L] || ATTRIBUTION_NOTICE.en}</p>` : ""}
   <p class="legal-disclaimer">${disclaimer}</p>
 </article></main>`;
   return shell(L, { page: type, bodyPage: "legal", title: meta(L)[type].title, description: d.title + " — Elira Living.", noindex: false, ld: [ldOrg()] }, body);
@@ -1322,14 +1322,16 @@ function writeFeed() {
 /* ---- prices.json (single source of truth for the checkout worker) ------ */
 function writePrices() {
   const prices = {};
+  const skus = {};
   CAT.PRODUCTS.forEach(p => { prices[p.id] = p.price; });
+  CAT.PRODUCTS.forEach(p => { skus[p.id] = p.sku || p.id; });
   const data = {
     _comment: "Auto-generated from assets/data/catalog.js by build.js. Do not edit by hand — edit catalog.js. The checkout worker reads this so displayed and charged prices always match.",
     currency: CAT.CONFIG.currency,
     freeShippingThreshold: CAT.CONFIG.freeShippingThreshold,
     shippingFlat: CAT.CONFIG.shippingFlat,
     freeShipping: CAT.PRODUCTS.filter(p => p.freeShipping).map(p => p.id),
-    prices
+    prices, skus
   };
   write("assets/data/prices.json", JSON.stringify(data, null, 2) + "\n");
 }

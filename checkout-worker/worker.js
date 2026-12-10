@@ -31,7 +31,16 @@
    only used if that fetch ever fails, so checkout can never break.
    ========================================================================= */
 
+import { saveAttribution, revokeAttribution } from "./attribution.js";
+import { reconcilePurchases } from "../tracking-worker/reconcile.js";
+
 const PRICES_URL = "https://www.eliraliving.com/assets/data/prices.json";
+const FALLBACK_SKUS = {
+  "sensitive-moisturizing-cream": "EL-SC-CREAM-50", "radiant-glow-cleanser": "EL-SC-CLEAN-145",
+  "purifying-toner": "EL-SC-TONER-200", "sensitive-scalp-shampoo": "EL-HC-SHAMP-400",
+  "retinol-alternative-serum": "EL-SC-SERUM-30", "peptide-anti-aging-serum": "EL-SC-PEP-30",
+  "anti-aging-duo": "EL-BND-AAD"
+};
 
 // Used only if prices.json can't be fetched (network/404). Keep roughly current.
 const FALLBACK_PRICES = {
@@ -60,6 +69,7 @@ async function loadPricing() {
       if (d && d.prices && typeof d.prices === "object") {
         return {
           prices: d.prices,
+          skus: { ...FALLBACK_SKUS, ...(d.skus || {}) },
           freeThreshold: Number.isFinite(d.freeShippingThreshold) ? d.freeShippingThreshold : FALLBACK_FREE_SHIPPING_THRESHOLD,
           shippingFlat: Number.isFinite(d.shippingFlat) ? d.shippingFlat : FALLBACK_SHIPPING_FLAT,
           freeShipping: Array.isArray(d.freeShipping) ? d.freeShipping : FALLBACK_FREE_SHIPPING
@@ -67,13 +77,21 @@ async function loadPricing() {
       }
     }
   } catch (e) { /* fall through to fallback */ }
-  return { prices: FALLBACK_PRICES, freeThreshold: FALLBACK_FREE_SHIPPING_THRESHOLD, shippingFlat: FALLBACK_SHIPPING_FLAT, freeShipping: FALLBACK_FREE_SHIPPING };
+  return { prices: FALLBACK_PRICES, skus: FALLBACK_SKUS, freeThreshold: FALLBACK_FREE_SHIPPING_THRESHOLD, shippingFlat: FALLBACK_SHIPPING_FLAT, freeShipping: FALLBACK_FREE_SHIPPING };
 }
 
 // Only our own storefront may use this endpoint from a browser.
 const ALLOWED_ORIGINS = ["https://www.eliraliving.com", "https://eliraliving.com"];
 const PRIMARY_ORIGIN = "https://www.eliraliving.com";
+function sandboxOrigin(env) {
+  try {
+    const url = new URL(env.SANDBOX_ORIGIN);
+    if (url.protocol !== "https:" || url.origin !== env.SANDBOX_ORIGIN || ALLOWED_ORIGINS.includes(url.origin)) return null;
+    return url.origin;
+  } catch { return null; }
+}
 function pickOrigin(request, env) {
+  if (env.STRIPE_MODE === "test") return sandboxOrigin(env) || "null";
   const o = request.headers.get("Origin");
   if (o && ALLOWED_ORIGINS.includes(o)) return o;
   if (env && env.ALLOW_ORIGIN) return env.ALLOW_ORIGIN;
@@ -89,18 +107,31 @@ function cors(origin) {
 }
 
 export default {
+  async scheduled(_event, env, ctx) {
+    if (env.STRIPE_MODE === "live") ctx.waitUntil(reconcilePurchases(env));
+  },
   async fetch(request, env) {
     const origin = pickOrigin(request, env);
     if (request.method === "OPTIONS") return new Response(null, { headers: cors(origin) });
     if (request.method !== "POST") return new Response("Method not allowed", { status: 405, headers: cors(origin) });
 
     try {
+      const sandbox = env.STRIPE_MODE === "test";
+      const allowed = sandbox ? [sandboxOrigin(env)].filter(Boolean) : ALLOWED_ORIGINS;
+      if (sandbox && (!allowed.includes(request.headers.get("Origin")) || !/^(sk|rk)_test_/.test(env.STRIPE_SECRET_KEY || ""))) {
+        return json({ error: "Sandbox not configured" }, 403, origin);
+      }
       const body = await request.json();
       if (body.action === "google-reviews") {
-        if (!ALLOWED_ORIGINS.includes(request.headers.get("Origin"))) {
+        if (sandbox || !allowed.includes(request.headers.get("Origin"))) {
           return json({ error: "Forbidden" }, 403, origin);
         }
         return await googleReviewsOrder(body.sessionId, env, origin);
+      }
+      if (body.action === "attribution-revoke") {
+        if (!allowed.includes(request.headers.get("Origin"))) return json({ error: "Forbidden" }, 403, origin);
+        await revokeAttribution(env.ATTRIBUTION_DB, body.reference, body.denyAnalytics === true, body.denyAds === true);
+        return json({ ok: true }, 200, origin);
       }
 
       const items = Array.isArray(body.items) ? body.items : [];
@@ -116,13 +147,15 @@ export default {
       form.append("automatic_tax[enabled]", "true");
       // Redirect targets are built server-side from a fixed origin — never trust
       // client-supplied URLs (prevents using this endpoint as an open redirect).
-      form.append("success_url", `${PRIMARY_ORIGIN}/${loc}/success.html?session_id={CHECKOUT_SESSION_ID}`);
-      form.append("cancel_url", `${PRIMARY_ORIGIN}/${loc}/cancel.html`);
+      const returnOrigin = sandbox ? sandboxOrigin(env) : PRIMARY_ORIGIN;
+      form.append("success_url", `${returnOrigin}/${loc}/success.html?session_id={CHECKOUT_SESSION_ID}`);
+      form.append("cancel_url", `${returnOrigin}/${loc}/cancel.html`);
       form.append("billing_address_collection", "auto");
       // Ship to all 27 EU member states (same price, free delivery):
       const EU_COUNTRIES = ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE"];
       EU_COUNTRIES.forEach((c, i) => form.append(`shipping_address_collection[allowed_countries][${i}]`, c));
-      form.append("phone_number_collection[enabled]", "false");
+      form.append("phone_number_collection[enabled]", "true");
+      form.append("allow_promotion_codes", "true");
       // Abandoned-cart recovery: let the session be recovered after it expires,
       // and expire it ~3h after creation so the recovery email goes out sooner.
       // Stripe fires `checkout.session.expired` with a recovery URL; n8n catches
@@ -132,6 +165,7 @@ export default {
       form.append("expires_at", String(Math.floor(Date.now() / 1000) + 3 * 60 * 60));
 
       let subtotal = 0;
+      const attributionItems = [];
       items.forEach((it, n) => {
         // Prefer the live catalog price; fall back to the baked-in price so a
         // freshly-added product still works during the ~5-min prices.json cache window.
@@ -142,6 +176,7 @@ export default {
         const unit = base;
         const qty = Math.max(1, Math.min(20, parseInt(it.quantity, 10) || 1));
         subtotal += unit * qty;
+        attributionItems.push({ id: pricing.skus[it.id] || it.id, quantity: qty, unit_cents: unit });
 
         const name = (String(it.name || it.id) + (it.variant ? ` — ${it.variant}` : "")).slice(0, 120);
         // Prefer a real Stripe Price if provided; else build price_data.
@@ -167,6 +202,15 @@ export default {
       form.append("shipping_options[0][shipping_rate_data][fixed_amount][currency]", "eur");
       form.append("shipping_options[0][shipping_rate_data][display_name]", shipping === 0 ? "Free shipping" : "Standard shipping");
 
+      // Store tracking context before redirect. Stripe only sees an opaque reference.
+      // A storage outage must not prevent the purchase itself.
+      let attributionRef = null;
+      try {
+        const raw = allowed.includes(request.headers.get("Origin")) ? body.attribution : null;
+        attributionRef = await saveAttribution(env.ATTRIBUTION_DB, raw, request.headers, attributionItems);
+        if (attributionRef) form.append("metadata[elira_attribution_ref]", attributionRef);
+      } catch { console.warn("Attribution context unavailable; checkout continues"); }
+
       const res = await fetch("https://api.stripe.com/v1/checkout/sessions", {
         method: "POST",
         headers: {
@@ -180,7 +224,7 @@ export default {
         console.error(session);
         return json({ error: session.error?.message || "Stripe error" }, 502, origin);
       }
-      return json({ id: session.id, url: session.url }, 200, origin);
+      return json({ id: session.id, url: session.url, attributionRef }, 200, origin);
     } catch (err) {
       return json({ error: err.message }, 400, origin);
     }

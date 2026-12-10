@@ -3,8 +3,8 @@
    • Pushes GA4 e-commerce events to dataLayer (for GTM).
    • Fires GA4 + Meta Pixel + TikTok Pixel + Google Ads DIRECTLY when each
      platform's `fire` mode is "direct" (works without GTM tag config).
-   • Mirrors events to the server-side Worker (Meta CAPI + GA4 MP).
-   • Shared event_id de-duplicates browser pixel ↔ server events.
+   • Mirrors consented non-purchase events to Meta CAPI.
+   • Purchases are emitted only by the signed Stripe payment webhook.
    • GDPR: Consent Mode v2 default DENIED. Meta/TikTok load only after ads
      consent. Call EliraConsent.update({analytics:true, ads:true}) from a CMP.
      On localhost (DEBUG) consent is auto-granted for testing.
@@ -28,21 +28,83 @@
     : "xxxxxxxxxxxx4xxxyxxxxxxxxxxxxxxx".replace(/[xy]/g, c => { const r = Math.random() * 16 | 0; return (c === "x" ? r : (r & 3 | 8)).toString(16); });
   const cookie = (n) => { const m = document.cookie.match("(^|;)\\s*" + n + "\\s*=\\s*([^;]+)"); return m ? m.pop() : ""; };
   const gaClientId = () => { const m = cookie("_ga"); return m ? m.split(".").slice(-2).join(".") : ""; };
+  let consentState = { analytics: false, ads: false };
+  const ATTRIBUTION_KEY = "elira_checkout_attribution";
+  const REF_KEY = "elira_pending_attribution_refs";
+  const WEEK = 7 * 86400 * 1000;
+  function stored(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) || fallback; } catch { return fallback; } }
+  function store(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} }
+  function clear(key) { try { localStorage.removeItem(key); } catch {} }
+  function captureCampaign() {
+    if (!consentState.analytics && !consentState.ads) { clear(ATTRIBUTION_KEY); return {}; }
+    let prior = stored(ATTRIBUTION_KEY, {});
+    if (!prior.ts || Date.now() - prior.ts > WEEK) prior = {};
+    const search = new URLSearchParams(location.search);
+    const campaign = { ...(prior.campaign || {}) };
+    const click = consentState.ads ? { ...(prior.click || {}) } : {};
+    for (const k of ["source", "medium", "campaign", "id"]) {
+      const value = search.get("utm_" + k);
+      if (value && /^[A-Za-z0-9 _.-]{1,100}$/.test(value)) campaign[k] = value;
+    }
+    if (consentState.ads) {
+      for (const k of ["fbclid", "ttclid", "gclid", "gbraid", "wbraid"]) {
+        const value = search.get(k);
+        if (value && /^[A-Za-z0-9._~-]{1,200}$/.test(value)) { click[k] = value; if (k === "fbclid") click.fbclid_at = Date.now(); }
+      }
+    }
+    const value = { ts: prior.ts || Date.now(), campaign, click, url: prior.url || location.origin + location.pathname };
+    store(ATTRIBUTION_KEY, value);
+    return value;
+  }
+  function gaField(field) {
+    return new Promise(resolve => {
+      let done = false;
+      const finish = value => { if (!done) { done = true; resolve(value || ""); } };
+      setTimeout(() => finish(""), 350);
+      try { if (CFG.GA4_MEASUREMENT_ID) window.gtag("get", CFG.GA4_MEASUREMENT_ID, field, finish); else finish(""); }
+      catch { finish(""); }
+    });
+  }
+  async function checkoutAttribution() {
+    const campaign = captureCampaign();
+    let client = "", session = "";
+    if (consentState.analytics) [client, session] = await Promise.all([gaField("client_id"), gaField("session_id")]);
+    const analytics = consentState.analytics, ads = consentState.ads;
+    const click = ads ? campaign.click || {} : {};
+    const fbc = ads ? (cookie("_fbc") || (click.fbclid && click.fbclid_at ? `fb.1.${click.fbclid_at}.${click.fbclid}` : "")) : "";
+    return { consent: { analytics, ads }, analytics: analytics ? { client_id: String(client || gaClientId()), session_id: String(session || "") } : {},
+      ads: ads ? { fbp: cookie("_fbp"), fbc, ttp: cookie("_ttp"), ttclid: click.ttclid, gclid: click.gclid, gbraid: click.gbraid, wbraid: click.wbraid } : {},
+      campaign: (analytics || ads) ? campaign.campaign : {}, url: (analytics || ads) ? campaign.url : undefined };
+  }
+  function rememberAttribution(reference, original) {
+    if (!reference || (!original?.consent?.analytics && !original?.consent?.ads)) return;
+    const refs = stored(REF_KEY, []).filter(r => Date.now() - r.ts < WEEK);
+    refs.push({ reference, ts: Date.now() }); store(REF_KEY, refs.slice(-20));
+    if ((original.consent.analytics && !consentState.analytics) || (original.consent.ads && !consentState.ads)) revokePending(consentState);
+  }
+  function revokePending(state) {
+    if (state.analytics && state.ads) return;
+    const refs = stored(REF_KEY, []).filter(r => Date.now() - r.ts < WEEK);
+    for (const r of refs) {
+      try { fetch(CFG.CHECKOUT_ENDPOINT || "https://elira-checkout.elira-living.workers.dev", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ action: "attribution-revoke", reference: r.reference, denyAnalytics: !state.analytics, denyAds: !state.ads }), keepalive: true }).catch(() => {}); } catch {}
+    }
+    // Keep opaque references for any remaining grant, to permit later revocation.
+    if (!state.analytics && !state.ads) clear(REF_KEY);
+  }
   const loadScript = (src, cb) => { const s = document.createElement("script"); s.async = true; s.src = src; if (cb) s.onload = cb; document.head.appendChild(s); return s; };
 
   /* ---- platform loaders (idempotent) ---------------------------------- */
-  const loaded = { ga4: false, ads: false, meta: false, tiktok: false, klaviyo: false };
+  const loaded = { googleScript: false, ga4: false, ads: false, meta: false, tiktok: false, klaviyo: false };
 
   function loadGoogle() {
-    if (loaded.ga4) return;
     const id = CFG.GA4_MEASUREMENT_ID, ads = CFG.GOOGLE_ADS_ID;
     if (FIRE.ga4 !== "direct" && FIRE.googleAds !== "direct") return;
     if (!id && !ads) return;
-    loaded.ga4 = true;
-    loadScript("https://www.googletagmanager.com/gtag/js?id=" + (id || ads));
-    gtag("js", new Date());
-    if (id && FIRE.ga4 === "direct") gtag("config", id);                 // GA4
-    if (ads && FIRE.googleAds === "direct") gtag("config", ads);          // Google Ads
+    if (!consentState.analytics && !consentState.ads) return;
+    if (!loaded.googleScript) { loaded.googleScript = true; loadScript("https://www.googletagmanager.com/gtag/js?id=" + (id || ads)); gtag("js", new Date()); }
+    if (!loaded.ga4 && consentState.analytics && id && FIRE.ga4 === "direct") { loaded.ga4 = true; gtag("config", id); }
+    if (!loaded.ads && consentState.ads && ads && FIRE.googleAds === "direct") { loaded.ads = true; gtag("config", ads); }
     log("Google tag loaded", id, ads);
   }
   function loadMeta() {
@@ -75,6 +137,7 @@
   const Consent = {
     update(state, persist) {
       const s = state || {};
+      consentState = { analytics: s.analytics === true, ads: s.ads === true };
       gtag("consent", "update", {
         analytics_storage: s.analytics ? "granted" : "denied",
         ad_storage: s.ads ? "granted" : "denied",
@@ -82,15 +145,17 @@
         ad_personalization: s.ads ? "granted" : "denied"
       });
       if (persist !== false) { try { localStorage.setItem("elira_consent", JSON.stringify({ analytics: !!s.analytics, ads: !!s.ads, v: CONSENT_VERSION, ts: Date.now() })); } catch (e) {} }
-      if (s.analytics) loadGoogle();
+      if (s.analytics || s.ads) loadGoogle();
       if (s.ads) loadAdPixels();
+      if (window.fbq) window.fbq("consent", s.ads ? "grant" : "revoke");
+      if (window.ttq && typeof window.ttq[s.ads ? "grantConsent" : "revokeConsent"] === "function") window.ttq[s.ads ? "grantConsent" : "revokeConsent"]();
+      captureCampaign();
+      if (persist !== false) revokePending(consentState);
       if (s.analytics || s.ads) loadKlaviyo();
       log("consent updated", s, persist === false ? "(not persisted)" : "");
     },
     saved() { try { const s = JSON.parse(localStorage.getItem("elira_consent")); return (s && s.v === CONSENT_VERSION) ? s : null; } catch (e) { return null; } },
     load() {
-      loadGoogle(); // Google tag uses Consent Mode (safe to load; cookies gated by consent)
-      if (DEBUG) { this.update({ analytics: true, ads: true }, false); return; } // grant for dev, but keep the banner visible
       const s = this.saved(); if (s) this.update(s, false);
     },
     open() { /* replaced by the consent banner once loaded */ }
@@ -118,26 +183,22 @@
 
   /* ---- platform fire -------------------------------------------------- */
   function fireGA4(name, value, items, txid) {
-    if (FIRE.ga4 !== "direct" || !window.gtag || !CFG.GA4_MEASUREMENT_ID) return;
+    if (!consentState.analytics || FIRE.ga4 !== "direct" || !window.gtag || !CFG.GA4_MEASUREMENT_ID) return;
     const params = { currency: CUR, value: value, items: items, send_to: CFG.GA4_MEASUREMENT_ID };
     if (txid) params.transaction_id = txid;
     window.gtag("event", name, params);
   }
   function fireMeta(metaName, value, items, eventId) {
-    if (FIRE.meta !== "direct" || !window.fbq) return;
+    if (!consentState.ads || FIRE.meta !== "direct" || !window.fbq) return;
     window.fbq("track", metaName, { value: value, currency: CUR, content_type: "product", content_ids: contentIds(items), contents: metaContents(items), content_name: items.map(i => i.item_name).join(", ") }, { eventID: eventId });
   }
   function fireTikTok(ttName, value, items) {
-    if (FIRE.tiktok !== "direct" || !window.ttq) return;
+    if (!consentState.ads || FIRE.tiktok !== "direct" || !window.ttq) return;
     window.ttq.track(ttName, { value: value, currency: CUR, content_type: "product", contents: ttContents(items) });
   }
-  function fireAdsConversion(value, txid) {
-    if (FIRE.googleAds !== "direct" || !window.gtag || !CFG.GOOGLE_ADS_ID || !CFG.GOOGLE_ADS_PURCHASE_LABEL) return;
-    window.gtag("event", "conversion", { send_to: CFG.GOOGLE_ADS_ID + "/" + CFG.GOOGLE_ADS_PURCHASE_LABEL, value: value, currency: CUR, transaction_id: txid || "" });
-  }
-
   /* ---- dataLayer (GTM) ------------------------------------------------- */
   function ecom(event, items, value, extra) {
+    if (!consentState.analytics && !consentState.ads) return null;
     dl({ ecommerce: null });
     const eid = (extra && extra.event_id) || uuid();
     dl({ event, ecommerce: Object.assign({ currency: CUR, value, items }, extra || {}), event_id: eid });
@@ -147,12 +208,12 @@
 
   /* ---- server mirror (Meta CAPI + GA4 MP via Worker) ----------------- */
   function server(name, eventId, value, items, extra) {
-    if (!CFG.TRACKING_ENDPOINT) return;
+    if (!consentState.ads || !CFG.TRACKING_ENDPOINT || name === "Purchase") return;
     const body = Object.assign({
       event_name: name, event_id: eventId, event_time: Math.floor(Date.now() / 1000),
-      event_source_url: location.href, currency: CUR, value,
+      event_source_url: location.origin + location.pathname, currency: CUR, value,
       contents: metaContents(items), content_ids: contentIds(items), content_name: items.map(i => i.item_name).join(", "),
-      client_id: gaClientId(), fbp: cookie("_fbp"), fbc: cookie("_fbc"), language: LANG
+      consent: { ads: true }, fbp: cookie("_fbp"), fbc: cookie("_fbc"), language: LANG
     }, extra || {});
     try { fetch(CFG.TRACKING_ENDPOINT.replace(/\/$/, "") + "/collect", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body), keepalive: true }).then(() => log("→ server", name)).catch(() => {}); } catch (e) {}
   }
@@ -165,12 +226,12 @@
   };
 
   function track(ga4Event, items, value, extra) {
+    if (ga4Event === "purchase" || (!consentState.analytics && !consentState.ads)) return null;
     const eid = ecom(ga4Event, items, value, extra);
     const txid = extra && extra.transaction_id;
     fireGA4(ga4Event, value, items, txid);
     fireMeta(NAMES[ga4Event].meta, value, items, eid);
     fireTikTok(NAMES[ga4Event].tt, value, items);
-    if (ga4Event === "purchase") fireAdsConversion(value, txid);
     server(NAMES[ga4Event].meta, eid, value, items, txid ? { transaction_id: txid } : null);
     return eid;
   }
@@ -218,10 +279,12 @@
 
   /* ---- extra GA4 funnel + engagement events (dataLayer + direct GA4) --- */
   function ecomFire(name, items, value) {
+    if (!consentState.analytics) return;
     ecom(name, items, value);
     fireGA4(name, value, items);
   }
   function ga4List(name, items, listName) {
+    if (!consentState.analytics) return;
     dl({ ecommerce: null });
     dl({ event: name, ecommerce: { item_list_name: listName, items } });
     if (FIRE.ga4 === "direct" && window.gtag && CFG.GA4_MEASUREMENT_ID)
@@ -240,21 +303,21 @@
     // newsletter / lead — GA4 sign_up + Meta Lead + TikTok SubmitForm for ad optimisation
     signUp(method) {
       const m = method || "newsletter";
-      if (FIRE.ga4 === "direct" && window.gtag && CFG.GA4_MEASUREMENT_ID) window.gtag("event", "sign_up", { method: m, send_to: CFG.GA4_MEASUREMENT_ID });
-      dl({ event: "sign_up", method: m });
-      if (FIRE.meta === "direct" && window.fbq) window.fbq("track", "Lead", { content_name: m });
-      if (FIRE.tiktok === "direct" && window.ttq) window.ttq.track("SubmitForm", {});
+      if (consentState.analytics && FIRE.ga4 === "direct" && window.gtag && CFG.GA4_MEASUREMENT_ID) window.gtag("event", "sign_up", { method: m, send_to: CFG.GA4_MEASUREMENT_ID });
+      if (consentState.analytics || consentState.ads) dl({ event: "sign_up", method: m });
+      if (consentState.ads && FIRE.meta === "direct" && window.fbq) window.fbq("track", "Lead", { content_name: m });
+      if (consentState.ads && FIRE.tiktok === "direct" && window.ttq) window.ttq.track("SubmitForm", {});
       log("sign_up", m);
     },
     addToCart(id, qty) { const it = [item(id, qty || 1)]; track("add_to_cart", it, valueOf(it)); },
     beginCheckout(items, value) {
-      const eid = track("begin_checkout", items, value);
-      try { localStorage.setItem("elira_pending", JSON.stringify({ event_id: eid, items, value, ts: Date.now() })); } catch (e) {}
+      track("begin_checkout", items, value);
     },
     // Klaviyo abandoned-cart trigger. cartItems = raw cart lines; valueCents = total in cents.
     startedCheckout(cartItems, valueCents, email, name) { try { klaviyoTrack("Started Checkout", klaviyoCartProps(cartItems, valueCents), email || "", name || ""); } catch (e) {} },
     identifyEmail(email, name) { try { if (email && window.klaviyo && typeof window.klaviyo.push === "function") { const id = { "$email": email }; if (name) id["$first_name"] = name; window.klaviyo.push(["identify", id]); } } catch (e) {} },
-    purchase(transactionId, items, value) { track("purchase", items, value, { transaction_id: transactionId, event_id: transactionId }); }
+    checkoutAttribution, rememberAttribution,
+    purchase() { /* Payment confirmation belongs to the Stripe webhook. */ }
   };
   window.EliraAnalytics = A;
 
@@ -263,10 +326,7 @@
     Consent.load();
     if (window.ELIRA_PAGE && window.ELIRA_PAGE.type === "product") A.viewItem(window.ELIRA_PAGE.id);
     if (document.body.getAttribute("data-page") === "success") {
-      let pending = null; try { pending = JSON.parse(localStorage.getItem("elira_pending")); } catch (e) {}
-      const sid = new URLSearchParams(location.search).get("session_id");
-      if (pending && pending.items) { A.purchase(sid || pending.event_id, pending.items, pending.value); try { localStorage.removeItem("elira_pending"); } catch (e) {} }
-      else log("success: no pending purchase snapshot");
+      clear("elira_pending"); // Remove obsolete legacy snapshots without reporting a purchase.
     }
   });
 

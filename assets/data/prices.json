@@ -19,5 +19,14 @@
     "retinol-alternative-serum": 2999,
     "peptide-anti-aging-serum": 2999,
     "anti-aging-duo": 5398
+  },
+  "skus": {
+    "sensitive-moisturizing-cream": "EL-SC-CREAM-50",
+    "radiant-glow-cleanser": "EL-SC-CLEAN-145",
+    "purifying-toner": "EL-SC-TONER-200",
+    "sensitive-scalp-shampoo": "EL-HC-SHAMP-400",
+    "retinol-alternative-serum": "EL-SC-SERUM-30",
+    "peptide-anti-aging-serum": "EL-SC-PEP-30",
+    "anti-aging-duo": "EL-BND-AAD"
   }
 }

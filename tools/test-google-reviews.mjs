@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises";
 import test from "node:test";
 import vm from "node:vm";
 
-const workerSource = await readFile(new URL("../checkout-worker/worker.js", import.meta.url), "utf8");
+const { default: checkoutWorker } = await import("../checkout-worker/worker.js");
 const clientSource = await readFile(new URL("../assets/js/google-reviews.js", import.meta.url), "utf8");
 const sessionId = "cs_live_FixtureOnly";
 const stripeSession = {
@@ -15,9 +15,11 @@ const stripeSession = {
 };
 
 function workerWith(mockFetch) {
-  return vm.runInNewContext(workerSource.replace("export default {", "const worker = {") + "\nworker;", {
-    fetch: mockFetch, Response, URLSearchParams, console,
-  });
+  return { async fetch(request, env) {
+    const originalFetch = globalThis.fetch;
+    try { globalThis.fetch = mockFetch; return await checkoutWorker.fetch(request, env); }
+    finally { globalThis.fetch = originalFetch; }
+  } };
 }
 
 function request(id = sessionId, origin = "https://www.eliraliving.com") {

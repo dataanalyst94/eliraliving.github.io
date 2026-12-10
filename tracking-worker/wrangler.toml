@@ -9,3 +9,17 @@ compatibility_date = "2024-11-01"
 #   wrangler secret put GA4_API_SECRET
 #   wrangler secret put STRIPE_WEBHOOK_SECRET   # only if you wire the Stripe webhook
 #   wrangler secret put ALLOW_ORIGIN            # e.g. https://eliraliving.com
+#   wrangler secret put TIKTOK_EVENTS_TOKEN
+# The Checkout Worker runs daily reconciliation with its existing Stripe connection.
+# Both workers use the same live D1 database, separate from the sandbox.
+# Do not deploy without completing the isolated sandbox acceptance checklist.
+
+[vars]
+STRIPE_MODE = "live"
+KLAVIYO_ORDER_SOURCE = "n8n"
+TIKTOK_PIXEL_ID = "D8JB7MJC77U2SBB696UG"
+
+[[d1_databases]]
+binding = "ATTRIBUTION_DB"
+database_name = "elira-attribution-live"
+database_id = "6b64921d-df03-48e7-a3a0-ebe974dccb01"

@@ -5,3 +5,17 @@ compatibility_date = "2024-11-01"
 # Secrets (set via CLI, never commit real keys):
 #   wrangler secret put STRIPE_SECRET_KEY
 #   wrangler secret put ALLOW_ORIGIN     # e.g. https://<user>.github.io
+#   wrangler secret put TELEGRAM_BOT_TOKEN  # existing Elira Ops Bot
+#   wrangler secret put TELEGRAM_CHAT_ID
+
+[vars]
+STRIPE_MODE = "live"
+ATTRIBUTION_ROLLOUT_AT = "1796937349"
+
+[triggers]
+crons = ["0 6 * * *"]
+
+[[d1_databases]]
+binding = "ATTRIBUTION_DB"
+database_name = "elira-attribution-live"
+database_id = "6b64921d-df03-48e7-a3a0-ebe974dccb01"
